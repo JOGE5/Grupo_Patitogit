@@ -1,0 +1,7 @@
+momento,modelo,partidos,aciertos,accuracy,recall_empate
+Prepartido,Favorito de cuotas,1140,618,0.5421052631578948,0
+Prepartido,Regresión logística,1140,621,0.5447368421052632,0
+Entretiempo,Mantener marcador parcial,1140,655,0.5745614035087719,0.5412186379928315
+Entretiempo,Líder HT o favorito de cuotas,1140,694,0.6087719298245614,0
+Entretiempo,Ensamble temporal,1140,714,0.6263157894736842,0.24731182795698925
+Entretiempo,Random Forest,1140,717,0.6289473684210526,0.25806451612903225

@@ -111,3 +111,7 @@ Los modelos `.joblib` se cargan solo desde este repositorio de confianza y con l
 Consulta [docs/GIT_FLOW.md](docs/GIT_FLOW.md). Se conserva la historia de commits: no hay reescrituras ni push forzado. Los archivos temporales, cachés y `.venv` se excluyeron del árbol actual; el historial anterior permanece accesible.
 
 El [manifiesto de migración](docs/migracion_archivos.json) registra origen, destino y SHA-256 previo de cada archivo trasladado. La [verificación final](results/auditorias/entrega_final.json) resume el estado comprobado de la entrega. Los informes históricos y el material original son archivos congelados: sus rutas y comandos reflejan su versión original; para ejecutar la entrega usa este README y `src/`.
+
+## Anexo para la defensa
+
+[Notebook 15: métricas base e importancia](notebooks/15_metricas_base_e_importancia.ipynb), [tabla verificada](results/metricas_base_defensa.csv) y [correcciones de defensa](docs/correcciones_defensa.md). El anexo es adicional a los 14 notebooks originales; sus celdas nuevas están pendientes de ejecución local. Los aciertos se verificaron directamente contra los CSV guardados.
