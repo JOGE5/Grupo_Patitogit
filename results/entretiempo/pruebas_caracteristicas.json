@@ -1,0 +1,12 @@
+{
+  "estado": "OK",
+  "sha_csv": "f042042720b058864bd551c75efc7234618110cf6382d186e87617b96495b8f5",
+  "sha_caracteristicas": "3e4c5e9049a3befae4919a1874fca5b3b0dda2be54079ba5f52503faa17933c1",
+  "controles": [
+    "10.260 filas intactas y marcadores parciales consistentes",
+    "sin dependencia de goles ni tiros FINALES del partido actual",
+    "sensibilidad al marcador HT observada",
+    "faltantes retenidos e imputación solo con entrenamiento",
+    "historial previo validado y sin fuga temporal"
+  ]
+}

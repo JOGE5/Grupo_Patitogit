@@ -1,0 +1,89 @@
+{
+  "motivo": "Solo reorganización de rutas. Se comparó el AST de TODAS las funciones de ambos módulos tras normalizar destinos; no cambian operaciones numéricas, parámetros, cortes ni selección. Los modelos finales y las características se volverán a calcular al ejecutar los notebooks.",
+  "modulos": {
+    "mejora_clasificacion.py": {
+      "funciones_iguales": [
+        "guardar_json",
+        "auditar_cuotas",
+        "construir_historial",
+        "preparar_mejora",
+        "crear_modelo",
+        "probabilidades",
+        "decidir",
+        "metricas",
+        "_validar_configuracion",
+        "seleccionar",
+        "evaluar_final",
+        "evaluar_baseline_mercado",
+        "graficar"
+      ],
+      "sha_original": "a7cba9951cca7c8feae819b9786a6a7e10d5c242d9b36b6cb8dfebc0f581a300",
+      "sha_actual": "38b2e0d467a67963a627df10e015c83d2eb3cd347efb6c7d7158207d2c6ce31d"
+    },
+    "entretiempo.py": {
+      "funciones_iguales": [
+        "sha",
+        "escribir",
+        "preparar",
+        "metricas",
+        "configuraciones",
+        "crear",
+        "preprocesar",
+        "evaluar_config",
+        "firma_estudio",
+        "optimizar",
+        "elegir_ensamble",
+        "evaluar_familia",
+        "graficar",
+        "finalizar"
+      ],
+      "sha_original": "60a2c9eb9b8f265f5eb34d0bac898ed71b7d43e4155378cece40e47b35433c4d",
+      "sha_actual": "47b1cb268d1afbe348e87d81571577db8c30fac10416a6439195b544b30674a8"
+    }
+  },
+  "caches": {
+    "logistica": {
+      "antes": {
+        "firma": "27ca84720b2619e290c13dbce13795cf69a9aa6a7b97ac7b68a004ccb75c9fb1",
+        "seleccion_solo_desarrollo": true,
+        "firma_compatible": "3d92cfb3d8823b0d0ba228719d62ef1777650e2ac74649b70cca3da270fe17c7",
+        "compatibilidad_baseline": {
+          "firma_previa_compatible": "27ca84720b2619e290c13dbce13795cf69a9aa6a7b97ac7b68a004ccb75c9fb1",
+          "firma_nueva_compatible": "be5621d3c7c1cc6615284fd17d41e6de40a01cf7f749d14ae30e630158fd22f9",
+          "motivo": "Corrección de la referencia de mercado y aserción contra etiquetas inválidas. Modelos, grid, fechas, datos y decisiones de CV sin cambios. Las decisiones CV siempre se construyen con CLASES."
+        },
+        "migracion": "docs/migracion/cache.json"
+      },
+      "firma_actual": "3d92cfb3d8823b0d0ba228719d62ef1777650e2ac74649b70cca3da270fe17c7"
+    },
+    "arbol": {
+      "antes": {
+        "firma": "94eaf37052732306b5cc0fd99b931845d3cd152d69eff0dafe49f7b511339428",
+        "seleccion_solo_desarrollo": true,
+        "firma_compatible": "3d92cfb3d8823b0d0ba228719d62ef1777650e2ac74649b70cca3da270fe17c7",
+        "motivo_compatibilidad": "Cambios exclusivos del solucionador y concurrencia de logística; árbol, parámetros, folds, métricas y datos sin cambios.",
+        "compatibilidad_baseline": {
+          "firma_previa_compatible": "27ca84720b2619e290c13dbce13795cf69a9aa6a7b97ac7b68a004ccb75c9fb1",
+          "firma_nueva_compatible": "be5621d3c7c1cc6615284fd17d41e6de40a01cf7f749d14ae30e630158fd22f9",
+          "motivo": "Corrección de la referencia de mercado y aserción contra etiquetas inválidas. Modelos, grid, fechas, datos y decisiones de CV sin cambios. Las decisiones CV siempre se construyen con CLASES."
+        },
+        "migracion": "docs/migracion/cache.json"
+      },
+      "firma_actual": "3d92cfb3d8823b0d0ba228719d62ef1777650e2ac74649b70cca3da270fe17c7"
+    },
+    "entretiempo": {
+      "antes": {
+        "firma": "789971abb41d7a29197eaf57c65fef76e56747f0735fa3adf34ebc75a6b98e0e",
+        "seleccion_sha256": "b43813b33b63a4a403321b6161fd42a3e8e04226629a5cef3cb2440d43c1b461",
+        "ensamble_sha256": "3f33aab4721738e93764f40246e67c9340a035e1c0caf5fd996345c524c19046",
+        "seleccion_completa_antes_prueba": true,
+        "firma_original": "e0954f6680cb1e9ae64b21af9e9eac7ef3f13ead6d15c66e770bca32e469a4fe",
+        "compatibilidad": "AST de entrenamiento idéntico; solo cambia la copia de un array para construir referencias y se separa la firma de entrenamiento de informes/figuras.",
+        "firma_previa_migracion": "cc76ff58bb0910a86ee4d04cb68d60eeea87b807c02d1ab4c5398bbcde970264",
+        "migracion": "docs/migracion/cache.json"
+      },
+      "firma_actual": "789971abb41d7a29197eaf57c65fef76e56747f0735fa3adf34ebc75a6b98e0e",
+      "firma_original_recalculada_y_verificada": true
+    }
+  }
+}

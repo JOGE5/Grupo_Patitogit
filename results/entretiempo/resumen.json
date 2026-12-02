@@ -1,0 +1,12 @@
+{
+  "momento": "entretiempo",
+  "partidos_totales": 10260,
+  "entrenamiento": 9120,
+  "prueba": 1140,
+  "seleccionado_por_validacion": "ensamble temporal",
+  "accuracy_prueba": 0.6263157894736842,
+  "maximo_descriptivo_prueba": 0.6289473684210526,
+  "objetivo_80_alcanzado": false,
+  "seleccion_sin_prueba": true,
+  "advertencia": "Prueba ya utilizada en entregas anteriores; requiere confirmación futura. No se ajustó después de evaluar."
+}

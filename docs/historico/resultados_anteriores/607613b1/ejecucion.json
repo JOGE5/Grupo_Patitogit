@@ -1,0 +1,50 @@
+[
+  {
+    "notebook": "01_recoleccion_CORREGIDO.ipynb",
+    "segundos": 7.42,
+    "errores": 0,
+    "python": "/home/fabian/Escritorio/Grupo_Patitogit/.venv/bin/python"
+  },
+  {
+    "notebook": "02_analisis_exploratorio.ipynb",
+    "segundos": 26.9,
+    "errores": 0,
+    "python": "/home/fabian/Escritorio/Grupo_Patitogit/.venv/bin/python"
+  },
+  {
+    "notebook": "03_preparacion_datos.ipynb",
+    "segundos": 50.99,
+    "errores": 0,
+    "python": "/home/fabian/Escritorio/Grupo_Patitogit/.venv/bin/python"
+  },
+  {
+    "notebook": "04_regresion_logistica.ipynb",
+    "segundos": 36.84,
+    "errores": 0,
+    "python": "/home/fabian/Escritorio/Grupo_Patitogit/.venv/bin/python"
+  },
+  {
+    "notebook": "05_arbol_decision.ipynb",
+    "segundos": 100.94,
+    "errores": 0,
+    "python": "/home/fabian/Escritorio/Grupo_Patitogit/.venv/bin/python"
+  },
+  {
+    "notebook": "06_arbol_regresion.ipynb",
+    "segundos": 21.31,
+    "errores": 0,
+    "python": "/home/fabian/Escritorio/Grupo_Patitogit/.venv/bin/python"
+  },
+  {
+    "notebook": "07_regresion_lineal.ipynb",
+    "segundos": 16.08,
+    "errores": 0,
+    "python": "/home/fabian/Escritorio/Grupo_Patitogit/.venv/bin/python"
+  },
+  {
+    "notebook": "08_kmeans.ipynb",
+    "segundos": 29.1,
+    "errores": 0,
+    "python": "/home/fabian/Escritorio/Grupo_Patitogit/.venv/bin/python"
+  }
+]

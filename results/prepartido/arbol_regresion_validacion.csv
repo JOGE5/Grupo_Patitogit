@@ -1,0 +1,13 @@
+parametros,MSE
+"{'max_depth': 3, 'min_samples_leaf': 60}",2.8662758727676376
+"{'max_depth': 3, 'min_samples_leaf': 30}",2.8708364837251086
+"{'max_depth': 3, 'min_samples_leaf': 10}",2.88393765342774
+"{'max_depth': 5, 'min_samples_leaf': 30}",2.890710468771702
+"{'max_depth': 5, 'min_samples_leaf': 60}",2.8922710851256475
+"{'max_depth': 5, 'min_samples_leaf': 10}",2.910449624783262
+"{'max_depth': 7, 'min_samples_leaf': 30}",2.9148943769874736
+"{'max_depth': 7, 'min_samples_leaf': 10}",2.924687166515437
+"{'max_depth': 7, 'min_samples_leaf': 60}",2.9411356985454415
+"{'max_depth': 10, 'min_samples_leaf': 30}",2.9692119242238584
+"{'max_depth': 10, 'min_samples_leaf': 60}",2.996324960648016
+"{'max_depth': 10, 'min_samples_leaf': 10}",3.2165994333047143

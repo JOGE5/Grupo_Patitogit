@@ -1,0 +1,18 @@
+{
+  "estado": "OK",
+  "controles": [
+    "10.260 filas intactas y marcadores parciales consistentes",
+    "sin dependencia de goles ni tiros FINALES del partido actual",
+    "sensibilidad al marcador HT observada",
+    "faltantes retenidos e imputación solo con entrenamiento",
+    "historial previo validado y sin fuga temporal",
+    "selección de 20 configuraciones y ensamble congelada antes de prueba",
+    "cuatro cortes temporales de 380 partidos",
+    "métricas CV comprobadas con predicciones fuera de muestra",
+    "20 modelos y referencias evaluados en los mismos 1.140 partidos",
+    "accuracy, precision, recall, F1 y log-loss recalculados",
+    "probabilidades alineadas y sin etiquetas truncadas",
+    "marcadores finales y parciales contrastados con 27 temporadas fuente",
+    "seis notebooks ejecutados con figuras y sin errores"
+  ]
+}

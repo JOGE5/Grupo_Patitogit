@@ -1,0 +1,857 @@
+{
+  "firma": "9ab2df2304611f1f69d3a27e4316cecacacc5220f9954e1e80a12f962e15f587",
+  "momento": "entretiempo",
+  "objetivo_deseado": 0.8,
+  "validaciones": [
+    "2019/2020",
+    "2020/2021",
+    "2021/2022",
+    "2022/2023"
+  ],
+  "prueba_desde": "2023/2024",
+  "seleccion": "accuracy CV, desempate F1 macro",
+  "familias": {
+    "logistica": [
+      {
+        "C": 0.01,
+        "class_weight": null
+      },
+      {
+        "C": 0.01,
+        "class_weight": "balanced"
+      },
+      {
+        "C": 0.1,
+        "class_weight": null
+      },
+      {
+        "C": 0.1,
+        "class_weight": "balanced"
+      },
+      {
+        "C": 1,
+        "class_weight": null
+      },
+      {
+        "C": 1,
+        "class_weight": "balanced"
+      },
+      {
+        "C": 10,
+        "class_weight": null
+      },
+      {
+        "C": 10,
+        "class_weight": "balanced"
+      }
+    ],
+    "arbol": [
+      {
+        "min_samples_leaf": 10,
+        "max_depth": 3,
+        "criterion": "gini",
+        "class_weight": null
+      },
+      {
+        "min_samples_leaf": 100,
+        "max_depth": 5,
+        "criterion": "gini",
+        "class_weight": null
+      },
+      {
+        "min_samples_leaf": 10,
+        "max_depth": 8,
+        "criterion": "gini",
+        "class_weight": "balanced"
+      },
+      {
+        "min_samples_leaf": 10,
+        "max_depth": 3,
+        "criterion": "entropy",
+        "class_weight": "balanced"
+      },
+      {
+        "min_samples_leaf": 40,
+        "max_depth": null,
+        "criterion": "gini",
+        "class_weight": null
+      },
+      {
+        "min_samples_leaf": 10,
+        "max_depth": 12,
+        "criterion": "entropy",
+        "class_weight": "balanced"
+      },
+      {
+        "min_samples_leaf": 10,
+        "max_depth": 5,
+        "criterion": "gini",
+        "class_weight": "balanced"
+      },
+      {
+        "min_samples_leaf": 10,
+        "max_depth": 5,
+        "criterion": "entropy",
+        "class_weight": "balanced"
+      },
+      {
+        "min_samples_leaf": 10,
+        "max_depth": null,
+        "criterion": "gini",
+        "class_weight": null
+      },
+      {
+        "min_samples_leaf": 10,
+        "max_depth": null,
+        "criterion": "entropy",
+        "class_weight": "balanced"
+      },
+      {
+        "min_samples_leaf": 40,
+        "max_depth": 3,
+        "criterion": "entropy",
+        "class_weight": "balanced"
+      },
+      {
+        "min_samples_leaf": 100,
+        "max_depth": 5,
+        "criterion": "entropy",
+        "class_weight": "balanced"
+      },
+      {
+        "min_samples_leaf": 40,
+        "max_depth": 3,
+        "criterion": "gini",
+        "class_weight": "balanced"
+      },
+      {
+        "min_samples_leaf": 10,
+        "max_depth": 5,
+        "criterion": "gini",
+        "class_weight": null
+      },
+      {
+        "min_samples_leaf": 40,
+        "max_depth": 8,
+        "criterion": "entropy",
+        "class_weight": "balanced"
+      },
+      {
+        "min_samples_leaf": 100,
+        "max_depth": 3,
+        "criterion": "entropy",
+        "class_weight": null
+      },
+      {
+        "min_samples_leaf": 100,
+        "max_depth": 8,
+        "criterion": "gini",
+        "class_weight": null
+      },
+      {
+        "min_samples_leaf": 10,
+        "max_depth": 8,
+        "criterion": "gini",
+        "class_weight": null
+      },
+      {
+        "min_samples_leaf": 40,
+        "max_depth": 12,
+        "criterion": "gini",
+        "class_weight": "balanced"
+      },
+      {
+        "min_samples_leaf": 40,
+        "max_depth": 5,
+        "criterion": "gini",
+        "class_weight": null
+      },
+      {
+        "min_samples_leaf": 40,
+        "max_depth": null,
+        "criterion": "gini",
+        "class_weight": "balanced"
+      },
+      {
+        "min_samples_leaf": 40,
+        "max_depth": 5,
+        "criterion": "entropy",
+        "class_weight": null
+      },
+      {
+        "min_samples_leaf": 40,
+        "max_depth": 5,
+        "criterion": "gini",
+        "class_weight": "balanced"
+      },
+      {
+        "min_samples_leaf": 40,
+        "max_depth": null,
+        "criterion": "entropy",
+        "class_weight": "balanced"
+      }
+    ],
+    "random_forest": [
+      {
+        "n_estimators": 200,
+        "min_samples_leaf": 30,
+        "max_features": "sqrt",
+        "max_depth": 5,
+        "class_weight": null
+      },
+      {
+        "n_estimators": 200,
+        "min_samples_leaf": 10,
+        "max_features": "sqrt",
+        "max_depth": null,
+        "class_weight": "balanced_subsample"
+      },
+      {
+        "n_estimators": 200,
+        "min_samples_leaf": 2,
+        "max_features": 0.8,
+        "max_depth": 10,
+        "class_weight": null
+      },
+      {
+        "n_estimators": 200,
+        "min_samples_leaf": 2,
+        "max_features": "sqrt",
+        "max_depth": 5,
+        "class_weight": null
+      },
+      {
+        "n_estimators": 200,
+        "min_samples_leaf": 30,
+        "max_features": "sqrt",
+        "max_depth": null,
+        "class_weight": null
+      },
+      {
+        "n_estimators": 200,
+        "min_samples_leaf": 10,
+        "max_features": "sqrt",
+        "max_depth": 10,
+        "class_weight": "balanced_subsample"
+      },
+      {
+        "n_estimators": 200,
+        "min_samples_leaf": 30,
+        "max_features": 0.8,
+        "max_depth": 5,
+        "class_weight": null
+      },
+      {
+        "n_estimators": 200,
+        "min_samples_leaf": 30,
+        "max_features": 0.8,
+        "max_depth": null,
+        "class_weight": null
+      },
+      {
+        "n_estimators": 200,
+        "min_samples_leaf": 2,
+        "max_features": "sqrt",
+        "max_depth": 10,
+        "class_weight": null
+      },
+      {
+        "n_estimators": 200,
+        "min_samples_leaf": 2,
+        "max_features": 0.8,
+        "max_depth": 10,
+        "class_weight": "balanced_subsample"
+      },
+      {
+        "n_estimators": 400,
+        "min_samples_leaf": 30,
+        "max_features": 0.8,
+        "max_depth": 5,
+        "class_weight": "balanced_subsample"
+      },
+      {
+        "n_estimators": 400,
+        "min_samples_leaf": 2,
+        "max_features": 0.8,
+        "max_depth": null,
+        "class_weight": null
+      },
+      {
+        "n_estimators": 400,
+        "min_samples_leaf": 10,
+        "max_features": 0.8,
+        "max_depth": 5,
+        "class_weight": null
+      },
+      {
+        "n_estimators": 400,
+        "min_samples_leaf": 10,
+        "max_features": 0.8,
+        "max_depth": 5,
+        "class_weight": "balanced_subsample"
+      },
+      {
+        "n_estimators": 400,
+        "min_samples_leaf": 30,
+        "max_features": "sqrt",
+        "max_depth": 5,
+        "class_weight": null
+      },
+      {
+        "n_estimators": 200,
+        "min_samples_leaf": 30,
+        "max_features": 0.8,
+        "max_depth": 10,
+        "class_weight": null
+      }
+    ],
+    "xgboost": [
+      {
+        "subsample": 0.8,
+        "reg_lambda": 10.0,
+        "reg_alpha": 0.2,
+        "n_estimators": 600,
+        "min_child_weight": 15,
+        "max_depth": 7,
+        "learning_rate": 0.08,
+        "colsample_bytree": 0.8
+      },
+      {
+        "subsample": 0.8,
+        "reg_lambda": 30.0,
+        "reg_alpha": 0.2,
+        "n_estimators": 600,
+        "min_child_weight": 15,
+        "max_depth": 7,
+        "learning_rate": 0.15,
+        "colsample_bytree": 0.8
+      },
+      {
+        "subsample": 0.8,
+        "reg_lambda": 10.0,
+        "reg_alpha": 0.0,
+        "n_estimators": 350,
+        "min_child_weight": 5,
+        "max_depth": 5,
+        "learning_rate": 0.15,
+        "colsample_bytree": 0.8
+      },
+      {
+        "subsample": 1.0,
+        "reg_lambda": 10.0,
+        "reg_alpha": 0.0,
+        "n_estimators": 350,
+        "min_child_weight": 1,
+        "max_depth": 5,
+        "learning_rate": 0.15,
+        "colsample_bytree": 0.8
+      },
+      {
+        "subsample": 0.8,
+        "reg_lambda": 1.0,
+        "reg_alpha": 0.2,
+        "n_estimators": 350,
+        "min_child_weight": 1,
+        "max_depth": 7,
+        "learning_rate": 0.03,
+        "colsample_bytree": 1.0
+      },
+      {
+        "subsample": 1.0,
+        "reg_lambda": 10.0,
+        "reg_alpha": 0.2,
+        "n_estimators": 150,
+        "min_child_weight": 1,
+        "max_depth": 2,
+        "learning_rate": 0.15,
+        "colsample_bytree": 1.0
+      },
+      {
+        "subsample": 0.8,
+        "reg_lambda": 30.0,
+        "reg_alpha": 0.2,
+        "n_estimators": 600,
+        "min_child_weight": 1,
+        "max_depth": 2,
+        "learning_rate": 0.08,
+        "colsample_bytree": 0.8
+      },
+      {
+        "subsample": 0.8,
+        "reg_lambda": 10.0,
+        "reg_alpha": 0.0,
+        "n_estimators": 350,
+        "min_child_weight": 5,
+        "max_depth": 7,
+        "learning_rate": 0.15,
+        "colsample_bytree": 0.8
+      },
+      {
+        "subsample": 0.8,
+        "reg_lambda": 1.0,
+        "reg_alpha": 0.2,
+        "n_estimators": 150,
+        "min_child_weight": 1,
+        "max_depth": 7,
+        "learning_rate": 0.03,
+        "colsample_bytree": 0.8
+      },
+      {
+        "subsample": 0.8,
+        "reg_lambda": 1.0,
+        "reg_alpha": 0.2,
+        "n_estimators": 150,
+        "min_child_weight": 15,
+        "max_depth": 3,
+        "learning_rate": 0.03,
+        "colsample_bytree": 1.0
+      },
+      {
+        "subsample": 1.0,
+        "reg_lambda": 30.0,
+        "reg_alpha": 0.2,
+        "n_estimators": 150,
+        "min_child_weight": 15,
+        "max_depth": 7,
+        "learning_rate": 0.08,
+        "colsample_bytree": 1.0
+      },
+      {
+        "subsample": 0.8,
+        "reg_lambda": 30.0,
+        "reg_alpha": 0.2,
+        "n_estimators": 350,
+        "min_child_weight": 1,
+        "max_depth": 3,
+        "learning_rate": 0.03,
+        "colsample_bytree": 0.8
+      },
+      {
+        "subsample": 1.0,
+        "reg_lambda": 30.0,
+        "reg_alpha": 0.0,
+        "n_estimators": 600,
+        "min_child_weight": 5,
+        "max_depth": 7,
+        "learning_rate": 0.03,
+        "colsample_bytree": 1.0
+      },
+      {
+        "subsample": 1.0,
+        "reg_lambda": 1.0,
+        "reg_alpha": 0.0,
+        "n_estimators": 350,
+        "min_child_weight": 1,
+        "max_depth": 7,
+        "learning_rate": 0.08,
+        "colsample_bytree": 0.8
+      },
+      {
+        "subsample": 1.0,
+        "reg_lambda": 10.0,
+        "reg_alpha": 0.0,
+        "n_estimators": 350,
+        "min_child_weight": 1,
+        "max_depth": 5,
+        "learning_rate": 0.15,
+        "colsample_bytree": 1.0
+      },
+      {
+        "subsample": 1.0,
+        "reg_lambda": 10.0,
+        "reg_alpha": 0.0,
+        "n_estimators": 150,
+        "min_child_weight": 1,
+        "max_depth": 5,
+        "learning_rate": 0.03,
+        "colsample_bytree": 1.0
+      },
+      {
+        "subsample": 1.0,
+        "reg_lambda": 10.0,
+        "reg_alpha": 0.2,
+        "n_estimators": 350,
+        "min_child_weight": 5,
+        "max_depth": 5,
+        "learning_rate": 0.15,
+        "colsample_bytree": 1.0
+      },
+      {
+        "subsample": 1.0,
+        "reg_lambda": 10.0,
+        "reg_alpha": 0.0,
+        "n_estimators": 600,
+        "min_child_weight": 1,
+        "max_depth": 7,
+        "learning_rate": 0.15,
+        "colsample_bytree": 0.8
+      },
+      {
+        "subsample": 1.0,
+        "reg_lambda": 1.0,
+        "reg_alpha": 0.2,
+        "n_estimators": 350,
+        "min_child_weight": 15,
+        "max_depth": 2,
+        "learning_rate": 0.15,
+        "colsample_bytree": 0.8
+      },
+      {
+        "subsample": 0.8,
+        "reg_lambda": 10.0,
+        "reg_alpha": 0.2,
+        "n_estimators": 350,
+        "min_child_weight": 5,
+        "max_depth": 3,
+        "learning_rate": 0.15,
+        "colsample_bytree": 1.0
+      },
+      {
+        "subsample": 0.8,
+        "reg_lambda": 10.0,
+        "reg_alpha": 0.2,
+        "n_estimators": 600,
+        "min_child_weight": 15,
+        "max_depth": 5,
+        "learning_rate": 0.15,
+        "colsample_bytree": 0.8
+      },
+      {
+        "subsample": 1.0,
+        "reg_lambda": 10.0,
+        "reg_alpha": 0.0,
+        "n_estimators": 600,
+        "min_child_weight": 1,
+        "max_depth": 2,
+        "learning_rate": 0.08,
+        "colsample_bytree": 0.8
+      },
+      {
+        "subsample": 1.0,
+        "reg_lambda": 10.0,
+        "reg_alpha": 0.2,
+        "n_estimators": 350,
+        "min_child_weight": 1,
+        "max_depth": 2,
+        "learning_rate": 0.03,
+        "colsample_bytree": 0.8
+      },
+      {
+        "subsample": 0.8,
+        "reg_lambda": 10.0,
+        "reg_alpha": 0.2,
+        "n_estimators": 600,
+        "min_child_weight": 1,
+        "max_depth": 3,
+        "learning_rate": 0.15,
+        "colsample_bytree": 1.0
+      }
+    ]
+  },
+  "conjuntos": {
+    "Solo_HT": [
+      "HTHG",
+      "HTAG",
+      "diferencia_HT",
+      "total_HT",
+      "ventaja_absoluta_HT",
+      "HT_faltante",
+      "HTR_H",
+      "HTR_D",
+      "HTR_A"
+    ],
+    "HT_cuotas": [
+      "HTHG",
+      "HTAG",
+      "diferencia_HT",
+      "total_HT",
+      "ventaja_absoluta_HT",
+      "HT_faltante",
+      "HTR_H",
+      "HTR_D",
+      "HTR_A",
+      "mercado_p_H",
+      "mercado_p_D",
+      "mercado_p_A",
+      "mercado_faltante",
+      "mercado_log_HD",
+      "mercado_log_AD",
+      "mercado_equilibrio",
+      "p_menos_2_5",
+      "cuota_goles_faltante",
+      "goles_esperados_pre"
+    ],
+    "HT_historial": [
+      "HTHG",
+      "HTAG",
+      "diferencia_HT",
+      "total_HT",
+      "ventaja_absoluta_HT",
+      "HT_faltante",
+      "HTR_H",
+      "HTR_D",
+      "HTR_A",
+      "posicion_local",
+      "ppp_local",
+      "jugados_local",
+      "diferencia_goles_temporada_local",
+      "descanso_local",
+      "forma_condicion_local",
+      "posicion_visitante",
+      "ppp_visitante",
+      "jugados_visitante",
+      "diferencia_goles_temporada_visitante",
+      "descanso_visitante",
+      "forma_condicion_visitante",
+      "elo0_diferencia",
+      "elo0_equilibrio",
+      "elo0_expectativa",
+      "elo1_diferencia",
+      "elo1_equilibrio",
+      "elo1_expectativa",
+      "dif_posicion",
+      "dif_ppp",
+      "dif_jugados",
+      "dif_diferencia_goles_temporada",
+      "dif_descanso",
+      "dif_forma_condicion",
+      "equilibrio_ppp",
+      "previos_5_local",
+      "puntos_5_local",
+      "gf_5_local",
+      "gc_5_local",
+      "tiros_5_local",
+      "tiros_arco_5_local",
+      "tiros_contra_5_local",
+      "arco_contra_5_local",
+      "empate_5_local",
+      "eficacia_ofensiva_5_local",
+      "eficacia_defensiva_5_local",
+      "previos_5_visitante",
+      "puntos_5_visitante",
+      "gf_5_visitante",
+      "gc_5_visitante",
+      "tiros_5_visitante",
+      "tiros_arco_5_visitante",
+      "tiros_contra_5_visitante",
+      "arco_contra_5_visitante",
+      "empate_5_visitante",
+      "eficacia_ofensiva_5_visitante",
+      "eficacia_defensiva_5_visitante",
+      "dif_previos_5",
+      "dif_puntos_5",
+      "dif_gf_5",
+      "dif_gc_5",
+      "dif_tiros_5",
+      "dif_tiros_arco_5",
+      "dif_tiros_contra_5",
+      "dif_arco_contra_5",
+      "dif_empate_5",
+      "dif_eficacia_ofensiva_5",
+      "dif_eficacia_defensiva_5"
+    ],
+    "HT_cuotas_historial": [
+      "HTHG",
+      "HTAG",
+      "diferencia_HT",
+      "total_HT",
+      "ventaja_absoluta_HT",
+      "HT_faltante",
+      "HTR_H",
+      "HTR_D",
+      "HTR_A",
+      "mercado_p_H",
+      "mercado_p_D",
+      "mercado_p_A",
+      "mercado_faltante",
+      "mercado_log_HD",
+      "mercado_log_AD",
+      "mercado_equilibrio",
+      "p_menos_2_5",
+      "cuota_goles_faltante",
+      "goles_esperados_pre",
+      "posicion_local",
+      "ppp_local",
+      "jugados_local",
+      "diferencia_goles_temporada_local",
+      "descanso_local",
+      "previos_3_local",
+      "puntos_3_local",
+      "gf_3_local",
+      "gc_3_local",
+      "tiros_3_local",
+      "tiros_arco_3_local",
+      "tiros_contra_3_local",
+      "arco_contra_3_local",
+      "empate_3_local",
+      "eficacia_ofensiva_3_local",
+      "eficacia_defensiva_3_local",
+      "previos_5_local",
+      "puntos_5_local",
+      "gf_5_local",
+      "gc_5_local",
+      "tiros_5_local",
+      "tiros_arco_5_local",
+      "tiros_contra_5_local",
+      "arco_contra_5_local",
+      "empate_5_local",
+      "eficacia_ofensiva_5_local",
+      "eficacia_defensiva_5_local",
+      "previos_10_local",
+      "puntos_10_local",
+      "gf_10_local",
+      "gc_10_local",
+      "tiros_10_local",
+      "tiros_arco_10_local",
+      "tiros_contra_10_local",
+      "arco_contra_10_local",
+      "empate_10_local",
+      "eficacia_ofensiva_10_local",
+      "eficacia_defensiva_10_local",
+      "forma_condicion_local",
+      "posicion_visitante",
+      "ppp_visitante",
+      "jugados_visitante",
+      "diferencia_goles_temporada_visitante",
+      "descanso_visitante",
+      "previos_3_visitante",
+      "puntos_3_visitante",
+      "gf_3_visitante",
+      "gc_3_visitante",
+      "tiros_3_visitante",
+      "tiros_arco_3_visitante",
+      "tiros_contra_3_visitante",
+      "arco_contra_3_visitante",
+      "empate_3_visitante",
+      "eficacia_ofensiva_3_visitante",
+      "eficacia_defensiva_3_visitante",
+      "previos_5_visitante",
+      "puntos_5_visitante",
+      "gf_5_visitante",
+      "gc_5_visitante",
+      "tiros_5_visitante",
+      "tiros_arco_5_visitante",
+      "tiros_contra_5_visitante",
+      "arco_contra_5_visitante",
+      "empate_5_visitante",
+      "eficacia_ofensiva_5_visitante",
+      "eficacia_defensiva_5_visitante",
+      "previos_10_visitante",
+      "puntos_10_visitante",
+      "gf_10_visitante",
+      "gc_10_visitante",
+      "tiros_10_visitante",
+      "tiros_arco_10_visitante",
+      "tiros_contra_10_visitante",
+      "arco_contra_10_visitante",
+      "empate_10_visitante",
+      "eficacia_ofensiva_10_visitante",
+      "eficacia_defensiva_10_visitante",
+      "forma_condicion_visitante",
+      "elo0_diferencia",
+      "elo0_equilibrio",
+      "elo0_expectativa",
+      "elo1_diferencia",
+      "elo1_equilibrio",
+      "elo1_expectativa",
+      "dif_posicion",
+      "dif_ppp",
+      "dif_jugados",
+      "dif_diferencia_goles_temporada",
+      "dif_descanso",
+      "dif_previos_3",
+      "dif_puntos_3",
+      "dif_gf_3",
+      "dif_gc_3",
+      "dif_tiros_3",
+      "dif_tiros_arco_3",
+      "dif_tiros_contra_3",
+      "dif_arco_contra_3",
+      "dif_empate_3",
+      "dif_eficacia_ofensiva_3",
+      "dif_eficacia_defensiva_3",
+      "dif_previos_5",
+      "dif_puntos_5",
+      "dif_gf_5",
+      "dif_gc_5",
+      "dif_tiros_5",
+      "dif_tiros_arco_5",
+      "dif_tiros_contra_5",
+      "dif_arco_contra_5",
+      "dif_empate_5",
+      "dif_eficacia_ofensiva_5",
+      "dif_eficacia_defensiva_5",
+      "dif_previos_10",
+      "dif_puntos_10",
+      "dif_gf_10",
+      "dif_gc_10",
+      "dif_tiros_10",
+      "dif_tiros_arco_10",
+      "dif_tiros_contra_10",
+      "dif_arco_contra_10",
+      "dif_empate_10",
+      "dif_eficacia_ofensiva_10",
+      "dif_eficacia_defensiva_10",
+      "dif_forma_condicion",
+      "equilibrio_ppp"
+    ],
+    "HT_interacciones": [
+      "HTHG",
+      "HTAG",
+      "diferencia_HT",
+      "total_HT",
+      "ventaja_absoluta_HT",
+      "HT_faltante",
+      "HTR_H",
+      "HTR_D",
+      "HTR_A",
+      "mercado_p_H",
+      "mercado_p_D",
+      "mercado_p_A",
+      "mercado_faltante",
+      "mercado_log_HD",
+      "mercado_log_AD",
+      "mercado_equilibrio",
+      "p_menos_2_5",
+      "cuota_goles_faltante",
+      "goles_esperados_pre",
+      "elo0_diferencia",
+      "elo0_equilibrio",
+      "elo0_expectativa",
+      "elo1_diferencia",
+      "elo1_equilibrio",
+      "elo1_expectativa",
+      "dif_posicion",
+      "dif_ppp",
+      "dif_jugados",
+      "dif_diferencia_goles_temporada",
+      "dif_descanso",
+      "dif_forma_condicion",
+      "equilibrio_ppp",
+      "dif_previos_5",
+      "dif_puntos_5",
+      "dif_gf_5",
+      "dif_gc_5",
+      "dif_tiros_5",
+      "dif_tiros_arco_5",
+      "dif_tiros_contra_5",
+      "dif_arco_contra_5",
+      "dif_empate_5",
+      "dif_eficacia_ofensiva_5",
+      "dif_eficacia_defensiva_5",
+      "interaccion_HT_mercado_log_HD",
+      "interaccion_HT_mercado_log_AD",
+      "interaccion_HT_elo0_diferencia",
+      "interaccion_HT_elo1_diferencia",
+      "HT_igualado_bajos_goles",
+      "HT_igualado_equilibrio",
+      "poisson_HT_H",
+      "poisson_HT_D",
+      "poisson_HT_A"
+    ]
+  },
+  "prohibido": "usar goles finales, estadísticas finales o cuotas de cierre del partido actual",
+  "evaluacion_previamente_observada": true,
+  "filas_prueba": 1140,
+  "filas_entrenamiento_final": 9120
+}

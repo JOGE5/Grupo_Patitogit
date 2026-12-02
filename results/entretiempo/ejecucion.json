@@ -1,0 +1,38 @@
+[
+  {
+    "notebook": "09_preparacion_entretiempo.ipynb",
+    "segundos": 31.78,
+    "errores": 0,
+    "python": "/home/fabian/Escritorio/Grupo_Patitogit/.venv/bin/python"
+  },
+  {
+    "notebook": "10_logistica_entretiempo.ipynb",
+    "segundos": 35.14,
+    "errores": 0,
+    "python": "/home/fabian/Escritorio/Grupo_Patitogit/.venv/bin/python"
+  },
+  {
+    "notebook": "11_arbol_entretiempo.ipynb",
+    "segundos": 29.41,
+    "errores": 0,
+    "python": "/home/fabian/Escritorio/Grupo_Patitogit/.venv/bin/python"
+  },
+  {
+    "notebook": "12_random_forest_entretiempo.ipynb",
+    "segundos": 57.18,
+    "errores": 0,
+    "python": "/home/fabian/Escritorio/Grupo_Patitogit/.venv/bin/python"
+  },
+  {
+    "notebook": "13_xgboost_entretiempo.ipynb",
+    "segundos": 41.1,
+    "errores": 0,
+    "python": "/home/fabian/Escritorio/Grupo_Patitogit/.venv/bin/python"
+  },
+  {
+    "notebook": "14_comparacion_entretiempo.ipynb",
+    "segundos": 21.08,
+    "errores": 0,
+    "python": "/home/fabian/Escritorio/Grupo_Patitogit/.venv/bin/python"
+  }
+]

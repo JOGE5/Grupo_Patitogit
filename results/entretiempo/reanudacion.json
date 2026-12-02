@@ -1,0 +1,11 @@
+{
+  "sha256_caracteristicas": "3e4c5e9049a3befae4919a1874fca5b3b0dda2be54079ba5f52503faa17933c1",
+  "sha256_validacion_reutilizable": "8c388308bcd5ac9e007e10682a23630843ae3ae55b7b5e999318685cf9fe4745",
+  "sha256_codigo_inicial": "1047d60cddca6c2ca50a507c891de833c3596d26cc464038b7d1eb344badfd5c",
+  "familias_reutilizadas": [
+    "logistica",
+    "arbol",
+    "random_forest (Solo_HT y HT_cuotas)"
+  ],
+  "motivo": "Reutilización exacta por parámetros coincidentes, mismos datos y cortes. En conjuntos densos RF usa sqrt o 20% de variables; XGBoost usa árboles poco profundos y 80–320 iteraciones. Se reconstruye OOF y se comprueban métricas de todos los ganadores reutilizados."
+}

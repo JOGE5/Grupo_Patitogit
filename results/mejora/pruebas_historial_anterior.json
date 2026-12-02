@@ -1,0 +1,8 @@
+{
+  "estado": "OK",
+  "detalle": "Cambiar los resultados de una fecha y del futuro no modifica sus predictores previos; 60 historiales contrastados.",
+  "huellas": {
+    "datos/premier_league.csv": "f042042720b058864bd551c75efc7234618110cf6382d186e87617b96495b8f5",
+    "datos/preparados/partidos_preparados.csv": "959f51fdf13f7284fb297e176e613287aa3bc00edd3e1f62930c80c6986c7cc2"
+  }
+}

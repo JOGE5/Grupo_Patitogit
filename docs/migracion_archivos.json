@@ -1,0 +1,1411 @@
+{
+  "base": "749d5f8f",
+  "main_original": "c54e02444efd20bec168eea81b199eae8e2a7d2c",
+  "archivos": [
+    {
+      "origen": "Codigo/.gitkeep",
+      "destino": "docs/archivo_original/Codigo/.gitkeep",
+      "sha256_original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "origen": "Codigo/Modelos/modelo_real.py",
+      "destino": "docs/archivo_original/Codigo/Modelos/modelo_real.py",
+      "sha256_original": "406fdb0b6f6da3a2bbbc508d32bba99688f75a6eb49dc9ec95a7bee013d3aa53"
+    },
+    {
+      "origen": "Codigo/Pruebas_Simuladas/predecir.py",
+      "destino": "docs/archivo_original/Codigo/Pruebas_Simuladas/predecir.py",
+      "sha256_original": "64a535730dab17d3ad3171efbebd2a25a25893d8df887e19dfa377b29f356f58"
+    },
+    {
+      "origen": "Codigo/Pruebas_Simuladas/graficas.py",
+      "destino": "docs/archivo_original/Codigo/Pruebas_Simuladas/graficas.py",
+      "sha256_original": "e5a484d129e7ac7f8bab4ccf1358f7582a2ed9b9035b6403468b41dc08ebbbdc"
+    },
+    {
+      "origen": "Codigo/Pruebas_Simuladas/generar_datos.py",
+      "destino": "docs/archivo_original/Codigo/Pruebas_Simuladas/generar_datos.py",
+      "sha256_original": "5e8dc13d13345e5afbd9f1a3a811463d3dcfb48804d20092bf7b856cce3aa888"
+    },
+    {
+      "origen": "Codigo/Pruebas_Simuladas/modelo.py",
+      "destino": "docs/archivo_original/Codigo/Pruebas_Simuladas/modelo.py",
+      "sha256_original": "0df0dea1e3eb928f44d4e7bd77d3213a9d4e44b3c52dfc263b8b96fff0861a34"
+    },
+    {
+      "origen": "Codigo/Notebooks/Analisis_EDA_Partidos_Futbol.ipynb",
+      "destino": "docs/archivo_original/Codigo/Notebooks/Analisis_EDA_Partidos_Futbol.ipynb",
+      "sha256_original": "b3e65222f0c12a854095bedc7cc19a21ff017c0b4e22be1d589d6c86a16d9480"
+    },
+    {
+      "origen": "Codigo/Notebooks/03_arbol_regresio.ipynb",
+      "destino": "docs/archivo_original/Codigo/Notebooks/03_arbol_regresio.ipynb",
+      "sha256_original": "25055667ccdba1b2c158ebf20c0c2d0943188f9a2c482beae7d9ea93ed0b2f47"
+    },
+    {
+      "origen": "Codigo/Notebooks/02_arbol_decision.ipynb",
+      "destino": "docs/archivo_original/Codigo/Notebooks/02_arbol_decision.ipynb",
+      "sha256_original": "b1e4bbd26e4f62dc02b053a413b538a217f685f8cfe6a0c9cfea24594c583cb5"
+    },
+    {
+      "origen": "Codigo/Notebooks/01_regresion_logistica.ipynb",
+      "destino": "docs/archivo_original/Codigo/Notebooks/01_regresion_logistica.ipynb",
+      "sha256_original": "ef910a404b40f3ab0340210342cd55f823f8ca28144d14a7ab7727663864d499"
+    },
+    {
+      "origen": "Codigo/Notebooks/h4_02_KMeans_Imagen_Restauracion_Adaptado.ipynb",
+      "destino": "docs/archivo_original/Codigo/Notebooks/h4_02_KMeans_Imagen_Restauracion_Adaptado.ipynb",
+      "sha256_original": "42d7aa944722dcc4da2837ed99f68ea0e66ebf5d00d7b40a0960021975274871"
+    },
+    {
+      "origen": "Codigo/Notebooks/Grupo_Patitogit_partidos_clusters_kmeans.csv",
+      "destino": "docs/archivo_original/Codigo/Notebooks/Grupo_Patitogit_partidos_clusters_kmeans.csv",
+      "sha256_original": "c775e44e2d6a209b6c2f69bf96ffe9054d78219bccebe057dfb5939d9288f4a7"
+    },
+    {
+      "origen": "Codigo/Notebooks/04_regresion_lineal.ipynb",
+      "destino": "docs/archivo_original/Codigo/Notebooks/04_regresion_lineal.ipynb",
+      "sha256_original": "53efee4165de3343750d5d5333bc3b1c5a0ebab60001ce2f36adb8e8e0b2f026"
+    },
+    {
+      "origen": "Codigo/EDA/01_entendimiento_negocio.py",
+      "destino": "docs/archivo_original/Codigo/EDA/01_entendimiento_negocio.py",
+      "sha256_original": "d0047be7a11631cfbce36f5b9901c4ba02b7ac22e9bc8fe701d315229271634c"
+    },
+    {
+      "origen": "Codigo/EDA/04_distribucion_datos.py",
+      "destino": "docs/archivo_original/Codigo/EDA/04_distribucion_datos.py",
+      "sha256_original": "c4019bab43c789d9c0bd57014413776d393d810f6186655494d823987e95768e"
+    },
+    {
+      "origen": "Codigo/EDA/03_valores_atipicos_grafico.py",
+      "destino": "docs/archivo_original/Codigo/EDA/03_valores_atipicos_grafico.py",
+      "sha256_original": "1a3731c5bd5f73b878e0e3d665b9bb9633e954f8a38b3f156f62770e7d468e0e"
+    },
+    {
+      "origen": "Codigo/EDA/05_relaciones_variables.py",
+      "destino": "docs/archivo_original/Codigo/EDA/05_relaciones_variables.py",
+      "sha256_original": "2c964a83f47b3f2267513ac16fffe725b89bb979c63fb98ad151c7a6ef7012b0"
+    },
+    {
+      "origen": "Codigo/EDA/ver_partidos.py",
+      "destino": "docs/archivo_original/Codigo/EDA/ver_partidos.py",
+      "sha256_original": "5001d9660e396d198005f5c7305bbc2c9392722ec27e0f3644790bfd3921edda"
+    },
+    {
+      "origen": "Codigo/EDA/comparar_personas.py",
+      "destino": "docs/archivo_original/Codigo/EDA/comparar_personas.py",
+      "sha256_original": "a5a78f476a2f09a98faaff213bdbbf760b56813ad6eebfbb51185d4b84bde88a"
+    },
+    {
+      "origen": "Codigo/EDA/revisar_dataset.py",
+      "destino": "docs/archivo_original/Codigo/EDA/revisar_dataset.py",
+      "sha256_original": "6f8293eb272e065b7d923dd962f022253389d6e4737d40c1330969fa604a33ce"
+    },
+    {
+      "origen": "Codigo/EDA/02_datos_faltantes.py",
+      "destino": "docs/archivo_original/Codigo/EDA/02_datos_faltantes.py",
+      "sha256_original": "28360dfd83da4d971fc958e6aaef6611a819815868feb5b29ed30abcb9a2e76d"
+    },
+    {
+      "origen": "Codigo/Preparacion/preparar_datos.py",
+      "destino": "docs/archivo_original/Codigo/Preparacion/preparar_datos.py",
+      "sha256_original": "e1f46ad239b0756834bdf0dc7ad55702379ab97bc32adb5cb75b993097f1c5a7"
+    },
+    {
+      "origen": "Codigo/Preparacion/descargar_dataset.py",
+      "destino": "docs/archivo_original/Codigo/Preparacion/descargar_dataset.py",
+      "sha256_original": "d1affa40ea9aebc1da27ae6a89b93c1809b25c9c48ce567260cfd1d0d680ac31"
+    },
+    {
+      "origen": "Codigo/Preparacion/crear_variables.py",
+      "destino": "docs/archivo_original/Codigo/Preparacion/crear_variables.py",
+      "sha256_original": "39c49a89e1be08ceb7dd54a9961695ef8f228bb8f4cedfe0956d6543a01d1de0"
+    },
+    {
+      "origen": "Data/.gitkeep",
+      "destino": "docs/archivo_original/Data/.gitkeep",
+      "sha256_original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "origen": "Data/raw/predicciones_personas.csv",
+      "destino": "docs/archivo_original/Data/raw/predicciones_personas.csv",
+      "sha256_original": "bd117d3fca147b0dbd49710e04ce03e05ff2a30827edb6ce2ecaa84a70c0496f"
+    },
+    {
+      "origen": "Data/raw/la_liga.csv",
+      "destino": "docs/archivo_original/Data/raw/la_liga.csv",
+      "sha256_original": "4ca2e285f3ee0702f6bc55fcaa4f5a15cb3aef6220735a1d15398131e21d63f5"
+    },
+    {
+      "origen": "Data/processed/partidos_limpios.csv",
+      "destino": "docs/archivo_original/Data/processed/partidos_limpios.csv",
+      "sha256_original": "b962eb507bd74c9ac7b43c5acc49d11368d0ed3c2e869f26f8d14d6e2b538432"
+    },
+    {
+      "origen": "Data/processed/predicciones_personas_procesadas.csv",
+      "destino": "docs/archivo_original/Data/processed/predicciones_personas_procesadas.csv",
+      "sha256_original": "bd117d3fca147b0dbd49710e04ce03e05ff2a30827edb6ce2ecaa84a70c0496f"
+    },
+    {
+      "origen": "Data/processed/partidos_modelo.csv",
+      "destino": "docs/archivo_original/Data/processed/partidos_modelo.csv",
+      "sha256_original": "3c1f2982ce364bafd1a94681ab70d3823f2f0d55cbec591f8a20d1df93b93a5d"
+    },
+    {
+      "origen": "Documentacion/.gitkeep",
+      "destino": "docs/archivo_original/Documentacion/.gitkeep",
+      "sha256_original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "origen": "Documentacion/Notas/guia_defensa_mineria_datos.md",
+      "destino": "docs/archivo_original/Documentacion/Notas/guia_defensa_mineria_datos.md",
+      "sha256_original": "bd38e8505a2f8e2b5bb9713b28f932aa3882f2e6897c429087a1020775c1b045"
+    },
+    {
+      "origen": "Presentaciones/.gitkeep",
+      "destino": "docs/archivo_original/Presentaciones/.gitkeep",
+      "sha256_original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "origen": "Presentaciones/Graficos/04_distribucion_resultados.png",
+      "destino": "docs/archivo_original/Presentaciones/Graficos/04_distribucion_resultados.png",
+      "sha256_original": "ae1f42f4b1a7633b4c63df4b8faf49acad06911183cdfd01b9e5a10bdd18fdf5"
+    },
+    {
+      "origen": "Presentaciones/Graficos/03_valores_atipicos_boxplot.png",
+      "destino": "docs/archivo_original/Presentaciones/Graficos/03_valores_atipicos_boxplot.png",
+      "sha256_original": "009774bcef5a7e89aafcad5fa5ec1959655f64de27892720d4eedc4c9b26bc67"
+    },
+    {
+      "origen": "Presentaciones/Graficos/Figure_1.png",
+      "destino": "docs/archivo_original/Presentaciones/Graficos/Figure_1.png",
+      "sha256_original": "e40fd1512466ae315b26bb0249e2813976297642744c65c9db7bbdbed082d965"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/06_arbol_regresion.ipynb",
+      "destino": "docs/historico/resultados_anteriores/607613b1/06_arbol_regresion.ipynb",
+      "sha256_original": "2838e00e31ab5368e625e853f356b1e56a93620154c43c68eaef894befb0d62c"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/verificar_origen.py",
+      "destino": "docs/historico/resultados_anteriores/607613b1/verificar_origen.py",
+      "sha256_original": "650b129c4face8d4b931a68531694caa193dc2acaadd077214c8d286e6bfe61f"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/01_recoleccion_CORREGIDO.ipynb",
+      "destino": "docs/historico/resultados_anteriores/607613b1/01_recoleccion_CORREGIDO.ipynb",
+      "sha256_original": "367c6f72ac55e6e53dc3dd7a57bcbde54ff499dd992d7810ad20923c88195f64"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/generar_readme.py",
+      "destino": "docs/historico/resultados_anteriores/607613b1/generar_readme.py",
+      "sha256_original": "661a88c2f9f168b4fa4fd54fc319dc84821d30f21f2682de4ce7d66a359971a1"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/ejecutar_notebooks.py",
+      "destino": "docs/historico/resultados_anteriores/607613b1/ejecutar_notebooks.py",
+      "sha256_original": "23695a36d475816be560e880c84be230e653f813f0734145cf3c1a701ff2c3d0"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/08_kmeans.ipynb",
+      "destino": "docs/historico/resultados_anteriores/607613b1/08_kmeans.ipynb",
+      "sha256_original": "a1923cdb3bbc54e82f59dafa2dbfac5583275dd7dddd7e36349f28a9ce0bb37f"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/auditoria.py",
+      "destino": "docs/historico/resultados_anteriores/607613b1/auditoria.py",
+      "sha256_original": "1923679bffde4a450fe09539f686ffe75aef8c542194dde031394b53e2059ed6"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/07_regresion_lineal.ipynb",
+      "destino": "docs/historico/resultados_anteriores/607613b1/07_regresion_lineal.ipynb",
+      "sha256_original": "bd452519e692626152b6db7935b8a3b0aafe4820d9e1e05d9adda177a4edaf77"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/ejecucion.json",
+      "destino": "docs/historico/resultados_anteriores/607613b1/ejecucion.json",
+      "sha256_original": "70855cc6d99656a786cf7922c730dcadf777219de0914c05d25b0f795e899b0c"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/README.md",
+      "destino": "docs/historico/resultados_anteriores/607613b1/README.md",
+      "sha256_original": "150d6c51c494cb12017374da8a68aa38b69562543f78df33a7210a5704b743b5"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/pruebas.json",
+      "destino": "docs/historico/resultados_anteriores/607613b1/pruebas.json",
+      "sha256_original": "f8dcdbd37c5c302298cc3d0f8ae844d34195484fa03186cb791189886673eafe"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/03_preparacion_datos.ipynb",
+      "destino": "docs/historico/resultados_anteriores/607613b1/03_preparacion_datos.ipynb",
+      "sha256_original": "6077e56721fc0f39156aa073d007230f4260dc5715269f2ea1787fe7af66956a"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/requirements.txt",
+      "destino": "docs/historico/resultados_anteriores/607613b1/requirements.txt",
+      "sha256_original": "b0bdb0d31e063e27a963893c1837ba1dec5786411b400f525e117b3c4c13b3b7"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/verificacion_origen.csv",
+      "destino": "docs/historico/resultados_anteriores/607613b1/verificacion_origen.csv",
+      "sha256_original": "1fc18c757f3f3c8df72044297cab2b7cc815ab18dc7b2e08e5567a3e994621df"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/MANIFIESTO.json",
+      "destino": "docs/historico/resultados_anteriores/607613b1/MANIFIESTO.json",
+      "sha256_original": "19cd63affa1da30975e0b816c70dab9e8e612845a1eb6b61e76055c68ecdc25a"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/02_analisis_exploratorio.ipynb",
+      "destino": "docs/historico/resultados_anteriores/607613b1/02_analisis_exploratorio.ipynb",
+      "sha256_original": "d7e67fa84874298d2cccc9e49a25c21bb6aa33cb59b96a555704f4b22a5242f3"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/04_regresion_logistica.ipynb",
+      "destino": "docs/historico/resultados_anteriores/607613b1/04_regresion_logistica.ipynb",
+      "sha256_original": "cf335769e4aa6ffbdb90a773576a336ab618aa86de81de16ab8f6382be60c192"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/05_arbol_decision.ipynb",
+      "destino": "docs/historico/resultados_anteriores/607613b1/05_arbol_decision.ipynb",
+      "sha256_original": "10300c0b47f136d554f9859c8fbeff2e302fd918a86832a56b76ca11e44aa1dd"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/pruebas.py",
+      "destino": "docs/historico/resultados_anteriores/607613b1/pruebas.py",
+      "sha256_original": "fbcc7ec9305ed8db9bf9086332a0bfece69d10daa520d2e6d8277a33cc7f4397"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/validacion.json",
+      "destino": "docs/historico/resultados_anteriores/607613b1/validacion.json",
+      "sha256_original": "679767c13ac43edbd2e4643511380198a4618693d37daff4b6cd4801fc3ff0c6"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/76a31308/generar_readme.py",
+      "destino": "docs/historico/resultados_anteriores/76a31308/generar_readme.py",
+      "sha256_original": "4b6c573d8101492d0d7759a9caed3a31e5379537467ed13782303027874c16de"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/76a31308/README.md",
+      "destino": "docs/historico/resultados_anteriores/76a31308/README.md",
+      "sha256_original": "8beb2408caba3d2b71d24139e1193738b6d5a382c19b59104575dd0a337e50a6"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/76a31308/requirements.txt",
+      "destino": "docs/historico/resultados_anteriores/76a31308/requirements.txt",
+      "sha256_original": "76d5a24b8b803f85e679a3eb66ee31d5461ee66e6660dc94c12acbfd2ffb1f34"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/76a31308/MANIFIESTO.json",
+      "destino": "docs/historico/resultados_anteriores/76a31308/MANIFIESTO.json",
+      "sha256_original": "df48bea333492d31fbc924922755416548caa1b5b2448d8e2ac09f9655a75409"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/datos/modelos/regresion_logistica_validacion.csv",
+      "destino": "docs/historico/resultados_anteriores/607613b1/datos/modelos/regresion_logistica_validacion.csv",
+      "sha256_original": "189ab0c72007b1e3f6ecf893b7298607578d2d5dda217d22c73e7df1cfeb2ba4"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/datos/modelos/arbol_regresion_metricas.csv",
+      "destino": "docs/historico/resultados_anteriores/607613b1/datos/modelos/arbol_regresion_metricas.csv",
+      "sha256_original": "9823db04c60596b90fbfa748648b65f54fbc272b65d59d38063b7f2691065d78"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/datos/modelos/kmeans_partidos.csv",
+      "destino": "docs/historico/resultados_anteriores/607613b1/datos/modelos/kmeans_partidos.csv",
+      "sha256_original": "d2e381cd4034c6a9d4ee5296245e40759b6e1de5bcc34d9e3116f42a1d91b841"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/datos/modelos/regresion_lineal_predicciones.csv",
+      "destino": "docs/historico/resultados_anteriores/607613b1/datos/modelos/regresion_lineal_predicciones.csv",
+      "sha256_original": "ef3342b0cdb164f95aad2dc2379b7c7949665b6c36ee45bb36bb22ad79dc40c5"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/datos/modelos/arbol_decision_por_temporada.csv",
+      "destino": "docs/historico/resultados_anteriores/607613b1/datos/modelos/arbol_decision_por_temporada.csv",
+      "sha256_original": "f2011cfa670de7a7dbb5e69152572704c4742a3b257532b3ee26a1b09500fae5"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/datos/modelos/regresion_lineal_metricas.csv",
+      "destino": "docs/historico/resultados_anteriores/607613b1/datos/modelos/regresion_lineal_metricas.csv",
+      "sha256_original": "3b1fb2aa226e5c826d9bf347726af25bd69586a943e026d4ad2e4fb61ea3b213"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/datos/modelos/arbol_decision_metricas.csv",
+      "destino": "docs/historico/resultados_anteriores/607613b1/datos/modelos/arbol_decision_metricas.csv",
+      "sha256_original": "f2e8f9b1fa183b59cafc8ab155571f572be907dafbdb009f004f3ef9899b4baa"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/datos/modelos/kmeans_metricas.csv",
+      "destino": "docs/historico/resultados_anteriores/607613b1/datos/modelos/kmeans_metricas.csv",
+      "sha256_original": "0905e12ff66fc0d71df2b561baa7180d0085bc626f747d481292909187a9735b"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/datos/modelos/kmeans_resumen.json",
+      "destino": "docs/historico/resultados_anteriores/607613b1/datos/modelos/kmeans_resumen.json",
+      "sha256_original": "a5944c70eabb9fbd8d0d4b6279916004b4d1c1801ba23bd55bf0083f0c65c11c"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/datos/modelos/arbol_decision_reporte_clases.csv",
+      "destino": "docs/historico/resultados_anteriores/607613b1/datos/modelos/arbol_decision_reporte_clases.csv",
+      "sha256_original": "2a6a7dd269a68f95a713fb1d004dcfa0e500936ac50bd1247ff5389881b05175"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/datos/modelos/arbol_decision_validacion.csv",
+      "destino": "docs/historico/resultados_anteriores/607613b1/datos/modelos/arbol_decision_validacion.csv",
+      "sha256_original": "ac70c05d3ab829623e3f558377683ff54737a5f249e519a75a9a2f41101c7428"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/datos/modelos/arbol_regresion_validacion.csv",
+      "destino": "docs/historico/resultados_anteriores/607613b1/datos/modelos/arbol_regresion_validacion.csv",
+      "sha256_original": "a6d2caa3bc6053b7bc72a1f9b7235c3599347458c8f15704c68b2e36a6e02a56"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/datos/modelos/arbol_decision_predicciones.csv",
+      "destino": "docs/historico/resultados_anteriores/607613b1/datos/modelos/arbol_decision_predicciones.csv",
+      "sha256_original": "1f071975688b8bddb76c50d27ed4241fb74453cbe9a09b16ab68fd1966a678bb"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/datos/modelos/regresion_lineal_pvalores.csv",
+      "destino": "docs/historico/resultados_anteriores/607613b1/datos/modelos/regresion_lineal_pvalores.csv",
+      "sha256_original": "eb63a88f1e8429693e221858bb4a6e666e64c8b13d73e4444192286605ea863b"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/datos/modelos/regresion_logistica_reporte_clases.csv",
+      "destino": "docs/historico/resultados_anteriores/607613b1/datos/modelos/regresion_logistica_reporte_clases.csv",
+      "sha256_original": "0a31e3ef5d894acc680832a650ab35637f826a2b22c67c797031208498feab89"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/datos/modelos/regresion_logistica_seleccion.json",
+      "destino": "docs/historico/resultados_anteriores/607613b1/datos/modelos/regresion_logistica_seleccion.json",
+      "sha256_original": "8d957348d1e669bc2700aabd722a84a1c463e76646d1127a47e73ffc5bfe6844"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/datos/modelos/regresion_logistica_variables.csv",
+      "destino": "docs/historico/resultados_anteriores/607613b1/datos/modelos/regresion_logistica_variables.csv",
+      "sha256_original": "977f422e281693a4ac6b3c7709b63ea30c22883abf74ca0f0a69bad8910f482a"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/datos/modelos/kmeans_perfiles.csv",
+      "destino": "docs/historico/resultados_anteriores/607613b1/datos/modelos/kmeans_perfiles.csv",
+      "sha256_original": "5b388ff19ddfc42e28fa68c24a6c286e57b13fc811a6b8f2745b03b7bc5527a0"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/datos/modelos/arbol_regresion_predicciones.csv",
+      "destino": "docs/historico/resultados_anteriores/607613b1/datos/modelos/arbol_regresion_predicciones.csv",
+      "sha256_original": "9d58a85b12270c6b68a3ac4a98730cf89805db5bbf8039c22b8f7e1445f31d54"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/datos/modelos/arbol_decision_seleccion.json",
+      "destino": "docs/historico/resultados_anteriores/607613b1/datos/modelos/arbol_decision_seleccion.json",
+      "sha256_original": "6a33fe0ea2286a5b9c620847a0ec642df1c06d96c1433b504f15d66e001af1bb"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/datos/modelos/arbol_decision_variables.csv",
+      "destino": "docs/historico/resultados_anteriores/607613b1/datos/modelos/arbol_decision_variables.csv",
+      "sha256_original": "977f422e281693a4ac6b3c7709b63ea30c22883abf74ca0f0a69bad8910f482a"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/datos/modelos/regresion_logistica_por_temporada.csv",
+      "destino": "docs/historico/resultados_anteriores/607613b1/datos/modelos/regresion_logistica_por_temporada.csv",
+      "sha256_original": "0df7473bd2eab59bd35e68bd0445dcadafd33d5a5dbd4275fb1c6b95b0d0aa65"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/datos/modelos/regresion_logistica_predicciones.csv",
+      "destino": "docs/historico/resultados_anteriores/607613b1/datos/modelos/regresion_logistica_predicciones.csv",
+      "sha256_original": "9d779effeb85b166b89d4198d0474b0e28ec67338f27e1587a22ce465522ca18"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/datos/modelos/regresion_logistica_metricas.csv",
+      "destino": "docs/historico/resultados_anteriores/607613b1/datos/modelos/regresion_logistica_metricas.csv",
+      "sha256_original": "bbe24665c660dae2a7bf3df486650beecc259af79ddebebd0eef0ddf85bb96de"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/datos/preparados/medianas_entrenamiento.csv",
+      "destino": "docs/historico/resultados_anteriores/607613b1/datos/preparados/medianas_entrenamiento.csv",
+      "sha256_original": "12e36cf499a8e8a2cb1fbbc20f4eddbec8331f168b5bdc890c2011b32e569de4"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/datos/preparados/validacion.csv",
+      "destino": "docs/historico/resultados_anteriores/607613b1/datos/preparados/validacion.csv",
+      "sha256_original": "efabb8682281860adf235e6c33874524291b99b75b8ad13f6661b8afa0b78fcb"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/datos/preparados/entrenamiento.csv",
+      "destino": "docs/historico/resultados_anteriores/607613b1/datos/preparados/entrenamiento.csv",
+      "sha256_original": "e0543249a6924ff3b0eb306391fa931e391c1343e6e24bbc0d52c1b35ea8951f"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/datos/preparados/partidos_preparados.csv",
+      "destino": "docs/historico/resultados_anteriores/607613b1/datos/preparados/partidos_preparados.csv",
+      "sha256_original": "959f51fdf13f7284fb297e176e613287aa3bc00edd3e1f62930c80c6986c7cc2"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/datos/preparados/prueba.csv",
+      "destino": "docs/historico/resultados_anteriores/607613b1/datos/preparados/prueba.csv",
+      "sha256_original": "5b39c79c5cf9310faebe0c3d5e1775f006806354115cb149c344c3e1b630597d"
+    },
+    {
+      "origen": "PremierLeague/resultados_anteriores/607613b1/datos/preparados/variables_predictoras.csv",
+      "destino": "docs/historico/resultados_anteriores/607613b1/datos/preparados/variables_predictoras.csv",
+      "sha256_original": "977f422e281693a4ac6b3c7709b63ea30c22883abf74ca0f0a69bad8910f482a"
+    },
+    {
+      "origen": "PremierLeague/README.md",
+      "destino": "docs/historico/README_ENTRETIEMPO.md",
+      "sha256_original": "b9f1a310428baa98bb3c05772e2ef600aa6f39e90a5d8c6db767ccb48eb17754"
+    },
+    {
+      "origen": "PremierLeague/README_PREPARTIDO.md",
+      "destino": "docs/historico/README_PREPARTIDO.md",
+      "sha256_original": "8beb2408caba3d2b71d24139e1193738b6d5a382c19b59104575dd0a337e50a6"
+    },
+    {
+      "origen": "PremierLeague/requirements.txt",
+      "destino": "requirements.txt",
+      "sha256_original": "5dc4fdd7a2a3c4bde074fe39572fc4e47e105333f871a39415eed30dd94e856a"
+    },
+    {
+      "origen": "PremierLeague/datos/premier_league.csv",
+      "destino": "data/raw/premier_league.csv",
+      "sha256_original": "f042042720b058864bd551c75efc7234618110cf6382d186e87617b96495b8f5"
+    },
+    {
+      "origen": "PremierLeague/datos/preparados/medianas_entrenamiento.csv",
+      "destino": "data/processed/prepartido/medianas_entrenamiento.csv",
+      "sha256_original": "12e36cf499a8e8a2cb1fbbc20f4eddbec8331f168b5bdc890c2011b32e569de4"
+    },
+    {
+      "origen": "PremierLeague/datos/preparados/validacion.csv",
+      "destino": "data/processed/prepartido/validacion.csv",
+      "sha256_original": "efabb8682281860adf235e6c33874524291b99b75b8ad13f6661b8afa0b78fcb"
+    },
+    {
+      "origen": "PremierLeague/datos/preparados/entrenamiento.csv",
+      "destino": "data/processed/prepartido/entrenamiento.csv",
+      "sha256_original": "e0543249a6924ff3b0eb306391fa931e391c1343e6e24bbc0d52c1b35ea8951f"
+    },
+    {
+      "origen": "PremierLeague/datos/preparados/partidos_preparados.csv",
+      "destino": "data/processed/prepartido/partidos_preparados.csv",
+      "sha256_original": "959f51fdf13f7284fb297e176e613287aa3bc00edd3e1f62930c80c6986c7cc2"
+    },
+    {
+      "origen": "PremierLeague/datos/preparados/prueba.csv",
+      "destino": "data/processed/prepartido/prueba.csv",
+      "sha256_original": "5b39c79c5cf9310faebe0c3d5e1775f006806354115cb149c344c3e1b630597d"
+    },
+    {
+      "origen": "PremierLeague/datos/preparados/variables_predictoras.csv",
+      "destino": "data/processed/prepartido/variables_predictoras.csv",
+      "sha256_original": "977f422e281693a4ac6b3c7709b63ea30c22883abf74ca0f0a69bad8910f482a"
+    },
+    {
+      "origen": "PremierLeague/datos/modelos/regresion_logistica_validacion.csv",
+      "destino": "results/prepartido/regresion_logistica_validacion.csv",
+      "sha256_original": "189ab0c72007b1e3f6ecf893b7298607578d2d5dda217d22c73e7df1cfeb2ba4"
+    },
+    {
+      "origen": "PremierLeague/datos/modelos/arbol_regresion_metricas.csv",
+      "destino": "results/prepartido/arbol_regresion_metricas.csv",
+      "sha256_original": "9823db04c60596b90fbfa748648b65f54fbc272b65d59d38063b7f2691065d78"
+    },
+    {
+      "origen": "PremierLeague/datos/modelos/kmeans_partidos.csv",
+      "destino": "results/prepartido/kmeans_partidos.csv",
+      "sha256_original": "d2e381cd4034c6a9d4ee5296245e40759b6e1de5bcc34d9e3116f42a1d91b841"
+    },
+    {
+      "origen": "PremierLeague/datos/modelos/regresion_lineal_predicciones.csv",
+      "destino": "results/prepartido/regresion_lineal_predicciones.csv",
+      "sha256_original": "ef3342b0cdb164f95aad2dc2379b7c7949665b6c36ee45bb36bb22ad79dc40c5"
+    },
+    {
+      "origen": "PremierLeague/datos/modelos/arbol_decision_por_temporada.csv",
+      "destino": "results/prepartido/arbol_decision_por_temporada.csv",
+      "sha256_original": "f2011cfa670de7a7dbb5e69152572704c4742a3b257532b3ee26a1b09500fae5"
+    },
+    {
+      "origen": "PremierLeague/datos/modelos/regresion_lineal_metricas.csv",
+      "destino": "results/prepartido/regresion_lineal_metricas.csv",
+      "sha256_original": "3b1fb2aa226e5c826d9bf347726af25bd69586a943e026d4ad2e4fb61ea3b213"
+    },
+    {
+      "origen": "PremierLeague/datos/modelos/arbol_decision_metricas.csv",
+      "destino": "results/prepartido/arbol_decision_metricas.csv",
+      "sha256_original": "f2e8f9b1fa183b59cafc8ab155571f572be907dafbdb009f004f3ef9899b4baa"
+    },
+    {
+      "origen": "PremierLeague/datos/modelos/kmeans_metricas.csv",
+      "destino": "results/prepartido/kmeans_metricas.csv",
+      "sha256_original": "0905e12ff66fc0d71df2b561baa7180d0085bc626f747d481292909187a9735b"
+    },
+    {
+      "origen": "PremierLeague/datos/modelos/kmeans_resumen.json",
+      "destino": "results/prepartido/kmeans_resumen.json",
+      "sha256_original": "a5944c70eabb9fbd8d0d4b6279916004b4d1c1801ba23bd55bf0083f0c65c11c"
+    },
+    {
+      "origen": "PremierLeague/datos/modelos/arbol_decision_reporte_clases.csv",
+      "destino": "results/prepartido/arbol_decision_reporte_clases.csv",
+      "sha256_original": "2a6a7dd269a68f95a713fb1d004dcfa0e500936ac50bd1247ff5389881b05175"
+    },
+    {
+      "origen": "PremierLeague/datos/modelos/arbol_decision_validacion.csv",
+      "destino": "results/prepartido/arbol_decision_validacion.csv",
+      "sha256_original": "ac70c05d3ab829623e3f558377683ff54737a5f249e519a75a9a2f41101c7428"
+    },
+    {
+      "origen": "PremierLeague/datos/modelos/arbol_regresion_validacion.csv",
+      "destino": "results/prepartido/arbol_regresion_validacion.csv",
+      "sha256_original": "a6d2caa3bc6053b7bc72a1f9b7235c3599347458c8f15704c68b2e36a6e02a56"
+    },
+    {
+      "origen": "PremierLeague/datos/modelos/arbol_decision_predicciones.csv",
+      "destino": "results/prepartido/arbol_decision_predicciones.csv",
+      "sha256_original": "1f071975688b8bddb76c50d27ed4241fb74453cbe9a09b16ab68fd1966a678bb"
+    },
+    {
+      "origen": "PremierLeague/datos/modelos/regresion_lineal_pvalores.csv",
+      "destino": "results/prepartido/regresion_lineal_pvalores.csv",
+      "sha256_original": "eb63a88f1e8429693e221858bb4a6e666e64c8b13d73e4444192286605ea863b"
+    },
+    {
+      "origen": "PremierLeague/datos/modelos/regresion_logistica_reporte_clases.csv",
+      "destino": "results/prepartido/regresion_logistica_reporte_clases.csv",
+      "sha256_original": "0a31e3ef5d894acc680832a650ab35637f826a2b22c67c797031208498feab89"
+    },
+    {
+      "origen": "PremierLeague/datos/modelos/regresion_logistica_seleccion.json",
+      "destino": "results/prepartido/regresion_logistica_seleccion.json",
+      "sha256_original": "8d957348d1e669bc2700aabd722a84a1c463e76646d1127a47e73ffc5bfe6844"
+    },
+    {
+      "origen": "PremierLeague/datos/modelos/regresion_logistica_variables.csv",
+      "destino": "results/prepartido/regresion_logistica_variables.csv",
+      "sha256_original": "977f422e281693a4ac6b3c7709b63ea30c22883abf74ca0f0a69bad8910f482a"
+    },
+    {
+      "origen": "PremierLeague/datos/modelos/kmeans_perfiles.csv",
+      "destino": "results/prepartido/kmeans_perfiles.csv",
+      "sha256_original": "5b388ff19ddfc42e28fa68c24a6c286e57b13fc811a6b8f2745b03b7bc5527a0"
+    },
+    {
+      "origen": "PremierLeague/datos/modelos/arbol_regresion_predicciones.csv",
+      "destino": "results/prepartido/arbol_regresion_predicciones.csv",
+      "sha256_original": "9d58a85b12270c6b68a3ac4a98730cf89805db5bbf8039c22b8f7e1445f31d54"
+    },
+    {
+      "origen": "PremierLeague/datos/modelos/arbol_decision_seleccion.json",
+      "destino": "results/prepartido/arbol_decision_seleccion.json",
+      "sha256_original": "6a33fe0ea2286a5b9c620847a0ec642df1c06d96c1433b504f15d66e001af1bb"
+    },
+    {
+      "origen": "PremierLeague/datos/modelos/arbol_decision_variables.csv",
+      "destino": "results/prepartido/arbol_decision_variables.csv",
+      "sha256_original": "977f422e281693a4ac6b3c7709b63ea30c22883abf74ca0f0a69bad8910f482a"
+    },
+    {
+      "origen": "PremierLeague/datos/modelos/regresion_logistica_por_temporada.csv",
+      "destino": "results/prepartido/regresion_logistica_por_temporada.csv",
+      "sha256_original": "0df7473bd2eab59bd35e68bd0445dcadafd33d5a5dbd4275fb1c6b95b0d0aa65"
+    },
+    {
+      "origen": "PremierLeague/datos/modelos/regresion_logistica_predicciones.csv",
+      "destino": "results/prepartido/regresion_logistica_predicciones.csv",
+      "sha256_original": "9d779effeb85b166b89d4198d0474b0e28ec67338f27e1587a22ce465522ca18"
+    },
+    {
+      "origen": "PremierLeague/datos/modelos/regresion_logistica_metricas.csv",
+      "destino": "results/prepartido/regresion_logistica_metricas.csv",
+      "sha256_original": "bbe24665c660dae2a7bf3df486650beecc259af79ddebebd0eef0ddf85bb96de"
+    },
+    {
+      "origen": "PremierLeague/datos/eda/distribucion_resultados.csv",
+      "destino": "results/eda/distribucion_resultados.csv",
+      "sha256_original": "cc0dbc2a4fcc48924c9a5b3405b9b8cfb8e158019aacd8e7af52d136d90fe9ca"
+    },
+    {
+      "origen": "PremierLeague/datos/eda/resultados_por_temporada.csv",
+      "destino": "results/eda/resultados_por_temporada.csv",
+      "sha256_original": "baff8083bb74d6be2af2405440d460b8d79fd2eace8640c0aac19a00658bcb7b"
+    },
+    {
+      "origen": "PremierLeague/datos/eda/rendimiento_equipos.csv",
+      "destino": "results/eda/rendimiento_equipos.csv",
+      "sha256_original": "cb9acff3e35082978b470f906004c7407fcfd7ce253d35d795bc7ac5fbb8fbb9"
+    },
+    {
+      "origen": "PremierLeague/datos/eda/calidad_variables.csv",
+      "destino": "results/eda/calidad_variables.csv",
+      "sha256_original": "e7f47b80228a3c87cb37ee2b88b2c6a049329ff8cb6e62e4454f128c8abf2168"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/caracteristicas.csv",
+      "destino": "data/processed/mejora/caracteristicas.csv",
+      "sha256_original": "6338ce06118369ab7ed56100eee85b94941dbf8c13782182a3bc219783351fa9"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/conjuntos.json",
+      "destino": "data/processed/mejora/conjuntos.json",
+      "sha256_original": "f4dc1409404dbd48d708deb821e6bdc67bfe231f620d1230da8042d48e8adb24"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/probabilidades_cuotas.csv",
+      "destino": "data/processed/mejora/probabilidades_cuotas.csv",
+      "sha256_original": "21b609dadd70559f876dca92e88fda9a9ac37a0682cd57e0fa7eaeb5a5a24879"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/logistica_Historial_3__empates_clases.csv",
+      "destino": "results/mejora/logistica_Historial_3__empates_clases.csv",
+      "sha256_original": "9b64d3cb111c7e995dba3ee2a45037e07666e17a8fdac55b74aacbb8dc4b683c"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/logistica_seleccion.json",
+      "destino": "results/mejora/logistica_seleccion.json",
+      "sha256_original": "cde3aac703f261cc634c64b2ddd919ef2daf7f5ba23b2bd4e7eba1014fc7c499"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/arbol_folds.csv",
+      "destino": "results/mejora/arbol_folds.csv",
+      "sha256_original": "9ec7fab969ebbceefd3d2b7e6e34351b4825d3c0c0c8f8e1e3049ddb75d4bd51"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/arbol_Historial_3__empates_clases.csv",
+      "destino": "results/mejora/arbol_Historial_3__empates_clases.csv",
+      "sha256_original": "289d44e531154ee12e6f334506c4be94fab94e6908b7dd74ba1606e08aede41a"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/arbol_Historial_3__accuracy_clases.csv",
+      "destino": "results/mejora/arbol_Historial_3__accuracy_clases.csv",
+      "sha256_original": "397291571abd58926f73f1ac2d60bc117b58e99e89f4157fab7d5884928c0d8a"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/arbol_Historial_5__accuracy_clases.csv",
+      "destino": "results/mejora/arbol_Historial_5__accuracy_clases.csv",
+      "sha256_original": "f241c0f5b02d91ec6f159ffa065b12b9838cd37e3aacaccc1588e319ad4130ae"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/arbol_prueba.csv",
+      "destino": "results/mejora/arbol_prueba.csv",
+      "sha256_original": "62d84aa909ff6e0e40d240217a0c293158c1acffdc62103a6ae9d7fee1d63a84"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/logistica_Historial_5_cuotas__empates_clases.csv",
+      "destino": "results/mejora/logistica_Historial_5_cuotas__empates_clases.csv",
+      "sha256_original": "37fa56f53c1fb8cb0dc8101283f246df8801ec85ce8df74802958fdcdd656c1b"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/arbol_Solo_cuotas__accuracy_clases.csv",
+      "destino": "results/mejora/arbol_Solo_cuotas__accuracy_clases.csv",
+      "sha256_original": "071c769e8e359f7a910dd502a390500348664ee5138dab68e55787717d184c0e"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/logistica_Historial_5__empates_clases.csv",
+      "destino": "results/mejora/logistica_Historial_5__empates_clases.csv",
+      "sha256_original": "6214f660c6624b4f804fd6ca74dee31f1f06e56bae8ca9d2e0d073279458f101"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/resultados_por_temporada.csv",
+      "destino": "results/mejora/resultados_por_temporada.csv",
+      "sha256_original": "d418e0dc4ea330b28974fc8d2ef60239616a3ab6dafe9520a1bcd9654da1ad50"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/compatibilidad_arbol.json",
+      "destino": "results/mejora/compatibilidad_arbol.json",
+      "sha256_original": "f311d2ae11c6003b5fc566745e3f29e12c9a0ca5295999d8b0f9a4487db6ebdd"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/baseline_mercado_predicciones.csv",
+      "destino": "results/mejora/baseline_mercado_predicciones.csv",
+      "sha256_original": "e06996427dfe3e9e07fd68c5d8a4b20cde77bd82166f0c33d36cca85c682bf7b"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/arbol_Historial_10__accuracy_clases.csv",
+      "destino": "results/mejora/arbol_Historial_10__accuracy_clases.csv",
+      "sha256_original": "5ad80799e49dcf27ee1c3633b0c2ba49ec63ce6c0825d1d6e6568177603d99f4"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/pruebas_historial_anterior.json",
+      "destino": "results/mejora/pruebas_historial_anterior.json",
+      "sha256_original": "2d52909f1eb2eb4d3d60c230d21d56c341fd1c36ef49045bcbe3952efbe86cd4"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/logistica_Solo_cuotas__accuracy_clases.csv",
+      "destino": "results/mejora/logistica_Solo_cuotas__accuracy_clases.csv",
+      "sha256_original": "9bd195f5c39745bd84e53fddf83cded08763287499c537e270583fe05a8e30cf"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/logistica_cache.json",
+      "destino": "results/mejora/logistica_cache.json",
+      "sha256_original": "99745830e73451713e31252cdc4c1b7b0d85e543a93458b2b192d3b8234bf559"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/calidad_estadisticas.csv",
+      "destino": "results/mejora/calidad_estadisticas.csv",
+      "sha256_original": "066cc991a7388bef612c028a1a5e820d83bebdf028758da8c6abfad025486ccc"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/arbol_Original_sin_cuotas__accuracy_clases.csv",
+      "destino": "results/mejora/arbol_Original_sin_cuotas__accuracy_clases.csv",
+      "sha256_original": "240b56eb0d501fdbd98eedbf31f7aa51a88b3e89f08f9f12db43698e223bdb8b"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/logistica_progreso.json",
+      "destino": "results/mejora/logistica_progreso.json",
+      "sha256_original": "4f455946b6d72e758414b37afd2daac1acaf91af0b6dd639ea22aa6f64f11141"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/logistica_Historial_10__accuracy_clases.csv",
+      "destino": "results/mejora/logistica_Historial_10__accuracy_clases.csv",
+      "sha256_original": "55fc8f7d77757b2b4db73d21ad031c8f04a61f27eaabe5184c02250b25358003"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/logistica_Multiventana__accuracy_clases.csv",
+      "destino": "results/mejora/logistica_Multiventana__accuracy_clases.csv",
+      "sha256_original": "ef96900faabe773c31ee1e98a949438a609132d6543098eee30bfc77ba6b5f49"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/arbol_seleccion.json",
+      "destino": "results/mejora/arbol_seleccion.json",
+      "sha256_original": "d9b75b993d63f722d613985b1dea69cf8ab45e01c2255c9697922be7ac1fd18e"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/arbol_Multiventana__empates_clases.csv",
+      "destino": "results/mejora/arbol_Multiventana__empates_clases.csv",
+      "sha256_original": "289d44e531154ee12e6f334506c4be94fab94e6908b7dd74ba1606e08aede41a"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/logistica_Original_sin_cuotas__empates_clases.csv",
+      "destino": "results/mejora/logistica_Original_sin_cuotas__empates_clases.csv",
+      "sha256_original": "f956f2c51ba5550aba6e6a669eaf0ba856657a6035a80961a5872ce2a019502a"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/logistica_bloqueo.json",
+      "destino": "results/mejora/logistica_bloqueo.json",
+      "sha256_original": "c2db664a622c7a5c3f6ffc5c19cb29e76bb36f2c08c3fe1fb36d7bd3aaf3a7da"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/cobertura_fuentes.csv",
+      "destino": "results/mejora/cobertura_fuentes.csv",
+      "sha256_original": "548cfba99dd9f5e72698996857ed1ef29620cb6ebe0707d829c86208f19deb7b"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/arbol_Multiventana__accuracy_clases.csv",
+      "destino": "results/mejora/arbol_Multiventana__accuracy_clases.csv",
+      "sha256_original": "be9437305fa36f9bfeba518a6470c7ee8e94981cfc78ec8b6bbe671c553bca10"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/logistica_folds.csv",
+      "destino": "results/mejora/logistica_folds.csv",
+      "sha256_original": "d190dc5e6cef0631d8f61ffe7180a2a4213f0963286100c5a92d3c2efb3c2a81"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/compatibilidad_baseline.json",
+      "destino": "results/mejora/compatibilidad_baseline.json",
+      "sha256_original": "5067804b777b6d81f6f252722f0c3e6e6b6c8ccadbf7bd0082cba04a266c2cb6"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/pruebas.json",
+      "destino": "results/mejora/pruebas.json",
+      "sha256_original": "67458dd05395b2524e9ea4453470ef09d41245dc709219f8e87093974ac5d2f0"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/logistica_Historial_5_cuotas__accuracy_clases.csv",
+      "destino": "results/mejora/logistica_Historial_5_cuotas__accuracy_clases.csv",
+      "sha256_original": "00fca9f21df43b2b711d379c63e36f8a73f4f80c56ef532706c10cb2d025257a"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/pruebas_caracteristicas.json",
+      "destino": "results/mejora/pruebas_caracteristicas.json",
+      "sha256_original": "864915568f7bd0f7d67abf71f8f68a9e636e4db5b47f71c9d12bde630a7a9cac"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/logistica_Historial_10__empates_clases.csv",
+      "destino": "results/mejora/logistica_Historial_10__empates_clases.csv",
+      "sha256_original": "230dafb8ac83091e98b582f6228c57375dd189dc5aa9d6466b9108885aebc0fd"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/arbol_predicciones.csv",
+      "destino": "results/mejora/arbol_predicciones.csv",
+      "sha256_original": "c6b824bfaace81b3dcfd868e9356fdafca7f99e476f50d8d896ba262a295a72a"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/arbol_Multiventana_cuotas__accuracy_clases.csv",
+      "destino": "results/mejora/arbol_Multiventana_cuotas__accuracy_clases.csv",
+      "sha256_original": "e697572832957209646e87f697b89532e77f9874d613ca5a72387f5eb8a5e5d6"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/arbol_cache.json",
+      "destino": "results/mejora/arbol_cache.json",
+      "sha256_original": "9d43ff15798b55b268e9deccbb171c2fa55ea40746a5bf8d724a0371bbf35d9c"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/arbol_Historial_5_cuotas__accuracy_clases.csv",
+      "destino": "results/mejora/arbol_Historial_5_cuotas__accuracy_clases.csv",
+      "sha256_original": "c7e94a4bed31e1ae84683d8067f5b6aac83d8ef55b7d82b8d7c8c32a325cb390"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/logistica_predicciones.csv",
+      "destino": "results/mejora/logistica_predicciones.csv",
+      "sha256_original": "792fb66c689241a0ee49cd7c522874f3b480f539d276820bae9ba48f1072f60b"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/logistica_Historial_3__accuracy_clases.csv",
+      "destino": "results/mejora/logistica_Historial_3__accuracy_clases.csv",
+      "sha256_original": "6808aabb68fae3b9f32d3703d761569879cf6266d83d80752589ae3019bd63d3"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/arbol_Historial_5__empates_clases.csv",
+      "destino": "results/mejora/arbol_Historial_5__empates_clases.csv",
+      "sha256_original": "289d44e531154ee12e6f334506c4be94fab94e6908b7dd74ba1606e08aede41a"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/calidad_cuotas.csv",
+      "destino": "results/mejora/calidad_cuotas.csv",
+      "sha256_original": "304c5fafcdec07d57a629701b0b80296ec0d6dd4664d76e095e8f11c31bd5061"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/arbol_bloqueo.json",
+      "destino": "results/mejora/arbol_bloqueo.json",
+      "sha256_original": "d1b667e59ca8b7bd03bc890529f6621ef174f2c46029303e1cd347b87b2bac9c"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/logistica_prueba.csv",
+      "destino": "results/mejora/logistica_prueba.csv",
+      "sha256_original": "9f203e20507bd115122b49fe4774d32f0daec643ddf5e01da883a7f22d52ef3d"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/arbol_Solo_cuotas__empates_clases.csv",
+      "destino": "results/mejora/arbol_Solo_cuotas__empates_clases.csv",
+      "sha256_original": "cdc171a656114e53c5e34adbd235051d0f94141fbd845102a04edfb2452c7f39"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/logistica_Multiventana__empates_clases.csv",
+      "destino": "results/mejora/logistica_Multiventana__empates_clases.csv",
+      "sha256_original": "52812b4be17b8b8b7ea909d5988f9756ff72506c2de06d1f94d6d3eef9316273"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/logistica_Original_sin_cuotas__accuracy_clases.csv",
+      "destino": "results/mejora/logistica_Original_sin_cuotas__accuracy_clases.csv",
+      "sha256_original": "96d5eaed3e46111b95d9dbf8f9756eeabc53765600ad2654aec2f094e4befcf6"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/arbol_Multiventana_cuotas__empates_clases.csv",
+      "destino": "results/mejora/arbol_Multiventana_cuotas__empates_clases.csv",
+      "sha256_original": "52396a00f1df351ba87b91fd4e297f2f5442f31fab3f3e97920966e353b9fabb"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/arbol_progreso.json",
+      "destino": "results/mejora/arbol_progreso.json",
+      "sha256_original": "377d8163a46d019d83dd24431e21122a615dda750b0df973e3831c2b8f4f81a3"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/arbol_validacion.csv",
+      "destino": "results/mejora/arbol_validacion.csv",
+      "sha256_original": "0db2a40efe3b165de8011e497e7e496fe064157281a058f03be158893e72a168"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/logistica_Solo_cuotas__empates_clases.csv",
+      "destino": "results/mejora/logistica_Solo_cuotas__empates_clases.csv",
+      "sha256_original": "cec9c380d85093b266d4d93da1c19d46624f2ab95fecd654b29e3115593267ce"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/protocolo.json",
+      "destino": "results/mejora/protocolo.json",
+      "sha256_original": "826031add4c9fe4e06e8a5325b36a21c9b0d1c0065643fb899ca6e76481c3692"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/arbol_Historial_10__empates_clases.csv",
+      "destino": "results/mejora/arbol_Historial_10__empates_clases.csv",
+      "sha256_original": "10411b1f5e6eb0c9ee98d7534608e2ce2eea037501276adda4f39be956206980"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/logistica_Multiventana_cuotas__empates_clases.csv",
+      "destino": "results/mejora/logistica_Multiventana_cuotas__empates_clases.csv",
+      "sha256_original": "dac74f49e5f60f3006f09b27a1e94e17d82a93c061b37763ced7bc96a4743e4a"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/logistica_validacion.csv",
+      "destino": "results/mejora/logistica_validacion.csv",
+      "sha256_original": "60709c482b19dbc50c838d850255b545c56ac82ee9ecca5264e53a7d04ea2bcb"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/logistica_Historial_5__accuracy_clases.csv",
+      "destino": "results/mejora/logistica_Historial_5__accuracy_clases.csv",
+      "sha256_original": "b6f2d26bb3ff62b1fe02f11422cb6ececf9a07a61507d31f4dc1e28ffc23f3ea"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/arbol_Historial_5_cuotas__empates_clases.csv",
+      "destino": "results/mejora/arbol_Historial_5_cuotas__empates_clases.csv",
+      "sha256_original": "cdc171a656114e53c5e34adbd235051d0f94141fbd845102a04edfb2452c7f39"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/baseline_mercado.json",
+      "destino": "results/mejora/baseline_mercado.json",
+      "sha256_original": "1595be5237dca642aa7703accd0d27c4ac9d18dbdf26a11698ae72d33ce6af64"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/logistica_Multiventana_cuotas__accuracy_clases.csv",
+      "destino": "results/mejora/logistica_Multiventana_cuotas__accuracy_clases.csv",
+      "sha256_original": "cae3173f8e82a15e7106e0c9c085b7020b798f7dfee3abfe13bb9707899018b2"
+    },
+    {
+      "origen": "PremierLeague/datos/mejora/arbol_Original_sin_cuotas__empates_clases.csv",
+      "destino": "results/mejora/arbol_Original_sin_cuotas__empates_clases.csv",
+      "sha256_original": "a5da165244ddeb7e881a4ae671a15b7b1ee9da3c7166d81c05cfd5d426f9d1ed"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/caracteristicas.csv",
+      "destino": "data/processed/entretiempo/caracteristicas.csv",
+      "sha256_original": "3e4c5e9049a3befae4919a1874fca5b3b0dda2be54079ba5f52503faa17933c1"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/conjuntos.json",
+      "destino": "data/processed/entretiempo/conjuntos.json",
+      "sha256_original": "8c797e413b9a7706a5ad6384ff7e82c04b681ddcd74fc9407e04dd4b8b6b6621"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/fuente_cuotas_goles.csv",
+      "destino": "data/processed/entretiempo/fuente_cuotas_goles.csv",
+      "sha256_original": "5cb63d235325760c21b6b1d66c61ae7b4fb7320e0edecdb802a51ca1e7be2246"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/ensamble_prueba.json",
+      "destino": "results/entretiempo/ensamble_prueba.json",
+      "sha256_original": "de69b071cacf1590c3093b56fa39016d01726a35ee22db5df48b8b9e36d61523"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/referencias_predicciones.csv",
+      "destino": "results/entretiempo/referencias_predicciones.csv",
+      "sha256_original": "8bfe0a39630b38cefd65550f34d13a0822d4a0acb4becdfd3bd3a6cf3d74dbe1"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/comparacion.csv",
+      "destino": "results/entretiempo/comparacion.csv",
+      "sha256_original": "a7a2862cc20538d38f1e6ca46286d4fc8543cc932edf13bd9e6306ffa32f6b67"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/plan_preliminar_bosques_grandes.json",
+      "destino": "results/entretiempo/plan_preliminar_bosques_grandes.json",
+      "sha256_original": "d7b7ef6a9250c19f3f461782cff1e9ba56f3e6c426665f6f244b921eb297e274"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/xgboost_segmentos.csv",
+      "destino": "results/entretiempo/xgboost_segmentos.csv",
+      "sha256_original": "af73fecc8741a68e9004af48ef3f9d111717b5861d984fc05347cbf786044a74"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/resumen.json",
+      "destino": "results/entretiempo/resumen.json",
+      "sha256_original": "474291de81d13e65abf2037e440a971675ba34bb3c4080d3e0fca13c26c262bd"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/arbol_prueba.csv",
+      "destino": "results/entretiempo/arbol_prueba.csv",
+      "sha256_original": "2becd5fbe881ae6a0d6bdfb2b7eb47cc0c5015ad4698ea6873ad9bc6f21fee44"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/bloqueo.json",
+      "destino": "results/entretiempo/bloqueo.json",
+      "sha256_original": "1cc51c0b45d6d5d63e12bcfc02efc8b338332d4a969fc97102a46440c5aab3ee"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/arbol_segmentos.csv",
+      "destino": "results/entretiempo/arbol_segmentos.csv",
+      "sha256_original": "92bfc6df0744e1d3f236c2b323dcf23e5b93dba563a82053b26ac903d7643c4c"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/resultados_por_temporada.csv",
+      "destino": "results/entretiempo/resultados_por_temporada.csv",
+      "sha256_original": "8178bb314a2ef229e6db66b39a3bcc7b17f126f857269bdd60692324517a9ca3"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/origen.json",
+      "destino": "results/entretiempo/origen.json",
+      "sha256_original": "c57f8b5d127cd82fc51fdf68a715ad671e4755744dcdd321412430f3decd2d21"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/logistica_segmentos.csv",
+      "destino": "results/entretiempo/logistica_segmentos.csv",
+      "sha256_original": "9af6b38e21e6dd93dc16134d32f7d7af41f6865f08835a4db4defc605b5e6dd7"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/progreso.json",
+      "destino": "results/entretiempo/progreso.json",
+      "sha256_original": "97ad500200cd01cfed3280d8a5f53f4ccd4d577d1c6584b200b619bbf9ff7328"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/random_forest_clases.csv",
+      "destino": "results/entretiempo/random_forest_clases.csv",
+      "sha256_original": "e7f18ece1f030b7a31110d9bee6c673d33975364577bfe6f7f17ae4c73e08b23"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/random_forest_modelo.joblib",
+      "destino": "results/entretiempo/random_forest_modelo.joblib",
+      "sha256_original": "b4898f2c4701c16b2ddbe1eb23d1c3d34cd5f1960145a9cdbc4cf8fea78e715f"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/plan_busqueda_inicial.json",
+      "destino": "results/entretiempo/plan_busqueda_inicial.json",
+      "sha256_original": "67baed96c848e6077378ab6c4623420949bbaed59a2bf2aa67c7fade3cfb492b"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/random_forest_predicciones.csv",
+      "destino": "results/entretiempo/random_forest_predicciones.csv",
+      "sha256_original": "2fbe2ba75773c8b32db7a70565bbeaf58834b5ecd61ced6b5829d705f7d29de7"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/logistica_clases.csv",
+      "destino": "results/entretiempo/logistica_clases.csv",
+      "sha256_original": "7df4b4f05e46494449df411d6e02e6ee4853eb9d14f3e982255293ef8dbe5947"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/validacion_preliminar_densidad.csv",
+      "destino": "results/entretiempo/validacion_preliminar_densidad.csv",
+      "sha256_original": "8c388308bcd5ac9e007e10682a23630843ae3ae55b7b5e999318685cf9fe4745"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/validacion_preliminar_bosques_grandes.csv",
+      "destino": "results/entretiempo/validacion_preliminar_bosques_grandes.csv",
+      "sha256_original": "ad99fe1d92235e3b447d68ff6bd59a7c40fe20bb14d7f406c2717746b6ff7462"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/validacion.csv",
+      "destino": "results/entretiempo/validacion.csv",
+      "sha256_original": "1af7225d7c7dedd371f2cabb25ba8b25be98b26a68e87cad580d325746e485bf"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/ensamble_predicciones.csv",
+      "destino": "results/entretiempo/ensamble_predicciones.csv",
+      "sha256_original": "ce2bda6aaade7cafbf8b3b2f695e8ebdce9a9c39492dcaf20ec834c04c2781f8"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/ejecucion.json",
+      "destino": "results/entretiempo/ejecucion.json",
+      "sha256_original": "2c35878cdb717f6f63b8a832f925c55fe31234d046a01b65b72b138cad2bcebb"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/xgboost_prueba.csv",
+      "destino": "results/entretiempo/xgboost_prueba.csv",
+      "sha256_original": "6a39f183901e4e9fdf287879bf933c874a98d717245bf862f74d5074933d92bf"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/folds.csv",
+      "destino": "results/entretiempo/folds.csv",
+      "sha256_original": "c3fad7d597c796757cbaf7207fc2372eca90bea2335bff5b99820e3a95c54bd3"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/seleccion.json",
+      "destino": "results/entretiempo/seleccion.json",
+      "sha256_original": "b43813b33b63a4a403321b6161fd42a3e8e04226629a5cef3cb2440d43c1b461"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/arbol_clases.csv",
+      "destino": "results/entretiempo/arbol_clases.csv",
+      "sha256_original": "6e0ed410317b305164571b14aacf74f917a44f21d1ce2ead4b0176ed20c4f039"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/oof_probabilidades.npz",
+      "destino": "results/entretiempo/oof_probabilidades.npz",
+      "sha256_original": "60b259e109770d190530869b52e14efeff5fd0490866bb074df86ec64e92466d"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/validacion_busqueda_inicial.csv",
+      "destino": "results/entretiempo/validacion_busqueda_inicial.csv",
+      "sha256_original": "7912a8e663153aef0a2df98b49492797a25cb08d7da292c3fa858ff76092a024"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/arbol_modelo.joblib",
+      "destino": "results/entretiempo/arbol_modelo.joblib",
+      "sha256_original": "8b160356e4266bb6350bccb240cff7a6d25e7fdaf32dc36389566f07c5732bea"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/random_forest_prueba.csv",
+      "destino": "results/entretiempo/random_forest_prueba.csv",
+      "sha256_original": "a84f0b26f056ff12f332c71eedb4b0ab7d24d9b1339113330cd67b8b76110668"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/ensamble_seleccion.json",
+      "destino": "results/entretiempo/ensamble_seleccion.json",
+      "sha256_original": "3f33aab4721738e93764f40246e67c9340a035e1c0caf5fd996345c524c19046"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/referencias.csv",
+      "destino": "results/entretiempo/referencias.csv",
+      "sha256_original": "dd6fd6c3336ba852713e6d6ea0ba10ccf901b7d3e3e530fb56d4f9f1cf439941"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/pruebas.json",
+      "destino": "results/entretiempo/pruebas.json",
+      "sha256_original": "fd479125fe1bd0092e01c417181e2daf1f1cc12c86681fbae4d88eef28ec0454"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/plan_busqueda.json",
+      "destino": "results/entretiempo/plan_busqueda.json",
+      "sha256_original": "572e9a76754cbe54bc1467fa6a49208d7e2122b58a57a747cbdf66aa8da46eb4"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/pruebas_caracteristicas.json",
+      "destino": "results/entretiempo/pruebas_caracteristicas.json",
+      "sha256_original": "6c126a9576d27d5b21a282212f942ad3b0e8831fa1438abd65b0112949190f29"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/arbol_predicciones.csv",
+      "destino": "results/entretiempo/arbol_predicciones.csv",
+      "sha256_original": "2261963e27ac4f331230ea4c19fac3e0ee67a389214d5fa07800eac656b3a0d7"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/logistica_predicciones.csv",
+      "destino": "results/entretiempo/logistica_predicciones.csv",
+      "sha256_original": "e103f830f04f28e470174a2e4a88b7cf2c2cb42c97cd5c8c46d67a38a5d27834"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/random_forest_segmentos.csv",
+      "destino": "results/entretiempo/random_forest_segmentos.csv",
+      "sha256_original": "372688af396a451b2c2c297c81d16018ccfbe6df857c3e0c881ef9e399d22f77"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/xgboost_modelo.joblib",
+      "destino": "results/entretiempo/xgboost_modelo.joblib",
+      "sha256_original": "2bdbdb98e45544e47eaafa7dd3b14b497babd9678af638677891d610b17bdc7f"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/verificacion_origen.csv",
+      "destino": "results/entretiempo/verificacion_origen.csv",
+      "sha256_original": "1fc18c757f3f3c8df72044297cab2b7cc815ab18dc7b2e08e5567a3e994621df"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/plan_preliminar_densidad.json",
+      "destino": "results/entretiempo/plan_preliminar_densidad.json",
+      "sha256_original": "db656c500b0615c064515a0f0296b0b1ceaa1c845221fc6312e23820221b3b34"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/oof_etiquetas.csv",
+      "destino": "results/entretiempo/oof_etiquetas.csv",
+      "sha256_original": "d6117869ee3aae0bf8a518d280d627a5beea2f8cdbecd3c7b8e64c23dd09b9d1"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/logistica_prueba.csv",
+      "destino": "results/entretiempo/logistica_prueba.csv",
+      "sha256_original": "fe5c1ba44d4a226cb0f0eafcb1a596fcdf5e3dfa190b4173889c823cd4f95284"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/calidad.json",
+      "destino": "results/entretiempo/calidad.json",
+      "sha256_original": "64d58fb983479c73722cd5ddd9d9b5a52089f1462154743d4555f8f9dd28b7cd"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/validacion_reutilizable.csv",
+      "destino": "results/entretiempo/validacion_reutilizable.csv",
+      "sha256_original": "8c388308bcd5ac9e007e10682a23630843ae3ae55b7b5e999318685cf9fe4745"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/xgboost_clases.csv",
+      "destino": "results/entretiempo/xgboost_clases.csv",
+      "sha256_original": "9447d81d2bdfd4562020174c7749491bf8b496dc240888d410b1d4a38ea41d42"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/reanudacion.json",
+      "destino": "results/entretiempo/reanudacion.json",
+      "sha256_original": "ab6dc83e59aeda9a3c4624fdc40c4b063ef7fa4adb19dc90294e570bc2173589"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/xgboost_predicciones.csv",
+      "destino": "results/entretiempo/xgboost_predicciones.csv",
+      "sha256_original": "f1df55e3f914a9a448b1b91748306448a13fbbeaaf56b2c58a4a66823299a2e1"
+    },
+    {
+      "origen": "PremierLeague/datos/entretiempo/logistica_modelo.joblib",
+      "destino": "results/entretiempo/logistica_modelo.joblib",
+      "sha256_original": "ee578cc904f12870132167ad003bd8f90aeacdb5755309d445b52e4d01383f5d"
+    },
+    {
+      "origen": "PremierLeague/datos/ejecucion.json",
+      "destino": "results/auditorias/ejecucion.json",
+      "sha256_original": "8ce9cbd276acd4b44dee3978bf0fa2f8b6cf4afe6b3c22da014aa51419c8d666"
+    },
+    {
+      "origen": "PremierLeague/datos/pruebas.json",
+      "destino": "results/auditorias/pruebas.json",
+      "sha256_original": "ff6a8c65b5fcf266ab87bde0beb9708d37a24136da104c1164f89389b2ccedb2"
+    },
+    {
+      "origen": "PremierLeague/datos/verificacion_origen.csv",
+      "destino": "results/auditorias/verificacion_origen.csv",
+      "sha256_original": "1fc18c757f3f3c8df72044297cab2b7cc815ab18dc7b2e08e5567a3e994621df"
+    },
+    {
+      "origen": "PremierLeague/datos/validacion.json",
+      "destino": "results/auditorias/validacion.json",
+      "sha256_original": "679767c13ac43edbd2e4643511380198a4618693d37daff4b6cd4801fc3ff0c6"
+    },
+    {
+      "origen": "PremierLeague/06_arbol_regresion.ipynb",
+      "destino": "notebooks/06_arbol_regresion.ipynb",
+      "sha256_original": "366b668fac0836c28c6d058f465fe784c5154654726a81d4e6e0af3c6d30d466"
+    },
+    {
+      "origen": "PremierLeague/10_logistica_entretiempo.ipynb",
+      "destino": "notebooks/10_logistica_entretiempo.ipynb",
+      "sha256_original": "dba1c5114ae3ff42205eed7b8b39711fd52cee08f8210eb0dfd7134d7f4b6138"
+    },
+    {
+      "origen": "PremierLeague/12_random_forest_entretiempo.ipynb",
+      "destino": "notebooks/12_random_forest_entretiempo.ipynb",
+      "sha256_original": "ad5444a5f79fedb0454910161428e69346e554ee5666fbf81862e0dcd0406094"
+    },
+    {
+      "origen": "PremierLeague/11_arbol_entretiempo.ipynb",
+      "destino": "notebooks/11_arbol_entretiempo.ipynb",
+      "sha256_original": "529df6d85751df5120cab1a76fa8102048c8764e2ffa57e45fc1c70f2ff462ad"
+    },
+    {
+      "origen": "PremierLeague/01_recoleccion_CORREGIDO.ipynb",
+      "destino": "notebooks/01_recoleccion_CORREGIDO.ipynb",
+      "sha256_original": "ee2dda2c8d3a3beff27403a2839ac12c8c60908e077f3d278b175897c7c81954"
+    },
+    {
+      "origen": "PremierLeague/08_kmeans.ipynb",
+      "destino": "notebooks/08_kmeans.ipynb",
+      "sha256_original": "16376a6d4b5ee17c84b7223bac36a61ec6b17cd6b5d9aed1da9f862595ab7f66"
+    },
+    {
+      "origen": "PremierLeague/14_comparacion_entretiempo.ipynb",
+      "destino": "notebooks/14_comparacion_entretiempo.ipynb",
+      "sha256_original": "056251b26d56b0e5024b60f9e7775d79120e7ec5a25b8dc21ade8b26ad61d760"
+    },
+    {
+      "origen": "PremierLeague/07_regresion_lineal.ipynb",
+      "destino": "notebooks/07_regresion_lineal.ipynb",
+      "sha256_original": "bf3f66a58d98d4703382193062d1af5f53c470f985bf45966363a7984960afa1"
+    },
+    {
+      "origen": "PremierLeague/13_xgboost_entretiempo.ipynb",
+      "destino": "notebooks/13_xgboost_entretiempo.ipynb",
+      "sha256_original": "eb17c81f86b1cddd9467471f71609f043edbc0100af3a56b1dc772b04e8c0ea1"
+    },
+    {
+      "origen": "PremierLeague/03_preparacion_datos.ipynb",
+      "destino": "notebooks/03_preparacion_datos.ipynb",
+      "sha256_original": "75e4642e7da2c723b84ac25f2c8f6ddb7295afee2ec7fa15456692c1c3489e16"
+    },
+    {
+      "origen": "PremierLeague/02_analisis_exploratorio.ipynb",
+      "destino": "notebooks/02_analisis_exploratorio.ipynb",
+      "sha256_original": "a6f1387f77f827d4d9a5ecc4533c89ffbb3f173ae7d0dc31b413069bd4f05467"
+    },
+    {
+      "origen": "PremierLeague/04_regresion_logistica.ipynb",
+      "destino": "notebooks/04_regresion_logistica.ipynb",
+      "sha256_original": "64aa9dc4714ecc53f4dc28e6b529c1eaf7dcc88dd325be1f76f72754a3ec8a0b"
+    },
+    {
+      "origen": "PremierLeague/05_arbol_decision.ipynb",
+      "destino": "notebooks/05_arbol_decision.ipynb",
+      "sha256_original": "60271dd22b4d9b4d60982f12dbc02723fc5a4f7c108ed4d7ffc5d176bc2354b2"
+    },
+    {
+      "origen": "PremierLeague/09_preparacion_entretiempo.ipynb",
+      "destino": "notebooks/09_preparacion_entretiempo.ipynb",
+      "sha256_original": "facc3abda643f551f701dc1d099c605398da7bfb06110900e724050cf359a358"
+    },
+    {
+      "origen": "PremierLeague/verificar_origen.py",
+      "destino": "src/verificar_origen.py",
+      "sha256_original": "650b129c4face8d4b931a68531694caa193dc2acaadd077214c8d286e6bfe61f"
+    },
+    {
+      "origen": "PremierLeague/generar_readme.py",
+      "destino": "src/generar_readme.py",
+      "sha256_original": "c2c6ff62e178fed8b7f75c9f1ddcd3a15b6e4682eef0c20aa2b659a6d8cd7597"
+    },
+    {
+      "origen": "PremierLeague/ejecutar_notebooks.py",
+      "destino": "src/ejecutar_notebooks.py",
+      "sha256_original": "e8cc792b436bfd65f211e9cdb524c041d297c5625c275a30de4d251dd7d15a89"
+    },
+    {
+      "origen": "PremierLeague/mejora_clasificacion.py",
+      "destino": "src/mejora_clasificacion.py",
+      "sha256_original": "a7cba9951cca7c8feae819b9786a6a7e10d5c242d9b36b6cb8dfebc0f581a300"
+    },
+    {
+      "origen": "PremierLeague/resumen_entretiempo.py",
+      "destino": "src/resumen_entretiempo.py",
+      "sha256_original": "6c6fa301bd35f0509cdfbb3799ab029aeb2ba2a933cb1a2e3bbc7c86dcc6f964"
+    },
+    {
+      "origen": "PremierLeague/auditoria.py",
+      "destino": "src/auditoria.py",
+      "sha256_original": "1923679bffde4a450fe09539f686ffe75aef8c542194dde031394b53e2059ed6"
+    },
+    {
+      "origen": "PremierLeague/entretiempo.py",
+      "destino": "src/entretiempo.py",
+      "sha256_original": "60a2c9eb9b8f265f5eb34d0bac898ed71b7d43e4155378cece40e47b35433c4d"
+    },
+    {
+      "origen": "PremierLeague/pruebas_mejora.py",
+      "destino": "src/pruebas_mejora.py",
+      "sha256_original": "35b37e4d6eec77a4b43ac9e8f4d74684de19ab41ad6e09230d39b5d6d429d655"
+    },
+    {
+      "origen": "PremierLeague/pruebas_entretiempo.py",
+      "destino": "src/pruebas_entretiempo.py",
+      "sha256_original": "d46871bc3821c03aa9c1af27a455e0e6350976bbff2b95a2c7cbf028675c7230"
+    },
+    {
+      "origen": "PremierLeague/ejecutar_entretiempo.py",
+      "destino": "src/ejecutar_entretiempo.py",
+      "sha256_original": "a9ea71b9a3ac05bec73b49a373d376644099a1d740c2e359a6173aae9f631b01"
+    },
+    {
+      "origen": "PremierLeague/pruebas.py",
+      "destino": "src/pruebas.py",
+      "sha256_original": "fbcc7ec9305ed8db9bf9086332a0bfece69d10daa520d2e6d8277a33cc7f4397"
+    },
+    {
+      "origen": "PremierLeague/verificar_origen_entretiempo.py",
+      "destino": "src/verificar_origen_entretiempo.py",
+      "sha256_original": "ea325a4e87c2b3f03e84335ecef4e10ff20982a8a79ad69ef5af8ff822d7cc42"
+    },
+    {
+      "origen": "PremierLeague/.gitignore",
+      "destino": "docs/historico/PremierLeague.gitignore",
+      "sha256_original": "85579804a799d8e5845598fa6fedf31b212cef1aeed88ae4cb29cf18770514c0"
+    }
+  ],
+  "excluidos_generados": [
+    "docs/archivo_original/Codigo/Modelos/__pycache__/modelo_real.cpython-312.pyc",
+    "docs/archivo_original/Codigo/Pruebas_Simuladas/__pycache__/generar_datos.cpython-312.pyc",
+    "docs/archivo_original/Codigo/Pruebas_Simuladas/__pycache__/modelo.cpython-312.pyc",
+    "docs/archivo_original/Codigo/Pruebas_Simuladas/__pycache__/graficas.cpython-312.pyc",
+    "docs/archivo_original/Codigo/Pruebas_Simuladas/__pycache__/predecir.cpython-312.pyc",
+    "docs/archivo_original/Codigo/EDA/__pycache__/revisar_dataset.cpython-314.pyc",
+    "docs/archivo_original/Codigo/EDA/__pycache__/05_relaciones_variables.cpython-314.pyc",
+    "docs/archivo_original/Codigo/EDA/__pycache__/04_distribucion_datos.cpython-312.pyc",
+    "docs/archivo_original/Codigo/EDA/__pycache__/03_valores_atipicos_grafico.cpython-312.pyc",
+    "docs/archivo_original/Codigo/EDA/__pycache__/ver_partidos.cpython-314.pyc",
+    "docs/archivo_original/Codigo/EDA/__pycache__/comparar_personas.cpython-314.pyc",
+    "docs/archivo_original/Codigo/EDA/__pycache__/04_distribucion_datos.cpython-314.pyc",
+    "docs/archivo_original/Codigo/EDA/__pycache__/05_relaciones_variables.cpython-312.pyc",
+    "docs/archivo_original/Codigo/EDA/__pycache__/03_valores_atipicos_grafico.cpython-314.pyc",
+    "docs/archivo_original/Codigo/EDA/__pycache__/01_entendimiento_negocio.cpython-312.pyc",
+    "docs/archivo_original/Codigo/EDA/__pycache__/02_datos_faltantes.cpython-312.pyc",
+    "docs/archivo_original/Codigo/EDA/__pycache__/01_entendimiento_negocio.cpython-314.pyc",
+    "docs/archivo_original/Codigo/EDA/__pycache__/ver_partidos.cpython-312.pyc",
+    "docs/archivo_original/Codigo/EDA/__pycache__/revisar_dataset.cpython-312.pyc",
+    "docs/archivo_original/Codigo/EDA/__pycache__/comparar_personas.cpython-312.pyc",
+    "docs/archivo_original/Codigo/Preparacion/__pycache__/crear_variables.cpython-312.pyc",
+    "docs/archivo_original/Codigo/Preparacion/__pycache__/preparar_datos.cpython-314.pyc",
+    "docs/archivo_original/Codigo/Preparacion/__pycache__/preparar_datos.cpython-312.pyc",
+    "docs/archivo_original/Codigo/Preparacion/__pycache__/descargar_dataset.cpython-312.pyc",
+    "docs/archivo_original/Codigo/Preparacion/__pycache__/crear_variables.cpython-314.pyc",
+    "results/mejora/logistica.lock",
+    "results/mejora/arbol.lock",
+    "results/entretiempo/optimizacion.lock"
+  ]
+}
