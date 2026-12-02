@@ -1,0 +1,1141 @@
+fecha,equipo_local,equipo_visitante,resultado_real,prediccion
+2023-08-11,Burnley,Man City,Victoria visitante,Victoria visitante
+2023-08-12,Arsenal,Nott'm Forest,Victoria local,Victoria local
+2023-08-12,Bournemouth,West Ham,Empate,Victoria local
+2023-08-12,Brighton,Luton,Victoria local,Victoria local
+2023-08-12,Everton,Fulham,Victoria visitante,Victoria local
+2023-08-12,Sheffield United,Crystal Palace,Victoria visitante,Victoria visitante
+2023-08-12,Newcastle,Aston Villa,Victoria local,Victoria local
+2023-08-13,Brentford,Tottenham,Empate,Victoria local
+2023-08-13,Chelsea,Liverpool,Empate,Victoria visitante
+2023-08-14,Man United,Wolves,Victoria local,Victoria local
+2023-08-18,Nott'm Forest,Sheffield United,Victoria local,Victoria local
+2023-08-19,Fulham,Brentford,Victoria visitante,Victoria visitante
+2023-08-19,Liverpool,Bournemouth,Victoria local,Victoria local
+2023-08-19,Wolves,Brighton,Victoria visitante,Empate
+2023-08-19,Tottenham,Man United,Victoria local,Victoria local
+2023-08-19,Man City,Newcastle,Victoria local,Victoria local
+2023-08-20,Aston Villa,Everton,Victoria local,Victoria local
+2023-08-20,West Ham,Chelsea,Victoria local,Victoria local
+2023-08-21,Crystal Palace,Arsenal,Victoria visitante,Victoria visitante
+2023-08-25,Chelsea,Luton,Victoria local,Victoria local
+2023-08-26,Arsenal,Fulham,Empate,Victoria local
+2023-08-26,Brentford,Crystal Palace,Empate,Victoria local
+2023-08-26,Bournemouth,Tottenham,Victoria visitante,Victoria visitante
+2023-08-26,Man United,Nott'm Forest,Victoria local,Victoria local
+2023-08-26,Brighton,West Ham,Victoria visitante,Victoria local
+2023-08-26,Everton,Wolves,Victoria visitante,Victoria local
+2023-08-27,Burnley,Aston Villa,Victoria visitante,Victoria visitante
+2023-08-27,Sheffield United,Man City,Victoria visitante,Victoria visitante
+2023-08-27,Newcastle,Liverpool,Victoria visitante,Victoria local
+2023-09-01,Luton,West Ham,Victoria visitante,Victoria visitante
+2023-09-02,Sheffield United,Everton,Empate,Victoria local
+2023-09-02,Brentford,Bournemouth,Empate,Victoria local
+2023-09-02,Burnley,Tottenham,Victoria visitante,Victoria visitante
+2023-09-02,Chelsea,Nott'm Forest,Victoria visitante,Victoria local
+2023-09-02,Man City,Fulham,Victoria local,Victoria local
+2023-09-02,Brighton,Newcastle,Victoria local,Victoria local
+2023-09-03,Crystal Palace,Wolves,Victoria local,Victoria local
+2023-09-03,Liverpool,Aston Villa,Victoria local,Victoria local
+2023-09-03,Arsenal,Man United,Victoria local,Victoria local
+2023-09-16,Fulham,Luton,Victoria local,Victoria local
+2023-09-16,Wolves,Liverpool,Victoria visitante,Victoria visitante
+2023-09-16,Aston Villa,Crystal Palace,Victoria local,Victoria local
+2023-09-16,Man United,Brighton,Victoria visitante,Victoria local
+2023-09-16,West Ham,Man City,Victoria visitante,Victoria visitante
+2023-09-16,Newcastle,Brentford,Victoria local,Victoria local
+2023-09-16,Tottenham,Sheffield United,Victoria local,Victoria local
+2023-09-17,Bournemouth,Chelsea,Empate,Victoria visitante
+2023-09-17,Everton,Arsenal,Victoria visitante,Victoria visitante
+2023-09-18,Nott'm Forest,Burnley,Empate,Victoria local
+2023-09-23,Luton,Wolves,Empate,Victoria local
+2023-09-23,Crystal Palace,Fulham,Empate,Victoria local
+2023-09-23,Man City,Nott'm Forest,Victoria local,Victoria local
+2023-09-23,Burnley,Man United,Victoria visitante,Victoria visitante
+2023-09-23,Brentford,Everton,Victoria visitante,Victoria local
+2023-09-24,Arsenal,Tottenham,Empate,Victoria local
+2023-09-24,Brighton,Bournemouth,Victoria local,Victoria local
+2023-09-24,Chelsea,Aston Villa,Victoria visitante,Victoria local
+2023-09-24,Liverpool,West Ham,Victoria local,Victoria local
+2023-09-24,Sheffield United,Newcastle,Victoria visitante,Victoria visitante
+2023-09-30,Man United,Crystal Palace,Victoria visitante,Victoria local
+2023-09-30,Aston Villa,Brighton,Victoria local,Empate
+2023-09-30,Bournemouth,Arsenal,Victoria visitante,Victoria visitante
+2023-09-30,Everton,Luton,Victoria visitante,Victoria local
+2023-09-30,West Ham,Sheffield United,Victoria local,Victoria local
+2023-09-30,Wolves,Man City,Victoria local,Victoria visitante
+2023-09-30,Tottenham,Liverpool,Victoria local,Victoria visitante
+2023-09-30,Newcastle,Burnley,Victoria local,Victoria local
+2023-10-01,Nott'm Forest,Brentford,Empate,Victoria visitante
+2023-10-02,Fulham,Chelsea,Victoria visitante,Victoria local
+2023-10-03,Luton,Burnley,Victoria visitante,Victoria local
+2023-10-07,Everton,Bournemouth,Victoria local,Victoria local
+2023-10-07,Luton,Tottenham,Victoria visitante,Victoria visitante
+2023-10-07,Burnley,Chelsea,Victoria visitante,Victoria visitante
+2023-10-07,Man United,Brentford,Victoria local,Victoria local
+2023-10-07,Crystal Palace,Nott'm Forest,Empate,Victoria local
+2023-10-07,Fulham,Sheffield United,Victoria local,Victoria local
+2023-10-08,Brighton,Liverpool,Empate,Victoria visitante
+2023-10-08,West Ham,Newcastle,Empate,Victoria visitante
+2023-10-08,Wolves,Aston Villa,Empate,Victoria visitante
+2023-10-08,Arsenal,Man City,Victoria local,Victoria visitante
+2023-10-21,Man City,Brighton,Victoria local,Victoria local
+2023-10-21,Liverpool,Everton,Victoria local,Victoria local
+2023-10-21,Bournemouth,Wolves,Victoria visitante,Victoria visitante
+2023-10-21,Brentford,Burnley,Victoria local,Victoria local
+2023-10-21,Nott'm Forest,Luton,Empate,Victoria local
+2023-10-21,Chelsea,Arsenal,Empate,Victoria visitante
+2023-10-21,Sheffield United,Man United,Victoria visitante,Victoria visitante
+2023-10-21,Newcastle,Crystal Palace,Victoria local,Victoria local
+2023-10-22,Aston Villa,West Ham,Victoria local,Victoria local
+2023-10-23,Tottenham,Fulham,Victoria local,Victoria local
+2023-10-27,Crystal Palace,Tottenham,Victoria visitante,Victoria visitante
+2023-10-28,Arsenal,Sheffield United,Victoria local,Victoria local
+2023-10-28,Chelsea,Brentford,Victoria visitante,Victoria local
+2023-10-28,Wolves,Newcastle,Empate,Victoria visitante
+2023-10-28,Bournemouth,Burnley,Victoria local,Victoria local
+2023-10-29,West Ham,Everton,Victoria visitante,Victoria local
+2023-10-29,Aston Villa,Luton,Victoria local,Victoria local
+2023-10-29,Brighton,Fulham,Empate,Victoria local
+2023-10-29,Liverpool,Nott'm Forest,Victoria local,Victoria local
+2023-10-29,Man United,Man City,Victoria visitante,Victoria visitante
+2023-11-04,Everton,Brighton,Empate,Victoria visitante
+2023-11-04,Fulham,Man United,Victoria visitante,Victoria visitante
+2023-11-04,Burnley,Crystal Palace,Victoria visitante,Victoria visitante
+2023-11-04,Sheffield United,Wolves,Victoria local,Victoria visitante
+2023-11-04,Man City,Bournemouth,Victoria local,Victoria local
+2023-11-04,Newcastle,Arsenal,Victoria local,Victoria local
+2023-11-04,Brentford,West Ham,Victoria local,Victoria local
+2023-11-05,Nott'm Forest,Aston Villa,Victoria local,Victoria visitante
+2023-11-05,Luton,Liverpool,Empate,Victoria visitante
+2023-11-06,Tottenham,Chelsea,Victoria visitante,Victoria local
+2023-11-11,Arsenal,Burnley,Victoria local,Victoria local
+2023-11-11,Man United,Luton,Victoria local,Victoria local
+2023-11-11,Wolves,Tottenham,Victoria local,Victoria visitante
+2023-11-11,Bournemouth,Newcastle,Victoria local,Victoria visitante
+2023-11-11,Crystal Palace,Everton,Victoria visitante,Victoria local
+2023-11-12,Aston Villa,Fulham,Victoria local,Victoria local
+2023-11-12,Brighton,Sheffield United,Empate,Victoria local
+2023-11-12,Liverpool,Brentford,Victoria local,Victoria local
+2023-11-12,West Ham,Nott'm Forest,Victoria local,Victoria local
+2023-11-12,Chelsea,Man City,Empate,Victoria visitante
+2023-11-25,Man City,Liverpool,Empate,Victoria local
+2023-11-25,Newcastle,Chelsea,Victoria local,Victoria local
+2023-11-25,Luton,Crystal Palace,Victoria local,Victoria local
+2023-11-25,Brentford,Arsenal,Victoria visitante,Victoria visitante
+2023-11-25,Nott'm Forest,Brighton,Victoria visitante,Victoria visitante
+2023-11-25,Sheffield United,Bournemouth,Victoria visitante,Victoria local
+2023-11-25,Burnley,West Ham,Victoria visitante,Victoria visitante
+2023-11-26,Tottenham,Aston Villa,Victoria visitante,Victoria local
+2023-11-26,Everton,Man United,Victoria visitante,Victoria visitante
+2023-11-27,Fulham,Wolves,Victoria local,Victoria local
+2023-12-02,Arsenal,Wolves,Victoria local,Victoria local
+2023-12-02,Brentford,Luton,Victoria local,Victoria local
+2023-12-02,Burnley,Sheffield United,Victoria local,Victoria local
+2023-12-02,Nott'm Forest,Everton,Victoria visitante,Victoria local
+2023-12-02,Newcastle,Man United,Victoria local,Victoria local
+2023-12-03,Liverpool,Fulham,Victoria local,Victoria local
+2023-12-03,West Ham,Crystal Palace,Empate,Victoria local
+2023-12-03,Bournemouth,Aston Villa,Empate,Victoria visitante
+2023-12-03,Chelsea,Brighton,Victoria local,Victoria local
+2023-12-03,Man City,Tottenham,Empate,Victoria local
+2023-12-05,Wolves,Burnley,Victoria local,Victoria local
+2023-12-05,Luton,Arsenal,Victoria visitante,Victoria visitante
+2023-12-06,Brighton,Brentford,Victoria local,Victoria local
+2023-12-06,Crystal Palace,Bournemouth,Victoria visitante,Victoria local
+2023-12-06,Fulham,Nott'm Forest,Victoria local,Victoria local
+2023-12-06,Sheffield United,Liverpool,Victoria visitante,Victoria visitante
+2023-12-06,Aston Villa,Man City,Victoria local,Victoria visitante
+2023-12-06,Man United,Chelsea,Victoria local,Victoria local
+2023-12-07,Everton,Newcastle,Victoria local,Victoria visitante
+2023-12-07,Tottenham,West Ham,Victoria visitante,Victoria local
+2023-12-09,Man United,Bournemouth,Victoria visitante,Victoria local
+2023-12-09,Brighton,Burnley,Empate,Victoria local
+2023-12-09,Crystal Palace,Liverpool,Victoria visitante,Victoria visitante
+2023-12-09,Aston Villa,Arsenal,Victoria local,Victoria visitante
+2023-12-09,Wolves,Nott'm Forest,Empate,Victoria local
+2023-12-09,Sheffield United,Brentford,Victoria local,Victoria visitante
+2023-12-10,Fulham,West Ham,Victoria local,Victoria local
+2023-12-10,Luton,Man City,Victoria visitante,Victoria visitante
+2023-12-10,Everton,Chelsea,Victoria local,Victoria visitante
+2023-12-10,Tottenham,Newcastle,Victoria local,Victoria local
+2023-12-15,Nott'm Forest,Tottenham,Victoria visitante,Victoria visitante
+2023-12-16,Chelsea,Sheffield United,Victoria local,Victoria local
+2023-12-16,Man City,Crystal Palace,Empate,Victoria local
+2023-12-16,Newcastle,Fulham,Victoria local,Victoria local
+2023-12-16,Burnley,Everton,Victoria visitante,Victoria local
+2023-12-17,Arsenal,Brighton,Victoria local,Victoria local
+2023-12-17,Brentford,Aston Villa,Victoria visitante,Victoria visitante
+2023-12-17,West Ham,Wolves,Victoria local,Victoria local
+2023-12-17,Liverpool,Man United,Empate,Victoria local
+2023-12-21,Crystal Palace,Brighton,Empate,Victoria local
+2023-12-22,Aston Villa,Sheffield United,Empate,Victoria local
+2023-12-23,West Ham,Man United,Victoria local,Victoria visitante
+2023-12-23,Fulham,Burnley,Victoria visitante,Victoria local
+2023-12-23,Luton,Newcastle,Victoria local,Victoria visitante
+2023-12-23,Nott'm Forest,Bournemouth,Victoria visitante,Victoria local
+2023-12-23,Tottenham,Everton,Victoria local,Victoria local
+2023-12-23,Liverpool,Arsenal,Empate,Victoria local
+2023-12-24,Wolves,Chelsea,Victoria local,Victoria local
+2023-12-26,Newcastle,Nott'm Forest,Victoria visitante,Victoria local
+2023-12-26,Sheffield United,Luton,Victoria visitante,Victoria visitante
+2023-12-26,Burnley,Liverpool,Victoria visitante,Victoria visitante
+2023-12-26,Bournemouth,Fulham,Victoria local,Victoria local
+2023-12-26,Man United,Aston Villa,Victoria local,Victoria local
+2023-12-27,Brentford,Wolves,Victoria visitante,Victoria local
+2023-12-27,Chelsea,Crystal Palace,Victoria local,Victoria local
+2023-12-27,Everton,Man City,Victoria visitante,Victoria visitante
+2023-12-28,Brighton,Tottenham,Victoria local,Victoria local
+2023-12-28,Arsenal,West Ham,Victoria visitante,Victoria local
+2023-12-30,Crystal Palace,Brentford,Victoria local,Victoria local
+2023-12-30,Luton,Chelsea,Victoria visitante,Victoria visitante
+2023-12-30,Aston Villa,Burnley,Victoria local,Victoria local
+2023-12-30,Wolves,Everton,Victoria local,Victoria local
+2023-12-30,Nott'm Forest,Man United,Victoria local,Victoria visitante
+2023-12-30,Man City,Sheffield United,Victoria local,Victoria local
+2023-12-31,Fulham,Arsenal,Victoria local,Victoria visitante
+2023-12-31,Tottenham,Bournemouth,Victoria local,Victoria local
+2024-01-01,Liverpool,Newcastle,Victoria local,Victoria local
+2024-01-02,West Ham,Brighton,Empate,Victoria local
+2024-01-12,Burnley,Luton,Empate,Victoria local
+2024-01-13,Chelsea,Fulham,Victoria local,Victoria local
+2024-01-13,Newcastle,Man City,Victoria visitante,Victoria visitante
+2024-01-14,Everton,Aston Villa,Empate,Victoria visitante
+2024-01-14,Man United,Tottenham,Empate,Victoria local
+2024-01-20,Arsenal,Crystal Palace,Victoria local,Victoria local
+2024-01-20,Brentford,Nott'm Forest,Victoria local,Victoria local
+2024-01-21,Sheffield United,West Ham,Empate,Victoria visitante
+2024-01-21,Bournemouth,Liverpool,Victoria visitante,Victoria visitante
+2024-01-22,Brighton,Wolves,Empate,Victoria local
+2024-01-30,Aston Villa,Newcastle,Victoria visitante,Victoria local
+2024-01-30,Luton,Brighton,Victoria local,Victoria visitante
+2024-01-30,Nott'm Forest,Arsenal,Victoria visitante,Victoria visitante
+2024-01-30,Fulham,Everton,Empate,Victoria local
+2024-01-30,Crystal Palace,Sheffield United,Victoria local,Victoria local
+2024-01-31,Man City,Burnley,Victoria local,Victoria local
+2024-01-31,Tottenham,Brentford,Victoria local,Victoria local
+2024-01-31,Liverpool,Chelsea,Victoria local,Victoria local
+2024-02-01,West Ham,Bournemouth,Empate,Victoria local
+2024-02-01,Wolves,Man United,Victoria visitante,Victoria visitante
+2024-02-03,Everton,Tottenham,Empate,Victoria visitante
+2024-02-03,Brighton,Crystal Palace,Victoria local,Victoria local
+2024-02-03,Burnley,Fulham,Empate,Victoria local
+2024-02-03,Newcastle,Luton,Empate,Victoria local
+2024-02-03,Sheffield United,Aston Villa,Victoria visitante,Victoria visitante
+2024-02-04,Bournemouth,Nott'm Forest,Empate,Victoria local
+2024-02-04,Chelsea,Wolves,Victoria visitante,Victoria local
+2024-02-04,Man United,West Ham,Victoria local,Victoria local
+2024-02-04,Arsenal,Liverpool,Victoria local,Victoria local
+2024-02-05,Brentford,Man City,Victoria visitante,Victoria visitante
+2024-02-10,Luton,Sheffield United,Victoria visitante,Victoria local
+2024-02-10,Man City,Everton,Victoria local,Victoria local
+2024-02-10,Fulham,Bournemouth,Victoria local,Victoria local
+2024-02-10,Tottenham,Brighton,Victoria local,Victoria local
+2024-02-10,Wolves,Brentford,Victoria visitante,Victoria local
+2024-02-10,Nott'm Forest,Newcastle,Victoria visitante,Victoria visitante
+2024-02-10,Liverpool,Burnley,Victoria local,Victoria local
+2024-02-11,West Ham,Arsenal,Victoria visitante,Victoria visitante
+2024-02-11,Aston Villa,Man United,Victoria visitante,Victoria local
+2024-02-12,Crystal Palace,Chelsea,Victoria visitante,Victoria local
+2024-02-17,Brentford,Liverpool,Victoria visitante,Victoria visitante
+2024-02-17,Newcastle,Bournemouth,Empate,Victoria local
+2024-02-17,Burnley,Arsenal,Victoria visitante,Victoria visitante
+2024-02-17,Nott'm Forest,West Ham,Victoria local,Victoria local
+2024-02-17,Man City,Chelsea,Empate,Victoria local
+2024-02-17,Tottenham,Wolves,Victoria visitante,Victoria local
+2024-02-17,Fulham,Aston Villa,Victoria visitante,Victoria visitante
+2024-02-18,Sheffield United,Brighton,Victoria visitante,Victoria visitante
+2024-02-18,Luton,Man United,Victoria visitante,Victoria visitante
+2024-02-19,Everton,Crystal Palace,Empate,Victoria local
+2024-02-20,Man City,Brentford,Victoria local,Victoria local
+2024-02-21,Liverpool,Luton,Victoria local,Victoria local
+2024-02-24,Aston Villa,Nott'm Forest,Victoria local,Victoria local
+2024-02-24,Brighton,Everton,Empate,Victoria local
+2024-02-24,Crystal Palace,Burnley,Victoria local,Victoria local
+2024-02-24,Man United,Fulham,Victoria visitante,Victoria local
+2024-02-24,Bournemouth,Man City,Victoria visitante,Victoria visitante
+2024-02-24,Arsenal,Newcastle,Victoria local,Victoria local
+2024-02-25,Wolves,Sheffield United,Victoria local,Victoria local
+2024-02-26,West Ham,Brentford,Victoria local,Victoria local
+2024-03-02,Everton,West Ham,Victoria visitante,Victoria local
+2024-03-02,Brentford,Chelsea,Empate,Victoria local
+2024-03-02,Newcastle,Wolves,Victoria local,Victoria local
+2024-03-02,Nott'm Forest,Liverpool,Victoria visitante,Victoria visitante
+2024-03-02,Fulham,Brighton,Victoria local,Victoria visitante
+2024-03-02,Luton,Aston Villa,Victoria visitante,Victoria visitante
+2024-03-02,Tottenham,Crystal Palace,Victoria local,Victoria local
+2024-03-03,Burnley,Bournemouth,Victoria visitante,Victoria visitante
+2024-03-03,Man City,Man United,Victoria local,Victoria local
+2024-03-04,Sheffield United,Arsenal,Victoria visitante,Victoria visitante
+2024-03-09,Man United,Everton,Victoria local,Victoria local
+2024-03-09,Bournemouth,Sheffield United,Empate,Victoria local
+2024-03-09,Crystal Palace,Luton,Empate,Victoria local
+2024-03-09,Wolves,Fulham,Victoria local,Victoria local
+2024-03-09,Arsenal,Brentford,Victoria local,Victoria local
+2024-03-10,Aston Villa,Tottenham,Victoria visitante,Victoria local
+2024-03-10,Brighton,Nott'm Forest,Victoria local,Victoria local
+2024-03-10,West Ham,Burnley,Empate,Victoria local
+2024-03-10,Liverpool,Man City,Empate,Victoria local
+2024-03-11,Chelsea,Newcastle,Victoria local,Victoria local
+2024-03-13,Bournemouth,Luton,Victoria local,Victoria local
+2024-03-16,Burnley,Brentford,Victoria local,Victoria visitante
+2024-03-16,Luton,Nott'm Forest,Empate,Victoria local
+2024-03-16,Fulham,Tottenham,Victoria local,Victoria visitante
+2024-03-17,West Ham,Aston Villa,Empate,Victoria visitante
+2024-03-30,Nott'm Forest,Crystal Palace,Empate,Victoria local
+2024-03-30,Bournemouth,Everton,Victoria local,Victoria local
+2024-03-30,Chelsea,Burnley,Empate,Victoria local
+2024-03-30,Newcastle,West Ham,Victoria local,Victoria local
+2024-03-30,Sheffield United,Fulham,Empate,Victoria visitante
+2024-03-30,Tottenham,Luton,Victoria local,Victoria local
+2024-03-30,Brentford,Man United,Empate,Victoria visitante
+2024-03-30,Aston Villa,Wolves,Victoria local,Victoria local
+2024-03-31,Liverpool,Brighton,Victoria local,Victoria local
+2024-03-31,Man City,Arsenal,Empate,Victoria local
+2024-04-02,Burnley,Wolves,Empate,Victoria visitante
+2024-04-02,West Ham,Tottenham,Empate,Victoria visitante
+2024-04-02,Newcastle,Everton,Empate,Victoria local
+2024-04-02,Nott'm Forest,Fulham,Victoria local,Victoria local
+2024-04-02,Bournemouth,Crystal Palace,Victoria local,Victoria local
+2024-04-03,Arsenal,Luton,Victoria local,Victoria local
+2024-04-03,Brentford,Brighton,Empate,Victoria local
+2024-04-03,Man City,Aston Villa,Victoria local,Victoria local
+2024-04-04,Liverpool,Sheffield United,Victoria local,Victoria local
+2024-04-04,Chelsea,Man United,Victoria local,Victoria local
+2024-04-06,Crystal Palace,Man City,Victoria visitante,Victoria visitante
+2024-04-06,Aston Villa,Brentford,Empate,Victoria local
+2024-04-06,Everton,Burnley,Victoria local,Victoria local
+2024-04-06,Fulham,Newcastle,Victoria visitante,Victoria local
+2024-04-06,Luton,Bournemouth,Victoria local,Victoria local
+2024-04-06,Wolves,West Ham,Victoria visitante,Victoria local
+2024-04-06,Brighton,Arsenal,Victoria visitante,Victoria visitante
+2024-04-07,Man United,Liverpool,Empate,Victoria visitante
+2024-04-07,Sheffield United,Chelsea,Empate,Victoria visitante
+2024-04-07,Tottenham,Nott'm Forest,Victoria local,Victoria local
+2024-04-13,Newcastle,Tottenham,Victoria local,Victoria local
+2024-04-13,Brentford,Sheffield United,Victoria local,Victoria local
+2024-04-13,Burnley,Brighton,Empate,Victoria visitante
+2024-04-13,Man City,Luton,Victoria local,Victoria local
+2024-04-13,Nott'm Forest,Wolves,Empate,Victoria local
+2024-04-13,Bournemouth,Man United,Empate,Victoria visitante
+2024-04-14,Liverpool,Crystal Palace,Victoria visitante,Victoria local
+2024-04-14,West Ham,Fulham,Victoria visitante,Victoria local
+2024-04-14,Arsenal,Aston Villa,Victoria visitante,Victoria local
+2024-04-15,Chelsea,Everton,Victoria local,Victoria local
+2024-04-20,Luton,Brentford,Victoria visitante,Victoria local
+2024-04-20,Sheffield United,Burnley,Victoria visitante,Victoria local
+2024-04-20,Wolves,Arsenal,Victoria visitante,Victoria visitante
+2024-04-21,Aston Villa,Bournemouth,Victoria local,Victoria local
+2024-04-21,Everton,Nott'm Forest,Victoria local,Victoria local
+2024-04-21,Fulham,Liverpool,Victoria visitante,Victoria visitante
+2024-04-21,Crystal Palace,West Ham,Victoria local,Victoria local
+2024-04-23,Arsenal,Chelsea,Victoria local,Victoria local
+2024-04-24,Wolves,Bournemouth,Victoria visitante,Victoria local
+2024-04-24,Crystal Palace,Newcastle,Victoria local,Victoria visitante
+2024-04-24,Everton,Liverpool,Victoria local,Victoria visitante
+2024-04-24,Man United,Sheffield United,Victoria local,Victoria local
+2024-04-25,Brighton,Man City,Victoria visitante,Victoria visitante
+2024-04-27,Fulham,Crystal Palace,Empate,Victoria local
+2024-04-27,West Ham,Liverpool,Empate,Victoria visitante
+2024-04-27,Man United,Burnley,Empate,Victoria local
+2024-04-27,Newcastle,Sheffield United,Victoria local,Victoria local
+2024-04-27,Everton,Brentford,Victoria local,Victoria local
+2024-04-27,Wolves,Luton,Victoria local,Victoria local
+2024-04-27,Aston Villa,Chelsea,Empate,Victoria local
+2024-04-28,Bournemouth,Brighton,Victoria local,Victoria local
+2024-04-28,Tottenham,Arsenal,Victoria visitante,Victoria visitante
+2024-04-28,Nott'm Forest,Man City,Victoria visitante,Victoria visitante
+2024-05-02,Chelsea,Tottenham,Victoria local,Victoria local
+2024-05-03,Luton,Everton,Empate,Victoria visitante
+2024-05-04,Arsenal,Bournemouth,Victoria local,Victoria local
+2024-05-04,Brentford,Fulham,Empate,Victoria local
+2024-05-04,Burnley,Newcastle,Victoria visitante,Victoria visitante
+2024-05-04,Sheffield United,Nott'm Forest,Victoria visitante,Victoria visitante
+2024-05-04,Man City,Wolves,Victoria local,Victoria local
+2024-05-05,Brighton,Aston Villa,Victoria local,Victoria visitante
+2024-05-05,Chelsea,West Ham,Victoria local,Victoria local
+2024-05-05,Liverpool,Tottenham,Victoria local,Victoria local
+2024-05-06,Crystal Palace,Man United,Victoria local,Victoria visitante
+2024-05-11,Newcastle,Brighton,Empate,Victoria local
+2024-05-11,Bournemouth,Brentford,Victoria visitante,Victoria local
+2024-05-11,Everton,Sheffield United,Victoria local,Victoria local
+2024-05-11,Fulham,Man City,Victoria visitante,Victoria visitante
+2024-05-11,Nott'm Forest,Chelsea,Victoria visitante,Victoria visitante
+2024-05-11,West Ham,Luton,Victoria local,Victoria local
+2024-05-11,Wolves,Crystal Palace,Victoria visitante,Victoria local
+2024-05-11,Tottenham,Burnley,Victoria local,Victoria local
+2024-05-12,Man United,Arsenal,Victoria visitante,Victoria visitante
+2024-05-13,Aston Villa,Liverpool,Empate,Victoria local
+2024-05-14,Tottenham,Man City,Victoria visitante,Victoria visitante
+2024-05-15,Brighton,Chelsea,Victoria visitante,Victoria local
+2024-05-15,Man United,Newcastle,Victoria local,Victoria local
+2024-05-19,Brentford,Newcastle,Victoria visitante,Victoria visitante
+2024-05-19,Brighton,Man United,Victoria visitante,Victoria local
+2024-05-19,Chelsea,Bournemouth,Victoria local,Victoria local
+2024-05-19,Burnley,Nott'm Forest,Victoria visitante,Victoria local
+2024-05-19,Arsenal,Everton,Victoria local,Victoria local
+2024-05-19,Crystal Palace,Aston Villa,Victoria local,Victoria local
+2024-05-19,Luton,Fulham,Victoria visitante,Victoria local
+2024-05-19,Sheffield United,Tottenham,Victoria visitante,Victoria visitante
+2024-05-19,Liverpool,Wolves,Victoria local,Victoria local
+2024-05-19,Man City,West Ham,Victoria local,Victoria local
+2024-08-16,Man United,Fulham,Victoria local,Victoria local
+2024-08-17,Ipswich,Liverpool,Victoria visitante,Victoria visitante
+2024-08-17,Arsenal,Wolves,Victoria local,Victoria local
+2024-08-17,Nott'm Forest,Bournemouth,Empate,Victoria local
+2024-08-17,West Ham,Aston Villa,Victoria visitante,Victoria visitante
+2024-08-17,Everton,Brighton,Victoria visitante,Victoria local
+2024-08-17,Newcastle,Southampton,Victoria local,Victoria local
+2024-08-18,Brentford,Crystal Palace,Victoria local,Victoria local
+2024-08-18,Chelsea,Man City,Victoria visitante,Victoria visitante
+2024-08-19,Leicester,Tottenham,Empate,Victoria visitante
+2024-08-24,Fulham,Leicester,Victoria local,Victoria local
+2024-08-24,Crystal Palace,West Ham,Victoria visitante,Victoria local
+2024-08-24,Brighton,Man United,Victoria local,Victoria visitante
+2024-08-24,Man City,Ipswich,Victoria local,Victoria local
+2024-08-24,Southampton,Nott'm Forest,Victoria visitante,Victoria local
+2024-08-24,Aston Villa,Arsenal,Victoria visitante,Victoria visitante
+2024-08-24,Tottenham,Everton,Victoria local,Victoria local
+2024-08-25,Bournemouth,Newcastle,Empate,Victoria visitante
+2024-08-25,Wolves,Chelsea,Victoria visitante,Victoria visitante
+2024-08-25,Liverpool,Brentford,Victoria local,Victoria local
+2024-08-31,Everton,Bournemouth,Victoria visitante,Victoria local
+2024-08-31,Arsenal,Brighton,Empate,Victoria local
+2024-08-31,Brentford,Southampton,Victoria local,Victoria local
+2024-08-31,Ipswich,Fulham,Empate,Victoria visitante
+2024-08-31,Nott'm Forest,Wolves,Empate,Victoria local
+2024-08-31,West Ham,Man City,Victoria visitante,Victoria visitante
+2024-08-31,Leicester,Aston Villa,Victoria visitante,Victoria visitante
+2024-09-01,Chelsea,Crystal Palace,Empate,Victoria local
+2024-09-01,Newcastle,Tottenham,Victoria local,Victoria local
+2024-09-01,Man United,Liverpool,Victoria visitante,Victoria visitante
+2024-09-14,Southampton,Man United,Victoria visitante,Victoria visitante
+2024-09-14,Brighton,Ipswich,Empate,Victoria local
+2024-09-14,Crystal Palace,Leicester,Empate,Victoria local
+2024-09-14,Fulham,West Ham,Empate,Victoria local
+2024-09-14,Liverpool,Nott'm Forest,Victoria visitante,Victoria local
+2024-09-14,Man City,Brentford,Victoria local,Victoria local
+2024-09-14,Aston Villa,Everton,Victoria local,Victoria local
+2024-09-14,Bournemouth,Chelsea,Victoria visitante,Victoria visitante
+2024-09-15,Tottenham,Arsenal,Victoria visitante,Victoria visitante
+2024-09-15,Wolves,Newcastle,Victoria visitante,Victoria visitante
+2024-09-21,West Ham,Chelsea,Victoria visitante,Victoria visitante
+2024-09-21,Aston Villa,Wolves,Victoria local,Victoria local
+2024-09-21,Fulham,Newcastle,Victoria local,Victoria visitante
+2024-09-21,Leicester,Everton,Empate,Victoria local
+2024-09-21,Liverpool,Bournemouth,Victoria local,Victoria local
+2024-09-21,Southampton,Ipswich,Empate,Victoria local
+2024-09-21,Tottenham,Brentford,Victoria local,Victoria local
+2024-09-21,Crystal Palace,Man United,Empate,Victoria visitante
+2024-09-22,Brighton,Nott'm Forest,Empate,Victoria local
+2024-09-22,Man City,Arsenal,Empate,Victoria local
+2024-09-28,Brentford,West Ham,Empate,Victoria local
+2024-09-28,Newcastle,Man City,Empate,Victoria visitante
+2024-09-28,Arsenal,Leicester,Victoria local,Victoria local
+2024-09-28,Chelsea,Brighton,Victoria local,Victoria local
+2024-09-28,Nott'm Forest,Fulham,Victoria visitante,Victoria local
+2024-09-28,Wolves,Liverpool,Victoria visitante,Victoria visitante
+2024-09-28,Everton,Crystal Palace,Victoria local,Victoria visitante
+2024-09-29,Ipswich,Aston Villa,Empate,Victoria visitante
+2024-09-29,Man United,Tottenham,Victoria visitante,Victoria local
+2024-09-30,Bournemouth,Southampton,Victoria local,Victoria local
+2024-10-05,Crystal Palace,Liverpool,Victoria visitante,Victoria visitante
+2024-10-05,Arsenal,Southampton,Victoria local,Victoria local
+2024-10-05,Brentford,Wolves,Victoria local,Victoria local
+2024-10-05,Leicester,Bournemouth,Victoria local,Victoria local
+2024-10-05,Man City,Fulham,Victoria local,Victoria local
+2024-10-05,West Ham,Ipswich,Victoria local,Victoria local
+2024-10-05,Everton,Newcastle,Empate,Victoria visitante
+2024-10-06,Aston Villa,Man United,Empate,Victoria local
+2024-10-06,Chelsea,Nott'm Forest,Empate,Victoria local
+2024-10-06,Brighton,Tottenham,Victoria local,Victoria visitante
+2024-10-19,Ipswich,Everton,Victoria visitante,Victoria local
+2024-10-19,Fulham,Aston Villa,Victoria visitante,Victoria visitante
+2024-10-19,Tottenham,West Ham,Victoria local,Victoria local
+2024-10-19,Man United,Brentford,Victoria local,Victoria local
+2024-10-19,Newcastle,Brighton,Victoria visitante,Victoria local
+2024-10-19,Bournemouth,Arsenal,Victoria local,Victoria visitante
+2024-10-19,Southampton,Leicester,Victoria visitante,Victoria visitante
+2024-10-20,Wolves,Man City,Victoria visitante,Victoria visitante
+2024-10-20,Liverpool,Chelsea,Victoria local,Victoria local
+2024-10-21,Nott'm Forest,Crystal Palace,Victoria local,Victoria local
+2024-10-25,Leicester,Nott'm Forest,Victoria visitante,Victoria local
+2024-10-26,Brentford,Ipswich,Victoria local,Victoria local
+2024-10-26,Aston Villa,Bournemouth,Empate,Victoria local
+2024-10-26,Brighton,Wolves,Empate,Victoria local
+2024-10-26,Everton,Fulham,Empate,Victoria local
+2024-10-26,Man City,Southampton,Victoria local,Victoria local
+2024-10-27,Chelsea,Newcastle,Victoria local,Victoria local
+2024-10-27,Crystal Palace,Tottenham,Victoria local,Victoria visitante
+2024-10-27,West Ham,Man United,Victoria local,Victoria visitante
+2024-10-27,Arsenal,Liverpool,Empate,Victoria local
+2024-11-02,Newcastle,Arsenal,Victoria local,Victoria visitante
+2024-11-02,Bournemouth,Man City,Victoria local,Victoria visitante
+2024-11-02,Ipswich,Leicester,Empate,Victoria local
+2024-11-02,Liverpool,Brighton,Victoria local,Victoria local
+2024-11-02,Nott'm Forest,West Ham,Victoria local,Victoria local
+2024-11-02,Southampton,Everton,Victoria local,Victoria visitante
+2024-11-02,Wolves,Crystal Palace,Empate,Victoria local
+2024-11-03,Tottenham,Aston Villa,Victoria local,Victoria local
+2024-11-03,Man United,Chelsea,Empate,Victoria local
+2024-11-04,Fulham,Brentford,Victoria local,Victoria local
+2024-11-09,West Ham,Everton,Empate,Victoria local
+2024-11-09,Brentford,Bournemouth,Victoria local,Victoria local
+2024-11-09,Crystal Palace,Fulham,Victoria visitante,Victoria local
+2024-11-09,Brighton,Man City,Victoria local,Victoria visitante
+2024-11-09,Liverpool,Aston Villa,Victoria local,Victoria local
+2024-11-09,Wolves,Southampton,Victoria local,Victoria local
+2024-11-10,Man United,Leicester,Victoria local,Victoria local
+2024-11-10,Nott'm Forest,Newcastle,Victoria visitante,Victoria visitante
+2024-11-10,Tottenham,Ipswich,Victoria visitante,Victoria local
+2024-11-10,Chelsea,Arsenal,Empate,Victoria visitante
+2024-11-23,Arsenal,Nott'm Forest,Victoria local,Victoria local
+2024-11-23,Leicester,Chelsea,Victoria visitante,Victoria visitante
+2024-11-23,Man City,Tottenham,Victoria visitante,Victoria local
+2024-11-23,Aston Villa,Crystal Palace,Empate,Victoria local
+2024-11-23,Fulham,Wolves,Victoria visitante,Victoria local
+2024-11-23,Everton,Brentford,Empate,Victoria local
+2024-11-23,Bournemouth,Brighton,Victoria visitante,Victoria local
+2024-11-24,Southampton,Liverpool,Victoria visitante,Victoria visitante
+2024-11-24,Ipswich,Man United,Empate,Victoria visitante
+2024-11-25,Newcastle,West Ham,Victoria visitante,Victoria local
+2024-11-29,Brighton,Southampton,Empate,Victoria local
+2024-11-30,Brentford,Leicester,Victoria local,Victoria local
+2024-11-30,Crystal Palace,Newcastle,Empate,Victoria visitante
+2024-11-30,Nott'm Forest,Ipswich,Victoria local,Victoria local
+2024-11-30,Wolves,Bournemouth,Victoria visitante,Victoria local
+2024-11-30,West Ham,Arsenal,Victoria visitante,Victoria visitante
+2024-12-01,Chelsea,Aston Villa,Victoria local,Victoria local
+2024-12-01,Man United,Everton,Victoria local,Victoria local
+2024-12-01,Tottenham,Fulham,Empate,Victoria local
+2024-12-01,Liverpool,Man City,Victoria local,Victoria local
+2024-12-03,Ipswich,Crystal Palace,Victoria visitante,Victoria local
+2024-12-03,Leicester,West Ham,Victoria local,Victoria visitante
+2024-12-04,Everton,Wolves,Victoria local,Victoria local
+2024-12-04,Man City,Nott'm Forest,Victoria local,Victoria local
+2024-12-04,Newcastle,Liverpool,Empate,Victoria visitante
+2024-12-04,Southampton,Chelsea,Victoria visitante,Victoria visitante
+2024-12-04,Arsenal,Man United,Victoria local,Victoria local
+2024-12-04,Aston Villa,Brentford,Victoria local,Victoria local
+2024-12-05,Fulham,Brighton,Victoria local,Victoria visitante
+2024-12-05,Bournemouth,Tottenham,Victoria local,Victoria visitante
+2024-12-07,Aston Villa,Southampton,Victoria local,Victoria local
+2024-12-07,Brentford,Newcastle,Victoria local,Victoria local
+2024-12-07,Crystal Palace,Man City,Empate,Victoria visitante
+2024-12-07,Man United,Nott'm Forest,Victoria visitante,Victoria local
+2024-12-08,Fulham,Arsenal,Empate,Victoria visitante
+2024-12-08,Ipswich,Bournemouth,Victoria visitante,Victoria visitante
+2024-12-08,Leicester,Brighton,Empate,Victoria visitante
+2024-12-08,Tottenham,Chelsea,Victoria visitante,Victoria local
+2024-12-09,West Ham,Wolves,Victoria local,Victoria local
+2024-12-14,Arsenal,Everton,Empate,Victoria local
+2024-12-14,Liverpool,Fulham,Empate,Victoria local
+2024-12-14,Newcastle,Leicester,Victoria local,Victoria local
+2024-12-14,Wolves,Ipswich,Victoria visitante,Victoria local
+2024-12-14,Nott'm Forest,Aston Villa,Victoria local,Victoria visitante
+2024-12-15,Brighton,Crystal Palace,Victoria visitante,Victoria local
+2024-12-15,Man City,Man United,Victoria visitante,Victoria local
+2024-12-15,Chelsea,Brentford,Victoria local,Victoria local
+2024-12-15,Southampton,Tottenham,Victoria visitante,Victoria visitante
+2024-12-16,Bournemouth,West Ham,Empate,Victoria local
+2024-12-21,Aston Villa,Man City,Victoria local,Victoria visitante
+2024-12-21,Brentford,Nott'm Forest,Victoria visitante,Victoria local
+2024-12-21,Ipswich,Newcastle,Victoria visitante,Victoria visitante
+2024-12-21,West Ham,Brighton,Empate,Victoria local
+2024-12-21,Crystal Palace,Arsenal,Victoria visitante,Victoria visitante
+2024-12-22,Everton,Chelsea,Empate,Victoria visitante
+2024-12-22,Fulham,Southampton,Empate,Victoria local
+2024-12-22,Leicester,Wolves,Victoria visitante,Victoria local
+2024-12-22,Man United,Bournemouth,Victoria visitante,Victoria local
+2024-12-22,Tottenham,Liverpool,Victoria visitante,Victoria visitante
+2024-12-26,Newcastle,Aston Villa,Victoria local,Victoria local
+2024-12-26,Man City,Everton,Empate,Victoria local
+2024-12-26,Chelsea,Fulham,Victoria visitante,Victoria local
+2024-12-26,Bournemouth,Crystal Palace,Empate,Victoria local
+2024-12-26,Nott'm Forest,Tottenham,Victoria local,Victoria visitante
+2024-12-26,Wolves,Man United,Victoria local,Victoria visitante
+2024-12-26,Liverpool,Leicester,Victoria local,Victoria local
+2024-12-26,Southampton,West Ham,Victoria visitante,Victoria visitante
+2024-12-27,Brighton,Brentford,Empate,Victoria local
+2024-12-27,Arsenal,Ipswich,Victoria local,Victoria local
+2024-12-29,Everton,Nott'm Forest,Victoria visitante,Victoria local
+2024-12-29,Leicester,Man City,Victoria visitante,Victoria visitante
+2024-12-29,Crystal Palace,Southampton,Victoria local,Victoria local
+2024-12-29,Tottenham,Wolves,Empate,Victoria local
+2024-12-29,West Ham,Liverpool,Victoria visitante,Victoria visitante
+2024-12-29,Fulham,Bournemouth,Empate,Victoria local
+2024-12-30,Aston Villa,Brighton,Empate,Victoria local
+2024-12-30,Ipswich,Chelsea,Victoria local,Victoria visitante
+2024-12-30,Man United,Newcastle,Victoria visitante,Victoria visitante
+2025-01-01,Brentford,Arsenal,Victoria visitante,Victoria visitante
+2025-01-04,Aston Villa,Leicester,Victoria local,Victoria local
+2025-01-04,Bournemouth,Everton,Victoria local,Victoria local
+2025-01-04,Brighton,Arsenal,Empate,Victoria visitante
+2025-01-04,Tottenham,Newcastle,Victoria visitante,Victoria local
+2025-01-04,Southampton,Brentford,Victoria visitante,Victoria visitante
+2025-01-04,Crystal Palace,Chelsea,Empate,Victoria visitante
+2025-01-04,Man City,West Ham,Victoria local,Victoria local
+2025-01-05,Fulham,Ipswich,Empate,Victoria local
+2025-01-05,Liverpool,Man United,Empate,Victoria local
+2025-01-06,Wolves,Nott'm Forest,Victoria visitante,Victoria local
+2025-01-14,Brentford,Man City,Empate,Victoria visitante
+2025-01-14,Chelsea,Bournemouth,Empate,Victoria local
+2025-01-14,West Ham,Fulham,Victoria local,Victoria local
+2025-01-14,Nott'm Forest,Liverpool,Empate,Victoria visitante
+2025-01-15,Everton,Aston Villa,Victoria visitante,Victoria local
+2025-01-15,Leicester,Crystal Palace,Victoria visitante,Victoria visitante
+2025-01-15,Newcastle,Wolves,Victoria local,Victoria local
+2025-01-15,Arsenal,Tottenham,Victoria local,Victoria local
+2025-01-16,Ipswich,Brighton,Victoria visitante,Victoria visitante
+2025-01-16,Man United,Southampton,Victoria local,Victoria local
+2025-01-18,Brentford,Liverpool,Victoria visitante,Victoria visitante
+2025-01-18,Newcastle,Bournemouth,Victoria visitante,Victoria local
+2025-01-18,Leicester,Fulham,Victoria visitante,Victoria visitante
+2025-01-18,Arsenal,Aston Villa,Empate,Victoria local
+2025-01-18,West Ham,Crystal Palace,Victoria visitante,Victoria local
+2025-01-19,Everton,Tottenham,Victoria local,Victoria local
+2025-01-19,Man United,Brighton,Victoria visitante,Victoria local
+2025-01-19,Nott'm Forest,Southampton,Victoria local,Victoria local
+2025-01-19,Ipswich,Man City,Victoria visitante,Victoria visitante
+2025-01-20,Chelsea,Wolves,Victoria local,Victoria local
+2025-01-25,Bournemouth,Nott'm Forest,Victoria local,Victoria local
+2025-01-25,Brighton,Everton,Victoria visitante,Victoria local
+2025-01-25,Liverpool,Ipswich,Victoria local,Victoria local
+2025-01-25,Southampton,Newcastle,Victoria visitante,Victoria visitante
+2025-01-25,Wolves,Arsenal,Victoria visitante,Victoria visitante
+2025-01-25,Man City,Chelsea,Victoria local,Victoria local
+2025-01-26,Crystal Palace,Brentford,Victoria visitante,Victoria local
+2025-01-26,Tottenham,Leicester,Victoria visitante,Victoria local
+2025-01-26,Aston Villa,West Ham,Empate,Victoria local
+2025-01-26,Fulham,Man United,Victoria visitante,Victoria local
+2025-02-01,Nott'm Forest,Brighton,Victoria local,Victoria local
+2025-02-01,Everton,Leicester,Victoria local,Victoria local
+2025-02-01,Bournemouth,Liverpool,Victoria visitante,Victoria visitante
+2025-02-01,Wolves,Aston Villa,Victoria local,Victoria visitante
+2025-02-01,Newcastle,Fulham,Victoria visitante,Victoria local
+2025-02-01,Ipswich,Southampton,Victoria visitante,Victoria local
+2025-02-02,Brentford,Tottenham,Victoria visitante,Victoria local
+2025-02-02,Man United,Crystal Palace,Victoria visitante,Victoria local
+2025-02-02,Arsenal,Man City,Victoria local,Victoria local
+2025-02-03,Chelsea,West Ham,Victoria local,Victoria local
+2025-02-12,Everton,Liverpool,Empate,Victoria visitante
+2025-02-14,Brighton,Chelsea,Victoria local,Victoria visitante
+2025-02-15,Man City,Newcastle,Victoria local,Victoria local
+2025-02-15,Leicester,Arsenal,Victoria visitante,Victoria visitante
+2025-02-15,Aston Villa,Ipswich,Empate,Victoria local
+2025-02-15,Southampton,Bournemouth,Victoria visitante,Victoria visitante
+2025-02-15,West Ham,Brentford,Victoria visitante,Victoria local
+2025-02-15,Crystal Palace,Everton,Victoria visitante,Victoria local
+2025-02-15,Fulham,Nott'm Forest,Victoria local,Victoria local
+2025-02-16,Liverpool,Wolves,Victoria local,Victoria local
+2025-02-16,Tottenham,Man United,Victoria local,Victoria local
+2025-02-19,Aston Villa,Liverpool,Empate,Victoria visitante
+2025-02-21,Leicester,Brentford,Victoria visitante,Victoria visitante
+2025-02-22,Arsenal,West Ham,Victoria visitante,Victoria local
+2025-02-22,Fulham,Crystal Palace,Victoria visitante,Victoria local
+2025-02-22,Bournemouth,Wolves,Victoria visitante,Victoria local
+2025-02-22,Southampton,Brighton,Victoria visitante,Victoria visitante
+2025-02-22,Ipswich,Tottenham,Victoria visitante,Victoria visitante
+2025-02-22,Aston Villa,Chelsea,Victoria local,Victoria local
+2025-02-22,Everton,Man United,Empate,Victoria local
+2025-02-23,Newcastle,Nott'm Forest,Victoria local,Victoria local
+2025-02-23,Man City,Liverpool,Victoria visitante,Victoria local
+2025-02-25,Brighton,Bournemouth,Victoria local,Victoria local
+2025-02-25,Crystal Palace,Aston Villa,Victoria local,Victoria local
+2025-02-25,Wolves,Fulham,Victoria visitante,Victoria visitante
+2025-02-25,Chelsea,Southampton,Victoria local,Victoria local
+2025-02-26,Brentford,Everton,Empate,Victoria local
+2025-02-26,Man United,Ipswich,Victoria local,Victoria local
+2025-02-26,Nott'm Forest,Arsenal,Empate,Victoria visitante
+2025-02-26,Tottenham,Man City,Victoria visitante,Victoria visitante
+2025-02-26,Liverpool,Newcastle,Victoria local,Victoria local
+2025-02-27,West Ham,Leicester,Victoria local,Victoria local
+2025-03-08,Nott'm Forest,Man City,Victoria local,Victoria visitante
+2025-03-08,Brighton,Fulham,Victoria local,Victoria local
+2025-03-08,Crystal Palace,Ipswich,Victoria local,Victoria local
+2025-03-08,Liverpool,Southampton,Victoria local,Victoria local
+2025-03-08,Brentford,Aston Villa,Victoria visitante,Victoria local
+2025-03-08,Wolves,Everton,Empate,Victoria visitante
+2025-03-09,Chelsea,Leicester,Victoria local,Victoria local
+2025-03-09,Tottenham,Bournemouth,Empate,Victoria local
+2025-03-09,Man United,Arsenal,Empate,Victoria visitante
+2025-03-10,West Ham,Newcastle,Victoria visitante,Victoria local
+2025-03-15,Ipswich,Nott'm Forest,Victoria visitante,Victoria visitante
+2025-03-15,Southampton,Wolves,Victoria visitante,Victoria visitante
+2025-03-15,Everton,West Ham,Empate,Victoria local
+2025-03-15,Bournemouth,Brentford,Victoria visitante,Victoria local
+2025-03-15,Man City,Brighton,Empate,Victoria local
+2025-03-16,Arsenal,Chelsea,Victoria local,Victoria local
+2025-03-16,Fulham,Tottenham,Victoria local,Victoria local
+2025-03-16,Leicester,Man United,Victoria visitante,Victoria visitante
+2025-04-01,Arsenal,Fulham,Victoria local,Victoria local
+2025-04-01,Wolves,West Ham,Victoria local,Victoria local
+2025-04-01,Nott'm Forest,Man United,Victoria local,Victoria local
+2025-04-02,Brighton,Aston Villa,Victoria visitante,Victoria local
+2025-04-02,Man City,Leicester,Victoria local,Victoria local
+2025-04-02,Bournemouth,Ipswich,Victoria visitante,Victoria local
+2025-04-02,Southampton,Crystal Palace,Empate,Victoria visitante
+2025-04-02,Liverpool,Everton,Victoria local,Victoria local
+2025-04-02,Newcastle,Brentford,Victoria local,Victoria local
+2025-04-03,Chelsea,Tottenham,Victoria local,Victoria local
+2025-04-05,Everton,Arsenal,Empate,Victoria visitante
+2025-04-05,Crystal Palace,Brighton,Victoria local,Victoria local
+2025-04-05,Ipswich,Wolves,Victoria visitante,Victoria visitante
+2025-04-05,West Ham,Bournemouth,Empate,Victoria local
+2025-04-05,Aston Villa,Nott'm Forest,Victoria local,Victoria local
+2025-04-06,Brentford,Chelsea,Empate,Victoria visitante
+2025-04-06,Fulham,Liverpool,Victoria local,Victoria visitante
+2025-04-06,Tottenham,Southampton,Victoria local,Victoria local
+2025-04-06,Man United,Man City,Empate,Victoria visitante
+2025-04-07,Leicester,Newcastle,Victoria visitante,Victoria visitante
+2025-04-12,Brighton,Leicester,Empate,Victoria local
+2025-04-12,Southampton,Aston Villa,Victoria visitante,Victoria visitante
+2025-04-12,Man City,Crystal Palace,Victoria local,Victoria local
+2025-04-12,Arsenal,Brentford,Empate,Victoria local
+2025-04-12,Nott'm Forest,Everton,Victoria visitante,Victoria local
+2025-04-13,Chelsea,Ipswich,Empate,Victoria local
+2025-04-13,Liverpool,West Ham,Victoria local,Victoria local
+2025-04-13,Wolves,Tottenham,Victoria local,Victoria visitante
+2025-04-13,Newcastle,Man United,Victoria local,Victoria local
+2025-04-14,Bournemouth,Fulham,Victoria local,Victoria local
+2025-04-16,Newcastle,Crystal Palace,Victoria local,Victoria local
+2025-04-19,Everton,Man City,Victoria visitante,Victoria visitante
+2025-04-19,Brentford,Brighton,Victoria local,Victoria local
+2025-04-19,West Ham,Southampton,Empate,Victoria local
+2025-04-19,Aston Villa,Newcastle,Victoria local,Victoria local
+2025-04-19,Crystal Palace,Bournemouth,Empate,Victoria local
+2025-04-20,Fulham,Chelsea,Victoria visitante,Victoria local
+2025-04-20,Ipswich,Arsenal,Victoria visitante,Victoria visitante
+2025-04-20,Man United,Wolves,Victoria visitante,Victoria local
+2025-04-20,Leicester,Liverpool,Victoria visitante,Victoria visitante
+2025-04-21,Tottenham,Nott'm Forest,Victoria visitante,Victoria local
+2025-04-22,Man City,Aston Villa,Victoria local,Victoria local
+2025-04-23,Arsenal,Crystal Palace,Empate,Victoria local
+2025-04-26,Chelsea,Everton,Victoria local,Victoria local
+2025-04-26,Brighton,West Ham,Victoria local,Victoria local
+2025-04-26,Newcastle,Ipswich,Victoria local,Victoria local
+2025-04-26,Southampton,Fulham,Victoria visitante,Victoria visitante
+2025-04-26,Wolves,Leicester,Victoria local,Victoria local
+2025-04-27,Bournemouth,Man United,Empate,Victoria local
+2025-04-27,Liverpool,Tottenham,Victoria local,Victoria local
+2025-05-01,Nott'm Forest,Brentford,Victoria visitante,Victoria local
+2025-05-02,Man City,Wolves,Victoria local,Victoria local
+2025-05-03,Everton,Ipswich,Empate,Victoria local
+2025-05-03,Aston Villa,Fulham,Victoria local,Victoria local
+2025-05-03,Arsenal,Bournemouth,Victoria visitante,Victoria local
+2025-05-03,Leicester,Southampton,Victoria local,Victoria local
+2025-05-04,Brentford,Man United,Victoria local,Victoria local
+2025-05-04,Brighton,Newcastle,Empate,Victoria visitante
+2025-05-04,West Ham,Tottenham,Empate,Victoria local
+2025-05-04,Chelsea,Liverpool,Victoria local,Victoria visitante
+2025-05-05,Crystal Palace,Nott'm Forest,Empate,Victoria local
+2025-05-10,Ipswich,Brentford,Victoria visitante,Victoria visitante
+2025-05-10,Wolves,Brighton,Victoria visitante,Victoria local
+2025-05-10,Fulham,Everton,Victoria visitante,Victoria local
+2025-05-10,Bournemouth,Aston Villa,Victoria visitante,Victoria visitante
+2025-05-10,Southampton,Man City,Empate,Victoria visitante
+2025-05-11,Newcastle,Chelsea,Victoria local,Victoria local
+2025-05-11,Man United,West Ham,Victoria visitante,Victoria local
+2025-05-11,Nott'm Forest,Leicester,Empate,Victoria local
+2025-05-11,Tottenham,Crystal Palace,Victoria visitante,Victoria local
+2025-05-11,Liverpool,Arsenal,Empate,Victoria local
+2025-05-16,Aston Villa,Tottenham,Victoria local,Victoria local
+2025-05-16,Chelsea,Man United,Victoria local,Victoria local
+2025-05-18,Everton,Southampton,Victoria local,Victoria local
+2025-05-18,West Ham,Nott'm Forest,Victoria visitante,Victoria local
+2025-05-18,Brentford,Fulham,Victoria visitante,Victoria local
+2025-05-18,Leicester,Ipswich,Victoria local,Victoria local
+2025-05-18,Arsenal,Newcastle,Victoria local,Victoria local
+2025-05-19,Brighton,Liverpool,Victoria local,Victoria visitante
+2025-05-20,Crystal Palace,Wolves,Victoria local,Victoria local
+2025-05-20,Man City,Bournemouth,Victoria local,Victoria local
+2025-05-25,Man United,Aston Villa,Victoria local,Victoria visitante
+2025-05-25,Bournemouth,Leicester,Victoria local,Victoria local
+2025-05-25,Fulham,Man City,Victoria visitante,Victoria visitante
+2025-05-25,Ipswich,West Ham,Victoria visitante,Victoria visitante
+2025-05-25,Liverpool,Crystal Palace,Empate,Victoria local
+2025-05-25,Nott'm Forest,Chelsea,Victoria visitante,Victoria local
+2025-05-25,Southampton,Arsenal,Victoria visitante,Victoria visitante
+2025-05-25,Tottenham,Brighton,Victoria visitante,Victoria visitante
+2025-05-25,Wolves,Brentford,Empate,Victoria local
+2025-05-25,Newcastle,Everton,Victoria visitante,Victoria local
+2025-08-15,Liverpool,Bournemouth,Victoria local,Victoria local
+2025-08-16,Brighton,Fulham,Empate,Victoria local
+2025-08-16,Tottenham,Burnley,Victoria local,Victoria local
+2025-08-16,Aston Villa,Newcastle,Empate,Victoria local
+2025-08-16,Wolves,Man City,Victoria visitante,Victoria visitante
+2025-08-16,Sunderland,West Ham,Victoria local,Victoria visitante
+2025-08-17,Chelsea,Crystal Palace,Empate,Victoria local
+2025-08-17,Nott'm Forest,Brentford,Victoria local,Victoria local
+2025-08-17,Man United,Arsenal,Victoria visitante,Victoria visitante
+2025-08-18,Leeds,Everton,Victoria local,Victoria visitante
+2025-08-22,West Ham,Chelsea,Victoria visitante,Victoria visitante
+2025-08-23,Man City,Tottenham,Victoria visitante,Victoria local
+2025-08-23,Brentford,Aston Villa,Victoria local,Victoria visitante
+2025-08-23,Arsenal,Leeds,Victoria local,Victoria local
+2025-08-23,Burnley,Sunderland,Victoria local,Victoria local
+2025-08-23,Bournemouth,Wolves,Victoria local,Victoria local
+2025-08-24,Crystal Palace,Nott'm Forest,Empate,Victoria local
+2025-08-24,Everton,Brighton,Victoria local,Victoria local
+2025-08-24,Fulham,Man United,Empate,Victoria local
+2025-08-25,Newcastle,Liverpool,Victoria visitante,Victoria visitante
+2025-08-30,Tottenham,Bournemouth,Victoria visitante,Victoria local
+2025-08-30,Wolves,Everton,Victoria visitante,Victoria visitante
+2025-08-30,Man United,Burnley,Victoria local,Victoria local
+2025-08-30,Leeds,Newcastle,Empate,Victoria visitante
+2025-08-30,Sunderland,Brentford,Victoria local,Victoria visitante
+2025-08-30,Chelsea,Fulham,Victoria local,Victoria local
+2025-08-31,Brighton,Man City,Victoria local,Victoria visitante
+2025-08-31,Nott'm Forest,West Ham,Victoria visitante,Victoria local
+2025-08-31,Liverpool,Arsenal,Victoria local,Victoria local
+2025-08-31,Aston Villa,Crystal Palace,Victoria visitante,Victoria local
+2025-09-13,Everton,Aston Villa,Empate,Victoria visitante
+2025-09-13,Crystal Palace,Sunderland,Empate,Victoria local
+2025-09-13,Arsenal,Nott'm Forest,Victoria local,Victoria local
+2025-09-13,Bournemouth,Brighton,Victoria local,Victoria local
+2025-09-13,Newcastle,Wolves,Victoria local,Victoria local
+2025-09-13,Brentford,Chelsea,Empate,Victoria visitante
+2025-09-13,Fulham,Leeds,Victoria local,Victoria local
+2025-09-13,West Ham,Tottenham,Victoria visitante,Victoria local
+2025-09-14,Burnley,Liverpool,Victoria visitante,Victoria visitante
+2025-09-14,Man City,Man United,Victoria local,Victoria local
+2025-09-20,Burnley,Nott'm Forest,Empate,Victoria visitante
+2025-09-20,Liverpool,Everton,Victoria local,Victoria local
+2025-09-20,Brighton,Tottenham,Empate,Victoria local
+2025-09-20,West Ham,Crystal Palace,Victoria visitante,Victoria visitante
+2025-09-20,Man United,Chelsea,Victoria local,Victoria visitante
+2025-09-20,Fulham,Brentford,Victoria local,Victoria local
+2025-09-20,Wolves,Leeds,Victoria visitante,Victoria local
+2025-09-21,Bournemouth,Newcastle,Empate,Victoria visitante
+2025-09-21,Sunderland,Aston Villa,Empate,Victoria visitante
+2025-09-21,Arsenal,Man City,Empate,Victoria local
+2025-09-27,Chelsea,Brighton,Victoria visitante,Victoria local
+2025-09-27,Crystal Palace,Liverpool,Victoria local,Victoria visitante
+2025-09-27,Tottenham,Wolves,Empate,Victoria local
+2025-09-27,Brentford,Man United,Victoria local,Victoria local
+2025-09-27,Nott'm Forest,Sunderland,Victoria visitante,Victoria local
+2025-09-27,Leeds,Bournemouth,Empate,Victoria visitante
+2025-09-27,Man City,Burnley,Victoria local,Victoria local
+2025-09-28,Aston Villa,Fulham,Victoria local,Victoria local
+2025-09-28,Newcastle,Arsenal,Victoria visitante,Victoria visitante
+2025-09-29,Everton,West Ham,Empate,Victoria local
+2025-10-03,Bournemouth,Fulham,Victoria local,Victoria local
+2025-10-04,Leeds,Tottenham,Victoria visitante,Victoria visitante
+2025-10-04,Arsenal,West Ham,Victoria local,Victoria local
+2025-10-04,Man United,Sunderland,Victoria local,Victoria local
+2025-10-04,Chelsea,Liverpool,Victoria local,Victoria visitante
+2025-10-05,Aston Villa,Burnley,Victoria local,Victoria local
+2025-10-05,Everton,Crystal Palace,Victoria local,Victoria visitante
+2025-10-05,Newcastle,Nott'm Forest,Victoria local,Victoria local
+2025-10-05,Wolves,Brighton,Empate,Victoria visitante
+2025-10-05,Brentford,Man City,Victoria visitante,Victoria visitante
+2025-10-18,Nott'm Forest,Chelsea,Victoria visitante,Victoria visitante
+2025-10-18,Crystal Palace,Bournemouth,Empate,Victoria local
+2025-10-18,Brighton,Newcastle,Victoria local,Victoria local
+2025-10-18,Man City,Everton,Victoria local,Victoria local
+2025-10-18,Fulham,Arsenal,Victoria visitante,Victoria visitante
+2025-10-18,Sunderland,Wolves,Victoria local,Victoria local
+2025-10-18,Burnley,Leeds,Victoria local,Victoria local
+2025-10-19,Tottenham,Aston Villa,Victoria visitante,Victoria visitante
+2025-10-19,Liverpool,Man United,Victoria visitante,Victoria local
+2025-10-20,West Ham,Brentford,Victoria visitante,Victoria local
+2025-10-24,Leeds,West Ham,Victoria local,Victoria local
+2025-10-25,Chelsea,Sunderland,Victoria visitante,Victoria local
+2025-10-25,Newcastle,Fulham,Victoria local,Victoria local
+2025-10-25,Man United,Brighton,Victoria local,Victoria visitante
+2025-10-25,Brentford,Liverpool,Victoria local,Victoria visitante
+2025-10-26,Bournemouth,Nott'm Forest,Victoria local,Victoria local
+2025-10-26,Wolves,Burnley,Victoria visitante,Victoria local
+2025-10-26,Arsenal,Crystal Palace,Victoria local,Victoria local
+2025-10-26,Aston Villa,Man City,Victoria local,Victoria visitante
+2025-10-26,Everton,Tottenham,Victoria visitante,Victoria local
+2025-11-01,Burnley,Arsenal,Victoria visitante,Victoria visitante
+2025-11-01,Brighton,Leeds,Victoria local,Victoria local
+2025-11-01,Nott'm Forest,Man United,Empate,Victoria local
+2025-11-01,Crystal Palace,Brentford,Victoria local,Victoria local
+2025-11-01,Fulham,Wolves,Victoria local,Victoria local
+2025-11-01,Liverpool,Aston Villa,Victoria local,Victoria local
+2025-11-01,Tottenham,Chelsea,Victoria visitante,Victoria visitante
+2025-11-02,West Ham,Newcastle,Victoria local,Victoria visitante
+2025-11-02,Man City,Bournemouth,Victoria local,Victoria local
+2025-11-03,Sunderland,Everton,Empate,Victoria visitante
+2025-11-08,Everton,Fulham,Victoria local,Victoria local
+2025-11-08,Sunderland,Arsenal,Empate,Victoria visitante
+2025-11-08,Tottenham,Man United,Empate,Victoria local
+2025-11-08,Chelsea,Wolves,Victoria local,Victoria local
+2025-11-08,West Ham,Burnley,Victoria local,Victoria local
+2025-11-09,Aston Villa,Bournemouth,Victoria local,Victoria local
+2025-11-09,Brentford,Newcastle,Victoria local,Victoria local
+2025-11-09,Crystal Palace,Brighton,Empate,Victoria local
+2025-11-09,Nott'm Forest,Leeds,Victoria local,Victoria local
+2025-11-09,Man City,Liverpool,Victoria local,Victoria local
+2025-11-22,Bournemouth,West Ham,Empate,Victoria local
+2025-11-22,Brighton,Brentford,Victoria local,Victoria local
+2025-11-22,Burnley,Chelsea,Victoria visitante,Victoria visitante
+2025-11-22,Fulham,Sunderland,Victoria local,Victoria local
+2025-11-22,Newcastle,Man City,Victoria local,Victoria visitante
+2025-11-22,Liverpool,Nott'm Forest,Victoria visitante,Victoria local
+2025-11-22,Wolves,Crystal Palace,Victoria visitante,Victoria visitante
+2025-11-23,Leeds,Aston Villa,Victoria visitante,Victoria visitante
+2025-11-23,Arsenal,Tottenham,Victoria local,Victoria local
+2025-11-24,Man United,Everton,Victoria visitante,Victoria local
+2025-11-29,Brentford,Burnley,Victoria local,Victoria local
+2025-11-29,Man City,Leeds,Victoria local,Victoria local
+2025-11-29,Sunderland,Bournemouth,Victoria local,Victoria visitante
+2025-11-29,Everton,Newcastle,Victoria visitante,Victoria local
+2025-11-29,Tottenham,Fulham,Victoria visitante,Victoria local
+2025-11-30,Nott'm Forest,Brighton,Victoria visitante,Victoria visitante
+2025-11-30,West Ham,Liverpool,Victoria visitante,Victoria visitante
+2025-11-30,Crystal Palace,Man United,Victoria visitante,Victoria local
+2025-11-30,Aston Villa,Wolves,Victoria local,Victoria local
+2025-11-30,Chelsea,Arsenal,Empate,Victoria visitante
+2025-12-02,Bournemouth,Everton,Victoria visitante,Victoria local
+2025-12-02,Fulham,Man City,Victoria visitante,Victoria visitante
+2025-12-02,Newcastle,Tottenham,Empate,Victoria local
+2025-12-03,Liverpool,Sunderland,Empate,Victoria local
+2025-12-03,Wolves,Nott'm Forest,Victoria visitante,Victoria visitante
+2025-12-03,Burnley,Crystal Palace,Victoria visitante,Victoria visitante
+2025-12-03,Brighton,Aston Villa,Victoria visitante,Victoria local
+2025-12-03,Leeds,Chelsea,Victoria local,Victoria visitante
+2025-12-03,Arsenal,Brentford,Victoria local,Victoria local
+2025-12-04,Man United,West Ham,Empate,Victoria local
+2025-12-06,Aston Villa,Arsenal,Victoria local,Victoria visitante
+2025-12-06,Bournemouth,Chelsea,Empate,Victoria visitante
+2025-12-06,Everton,Nott'm Forest,Victoria local,Victoria local
+2025-12-06,Man City,Sunderland,Victoria local,Victoria local
+2025-12-06,Newcastle,Burnley,Victoria local,Victoria local
+2025-12-06,Tottenham,Brentford,Victoria local,Victoria local
+2025-12-06,Leeds,Liverpool,Empate,Victoria visitante
+2025-12-07,Brighton,West Ham,Empate,Victoria local
+2025-12-07,Fulham,Crystal Palace,Victoria visitante,Victoria visitante
+2025-12-08,Wolves,Man United,Victoria visitante,Victoria visitante
+2025-12-13,Chelsea,Everton,Victoria local,Victoria local
+2025-12-13,Liverpool,Brighton,Victoria local,Victoria local
+2025-12-13,Burnley,Fulham,Victoria visitante,Victoria visitante
+2025-12-13,Arsenal,Wolves,Victoria local,Victoria local
+2025-12-14,Crystal Palace,Man City,Victoria visitante,Victoria visitante
+2025-12-14,Nott'm Forest,Tottenham,Victoria local,Victoria local
+2025-12-14,Sunderland,Newcastle,Victoria local,Victoria visitante
+2025-12-14,West Ham,Aston Villa,Victoria visitante,Victoria visitante
+2025-12-14,Brentford,Leeds,Empate,Victoria local
+2025-12-15,Man United,Bournemouth,Empate,Victoria local
+2025-12-20,Man City,West Ham,Victoria local,Victoria local
+2025-12-20,Newcastle,Chelsea,Empate,Victoria local
+2025-12-20,Brighton,Sunderland,Empate,Victoria local
+2025-12-20,Bournemouth,Burnley,Empate,Victoria local
+2025-12-20,Wolves,Brentford,Victoria visitante,Victoria visitante
+2025-12-20,Everton,Arsenal,Victoria visitante,Victoria visitante
+2025-12-20,Leeds,Crystal Palace,Victoria local,Victoria visitante
+2025-12-20,Tottenham,Liverpool,Victoria visitante,Victoria visitante
+2025-12-21,Aston Villa,Man United,Victoria local,Victoria local
+2025-12-22,Fulham,Nott'm Forest,Victoria local,Victoria local
+2025-12-26,Man United,Newcastle,Victoria local,Victoria local
+2025-12-27,Brentford,Bournemouth,Victoria local,Victoria local
+2025-12-27,Nott'm Forest,Man City,Victoria visitante,Victoria visitante
+2025-12-27,Arsenal,Brighton,Victoria local,Victoria local
+2025-12-27,Burnley,Everton,Empate,Victoria visitante
+2025-12-27,West Ham,Fulham,Victoria visitante,Victoria local
+2025-12-27,Chelsea,Aston Villa,Victoria visitante,Victoria local
+2025-12-27,Liverpool,Wolves,Victoria local,Victoria local
+2025-12-28,Sunderland,Leeds,Empate,Victoria local
+2025-12-28,Crystal Palace,Tottenham,Victoria visitante,Victoria local
+2025-12-30,Burnley,Newcastle,Victoria visitante,Victoria visitante
+2025-12-30,Chelsea,Bournemouth,Empate,Victoria local
+2025-12-30,Nott'm Forest,Everton,Victoria visitante,Victoria local
+2025-12-30,West Ham,Brighton,Empate,Victoria visitante
+2025-12-30,Arsenal,Aston Villa,Victoria local,Victoria local
+2025-12-30,Man United,Wolves,Empate,Victoria local
+2026-01-01,Crystal Palace,Fulham,Empate,Victoria local
+2026-01-01,Liverpool,Leeds,Empate,Victoria local
+2026-01-01,Brentford,Tottenham,Empate,Victoria local
+2026-01-01,Sunderland,Man City,Empate,Victoria visitante
+2026-01-03,Aston Villa,Nott'm Forest,Victoria local,Victoria local
+2026-01-03,Brighton,Burnley,Victoria local,Victoria local
+2026-01-03,Wolves,West Ham,Victoria local,Victoria visitante
+2026-01-03,Bournemouth,Arsenal,Victoria visitante,Victoria visitante
+2026-01-04,Leeds,Man United,Empate,Victoria visitante
+2026-01-04,Everton,Brentford,Victoria visitante,Victoria local
+2026-01-04,Newcastle,Crystal Palace,Victoria local,Victoria local
+2026-01-04,Tottenham,Sunderland,Empate,Victoria local
+2026-01-04,Fulham,Liverpool,Empate,Victoria visitante
+2026-01-04,Man City,Chelsea,Empate,Victoria local
+2026-01-06,West Ham,Nott'm Forest,Victoria visitante,Victoria local
+2026-01-07,Everton,Wolves,Empate,Victoria local
+2026-01-07,Bournemouth,Tottenham,Victoria local,Victoria local
+2026-01-07,Crystal Palace,Aston Villa,Empate,Victoria visitante
+2026-01-07,Brentford,Sunderland,Victoria local,Victoria local
+2026-01-07,Burnley,Man United,Empate,Victoria visitante
+2026-01-07,Man City,Brighton,Empate,Victoria local
+2026-01-07,Newcastle,Leeds,Victoria local,Victoria local
+2026-01-07,Fulham,Chelsea,Victoria local,Victoria visitante
+2026-01-08,Arsenal,Liverpool,Empate,Victoria local
+2026-01-17,Chelsea,Brentford,Victoria local,Victoria local
+2026-01-17,Leeds,Fulham,Victoria local,Victoria visitante
+2026-01-17,Man United,Man City,Victoria local,Victoria visitante
+2026-01-17,Liverpool,Burnley,Empate,Victoria local
+2026-01-17,Tottenham,West Ham,Victoria visitante,Victoria local
+2026-01-17,Nott'm Forest,Arsenal,Empate,Victoria visitante
+2026-01-17,Sunderland,Crystal Palace,Victoria local,Victoria visitante
+2026-01-18,Wolves,Newcastle,Empate,Victoria visitante
+2026-01-18,Aston Villa,Everton,Victoria visitante,Victoria local
+2026-01-19,Brighton,Bournemouth,Empate,Victoria local
+2026-01-24,West Ham,Sunderland,Victoria local,Victoria local
+2026-01-24,Burnley,Tottenham,Empate,Victoria visitante
+2026-01-24,Fulham,Brighton,Victoria local,Victoria local
+2026-01-24,Man City,Wolves,Victoria local,Victoria local
+2026-01-24,Bournemouth,Liverpool,Victoria local,Victoria visitante
+2026-01-25,Brentford,Nott'm Forest,Victoria visitante,Victoria local
+2026-01-25,Crystal Palace,Chelsea,Victoria visitante,Victoria local
+2026-01-25,Newcastle,Aston Villa,Victoria visitante,Victoria visitante
+2026-01-25,Arsenal,Man United,Victoria visitante,Victoria local
+2026-01-26,Everton,Leeds,Empate,Victoria local
+2026-01-31,Leeds,Arsenal,Victoria visitante,Victoria visitante
+2026-01-31,Chelsea,West Ham,Victoria local,Victoria local
+2026-01-31,Brighton,Everton,Empate,Victoria local
+2026-01-31,Liverpool,Newcastle,Victoria local,Victoria local
+2026-01-31,Wolves,Bournemouth,Victoria visitante,Victoria visitante
+2026-02-01,Man United,Fulham,Victoria local,Victoria local
+2026-02-01,Aston Villa,Brentford,Victoria visitante,Victoria local
+2026-02-01,Tottenham,Man City,Empate,Victoria visitante
+2026-02-01,Nott'm Forest,Crystal Palace,Empate,Victoria local
+2026-02-02,Sunderland,Burnley,Victoria local,Victoria local
+2026-02-06,Leeds,Nott'm Forest,Victoria local,Victoria local
+2026-02-07,Man United,Tottenham,Victoria local,Victoria local
+2026-02-07,Arsenal,Sunderland,Victoria local,Victoria local
+2026-02-07,Bournemouth,Aston Villa,Empate,Victoria visitante
+2026-02-07,Burnley,West Ham,Victoria visitante,Victoria visitante
+2026-02-07,Fulham,Everton,Victoria visitante,Victoria local
+2026-02-07,Wolves,Chelsea,Victoria visitante,Victoria visitante
+2026-02-07,Newcastle,Brentford,Victoria visitante,Victoria local
+2026-02-08,Brighton,Crystal Palace,Victoria visitante,Victoria local
+2026-02-08,Liverpool,Man City,Victoria visitante,Victoria local
+2026-02-10,Chelsea,Leeds,Empate,Victoria local
+2026-02-10,Everton,Bournemouth,Victoria visitante,Victoria local
+2026-02-10,Tottenham,Newcastle,Victoria visitante,Victoria local
+2026-02-10,West Ham,Man United,Empate,Victoria visitante
+2026-02-11,Man City,Fulham,Victoria local,Victoria local
+2026-02-11,Crystal Palace,Burnley,Victoria visitante,Victoria local
+2026-02-11,Sunderland,Liverpool,Victoria visitante,Victoria visitante
+2026-02-11,Nott'm Forest,Wolves,Empate,Victoria local
+2026-02-11,Aston Villa,Brighton,Victoria local,Victoria local
+2026-02-12,Brentford,Arsenal,Empate,Victoria visitante
+2026-02-18,Wolves,Arsenal,Empate,Victoria visitante
+2026-02-21,Aston Villa,Leeds,Empate,Victoria local
+2026-02-21,Brentford,Brighton,Victoria visitante,Victoria local
+2026-02-21,Chelsea,Burnley,Empate,Victoria local
+2026-02-21,West Ham,Bournemouth,Empate,Victoria visitante
+2026-02-21,Man City,Newcastle,Victoria local,Victoria local
+2026-02-22,Crystal Palace,Wolves,Victoria local,Victoria local
+2026-02-22,Nott'm Forest,Liverpool,Victoria visitante,Victoria visitante
+2026-02-22,Sunderland,Fulham,Victoria visitante,Victoria local
+2026-02-22,Tottenham,Arsenal,Victoria visitante,Victoria visitante
+2026-02-23,Everton,Man United,Victoria visitante,Victoria local
+2026-02-27,Wolves,Aston Villa,Victoria local,Victoria visitante
+2026-02-28,Bournemouth,Sunderland,Empate,Victoria local
+2026-02-28,Burnley,Brentford,Victoria visitante,Victoria visitante
+2026-02-28,Liverpool,West Ham,Victoria local,Victoria local
+2026-02-28,Newcastle,Everton,Victoria visitante,Victoria local
+2026-02-28,Leeds,Man City,Victoria visitante,Victoria visitante
+2026-03-01,Brighton,Nott'm Forest,Victoria local,Victoria local
+2026-03-01,Fulham,Tottenham,Victoria local,Victoria local
+2026-03-01,Man United,Crystal Palace,Victoria local,Victoria local
+2026-03-01,Arsenal,Chelsea,Victoria local,Victoria local
+2026-03-03,Everton,Burnley,Victoria local,Victoria local
+2026-03-03,Bournemouth,Brentford,Empate,Victoria local
+2026-03-03,Wolves,Liverpool,Victoria local,Victoria visitante
+2026-03-03,Leeds,Sunderland,Victoria visitante,Victoria local
+2026-03-04,Aston Villa,Chelsea,Victoria visitante,Victoria local
+2026-03-04,Brighton,Arsenal,Victoria visitante,Victoria visitante
+2026-03-04,Fulham,West Ham,Victoria visitante,Victoria local
+2026-03-04,Man City,Nott'm Forest,Empate,Victoria local
+2026-03-04,Newcastle,Man United,Victoria local,Victoria local
+2026-03-05,Tottenham,Crystal Palace,Victoria visitante,Victoria local
+2026-03-14,Burnley,Bournemouth,Empate,Victoria visitante
+2026-03-14,Sunderland,Brighton,Victoria visitante,Victoria visitante
+2026-03-14,Arsenal,Everton,Victoria local,Victoria local
+2026-03-14,Chelsea,Newcastle,Victoria visitante,Victoria local
+2026-03-14,West Ham,Man City,Empate,Victoria visitante
+2026-03-15,Crystal Palace,Leeds,Empate,Victoria local
+2026-03-15,Man United,Aston Villa,Victoria local,Victoria local
+2026-03-15,Nott'm Forest,Fulham,Empate,Victoria local
+2026-03-15,Liverpool,Tottenham,Empate,Victoria local
+2026-03-16,Brentford,Wolves,Empate,Victoria local
+2026-03-20,Bournemouth,Man United,Empate,Victoria local
+2026-03-21,Fulham,Burnley,Victoria local,Victoria local
+2026-03-21,Brighton,Liverpool,Victoria local,Victoria visitante
+2026-03-21,Leeds,Brentford,Empate,Victoria local
+2026-03-21,Everton,Chelsea,Victoria local,Victoria local
+2026-03-22,Newcastle,Sunderland,Victoria visitante,Victoria local
+2026-03-22,Aston Villa,West Ham,Victoria local,Victoria local
+2026-03-22,Tottenham,Nott'm Forest,Victoria visitante,Victoria local
+2026-04-10,West Ham,Wolves,Victoria local,Victoria local
+2026-04-11,Arsenal,Bournemouth,Victoria visitante,Victoria local
+2026-04-11,Brentford,Everton,Empate,Victoria local
+2026-04-11,Burnley,Brighton,Victoria visitante,Victoria visitante
+2026-04-11,Liverpool,Fulham,Victoria local,Victoria local
+2026-04-12,Nott'm Forest,Aston Villa,Empate,Victoria visitante
+2026-04-12,Crystal Palace,Newcastle,Victoria local,Victoria local
+2026-04-12,Chelsea,Man City,Victoria visitante,Victoria visitante
+2026-04-12,Sunderland,Tottenham,Victoria local,Victoria local
+2026-04-13,Man United,Leeds,Victoria visitante,Victoria local
+2026-04-18,Brentford,Fulham,Empate,Victoria local
+2026-04-18,Leeds,Wolves,Victoria local,Victoria local
+2026-04-18,Newcastle,Bournemouth,Victoria visitante,Victoria local
+2026-04-18,Tottenham,Brighton,Empate,Victoria visitante
+2026-04-18,Chelsea,Man United,Victoria visitante,Victoria local
+2026-04-19,Aston Villa,Sunderland,Victoria local,Victoria local
+2026-04-19,Everton,Liverpool,Victoria visitante,Victoria visitante
+2026-04-19,Nott'm Forest,Burnley,Victoria local,Victoria local
+2026-04-19,Man City,Arsenal,Victoria local,Victoria local
+2026-04-20,Crystal Palace,West Ham,Empate,Victoria local
+2026-04-21,Brighton,Chelsea,Victoria local,Victoria local
+2026-04-22,Bournemouth,Leeds,Empate,Victoria local
+2026-04-22,Burnley,Man City,Victoria visitante,Victoria visitante
+2026-04-24,Sunderland,Nott'm Forest,Victoria visitante,Victoria local
+2026-04-25,West Ham,Everton,Victoria local,Victoria local
+2026-04-25,Liverpool,Crystal Palace,Victoria local,Victoria local
+2026-04-25,Arsenal,Newcastle,Victoria local,Victoria local
+2026-04-25,Wolves,Tottenham,Victoria visitante,Victoria local
+2026-04-25,Fulham,Aston Villa,Victoria local,Victoria local
+2026-04-27,Man United,Brentford,Victoria local,Victoria local
+2026-05-01,Leeds,Burnley,Victoria local,Victoria local
+2026-05-02,Brentford,West Ham,Victoria local,Victoria local
+2026-05-02,Newcastle,Brighton,Victoria local,Victoria local
+2026-05-02,Wolves,Sunderland,Empate,Victoria visitante
+2026-05-02,Arsenal,Fulham,Victoria local,Victoria local
+2026-05-03,Bournemouth,Crystal Palace,Victoria local,Victoria local
+2026-05-03,Man United,Liverpool,Victoria local,Victoria local
+2026-05-03,Aston Villa,Tottenham,Victoria visitante,Victoria local
+2026-05-04,Chelsea,Nott'm Forest,Victoria visitante,Victoria local
+2026-05-04,Everton,Man City,Empate,Victoria visitante
+2026-05-09,Liverpool,Chelsea,Empate,Victoria local
+2026-05-09,Brighton,Wolves,Victoria local,Victoria local
+2026-05-09,Fulham,Bournemouth,Victoria visitante,Victoria local
+2026-05-09,Sunderland,Man United,Empate,Victoria visitante
+2026-05-09,Man City,Brentford,Victoria local,Victoria local
+2026-05-10,Crystal Palace,Everton,Empate,Victoria local
+2026-05-10,Burnley,Aston Villa,Empate,Victoria visitante
+2026-05-10,West Ham,Arsenal,Victoria visitante,Victoria visitante
+2026-05-10,Nott'm Forest,Newcastle,Empate,Victoria local
+2026-05-11,Tottenham,Leeds,Empate,Victoria local
+2026-05-13,Man City,Crystal Palace,Victoria local,Victoria local
+2026-05-15,Aston Villa,Liverpool,Victoria local,Victoria local
+2026-05-17,Leeds,Brighton,Victoria local,Victoria visitante
+2026-05-17,Wolves,Fulham,Empate,Victoria visitante
+2026-05-17,Man United,Nott'm Forest,Victoria local,Victoria local
+2026-05-17,Brentford,Crystal Palace,Empate,Victoria local
+2026-05-17,Everton,Sunderland,Victoria visitante,Victoria local
+2026-05-17,Newcastle,West Ham,Victoria local,Victoria local
+2026-05-18,Arsenal,Burnley,Victoria local,Victoria local
+2026-05-19,Bournemouth,Man City,Empate,Victoria visitante
+2026-05-19,Chelsea,Tottenham,Victoria local,Victoria local
+2026-05-24,Burnley,Wolves,Empate,Victoria local
+2026-05-24,Crystal Palace,Arsenal,Victoria visitante,Victoria visitante
+2026-05-24,Brighton,Man United,Victoria visitante,Victoria local
+2026-05-24,Tottenham,Everton,Victoria local,Victoria visitante
+2026-05-24,Fulham,Newcastle,Victoria local,Victoria local
+2026-05-24,Sunderland,Chelsea,Victoria local,Victoria visitante
+2026-05-24,Man City,Aston Villa,Victoria visitante,Victoria local
+2026-05-24,Nott'm Forest,Bournemouth,Empate,Victoria local
+2026-05-24,Liverpool,Brentford,Empate,Victoria local
+2026-05-24,West Ham,Leeds,Victoria local,Victoria local

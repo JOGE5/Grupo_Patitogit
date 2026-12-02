@@ -1,0 +1,6 @@
+{
+  "K": 2,
+  "silueta_entrenamiento": 0.19849274183094642,
+  "davies_bouldin_entrenamiento": 1.79048997997611,
+  "silueta_prueba": 0.21266835420153585
+}

@@ -1,0 +1,1 @@
+[{"conjunto":"Historial y Elo","parametros":{"class_weight":null,"criterion":"entropy","max_depth":5,"min_samples_leaf":10},"Accuracy":0.5552631579,"Precision":0.4698584783,"Recall":0.4631408068,"F1":0.413859301}]
