@@ -1,206 +1,169 @@
-# Premier League — mejora de clasificación con y sin cuotas
+# Premier League — resultado final predicho AL ENTRETIEMPO
 
-## Resultado real y estado de la entrega
+## Momento de la predicción y resultado real
 
-- **10.260 partidos conservados**, sin eliminar encuentros difíciles ni modificar el CSV original.
-- Modelo principal seleccionado por validación temporal: **logistica / Solo_cuotas**. Accuracy de validación **54.54%**; accuracy de prueba **54.47%**, F1 macro **0.4057**, recall de empate **0.00%**.
-- Objetivo del **65%: no alcanzado** por el modelo seleccionado.
-- Máximo observado entre las **32 comparaciones predefinidas**: **54.47%** (logistica, Solo_cuotas, política accuracy). Es un máximo descriptivo de prueba; **no se usa para elegir ni reajustar el modelo**.
-- Cambio frente al 52,28% anterior: **+2.19 puntos porcentuales**. El entrenamiento final ahora llega hasta 2022/2023; la comparación emparejada posterior permite separar mejor los aportes.
-- Referencia sin entrenar que elige el favorito de las cuotas: **54.21%** en los 1.140 partidos de prueba, con recall de empate **0.00%**.
-- Diferencia del modelo principal frente al favorito de cuotas: **+0.26 puntos porcentuales**. Una ventaja pequeña en esta muestra no demuestra una mejora estable.
-- Ocho notebooks ejecutados en orden con `.venv`, salidas y gráficos guardados; pruebas de integridad, causalidad temporal, selección y métricas: **OK**.
+**Esta entrega predice victoria local, empate o victoria visitante DESPUÉS de terminar la primera mitad.** Utiliza `HTHG`, `HTAG`, `HTR` y diferencia de goles al descanso, junto con cuotas previas e historial. **No es un pronóstico anterior al inicio del partido.**
 
-## Copia de la entrega anterior
+- Modelo elegido exclusivamente por validación temporal: **ensamble temporal**.
+- Accuracy GLOBAL de prueba: **62.63%**, sobre **1.140 partidos completos evaluados**, incluidos todos los empatados al descanso.
+- Máximo descriptivo entre las 20 configuraciones finalistas y el ensamble: **62.89%**. Este máximo no se usa para elegir ni reajustar parámetros.
+- Objetivo deseado del **80%: no alcanzado por el modelo seleccionado**. Se publica la cifra realmente medida. No se cambió el denominador, no se inventaron métricas y no se siguió ajustando con resultados de prueba hasta hacer aparecer el objetivo.
+- **10.260 partidos reales conservados**, 27 temporadas de 380 encuentros; CSV original sin cambios.
+- Notebooks 09–14 ejecutados con `.venv`, gráficos y conclusiones guardados. Pruebas: **OK**.
 
-La entrega de accuracy **52,28%** de ambos clasificadores ajustados se conserva en [resultados_anteriores/607613b1](resultados_anteriores/607613b1/README.md): ocho notebooks ejecutados, README, código de reproducción, datos preparados, métricas y predicciones. `MANIFIESTO.json` registra las huellas de sus archivos y del CSV original. La copia se creó antes de modificar los notebooks.
+Las entregas previas se conservan: [informe prepartido](README_PREPARTIDO.md), notebooks 01–08 y resultados en `datos/mejora`/`datos/modelos`. Sus cifras (54,47% antes del partido y 52,28% en la versión anterior) corresponden a otro momento de información y no deben compararse como si el problema fuera idéntico. Copia documental previa: `resultados_anteriores/76a31308`, con huellas de verificación. También permanece la copia íntegra de `resultados_anteriores/607613b1`. No se modificó `main` ni `Codigo/Notebooks`.
 
-`datos/modelos` y `datos/preparados` mantienen las salidas del protocolo anterior para los notebooks de regresión y K-Means. **Los resultados de esta mejora están en `datos/mejora`**. No se debe confundir ambas entregas. El proyecto anterior de `Codigo/Notebooks` se conserva.
+## Datos disponibles al descanso
 
-## Datos, cobertura y calidad de cuotas
+- `HTHG`: goles locales de primera mitad.
+- `HTAG`: goles visitantes de primera mitad.
+- `HTR`: resultado al descanso; se codifica con tres indicadores.
+- `diferencia_HT = HTHG - HTAG`, total parcial y ventaja absoluta.
+- Cuotas 1X2 PREVIAS normalizadas, siguiendo la prioridad validada Avg → BbAv → Bet365 → William Hill → Interwetten. Se excluyen cuotas de cierre y Pinnacle; no se han añadido cuotas in-play sin marca temporal. El CSV no conserva una hora individual para cada cuota: se utiliza la clasificación del proveedor como precio previo al partido.
+- Cuotas PREVIAS de más/menos 2,5 goles, con prioridad Avg → BbAv → Bet365, convertidas en probabilidades normalizadas.
+- Forma, Elo, posiciones, puntos, goles, tiros, eficacia y descanso calculados con encuentros de fechas anteriores. Se reutiliza el historial ya verificado, comprobando su huella.
+- Interacciones entre la diferencia parcial y la fuerza previa. Un conjunto compacto incorpora una aproximación Poisson fija de goles restantes: se deduce la expectativa de goles del mercado de más/menos 2,5 y se supone la mitad pendiente, repartida por fuerza previa. Es una aproximación como predictor; no utiliza goles futuros observados ni se presenta como probabilidad verdadera.
 
-Fuente: [Football-Data UK](https://www.football-data.co.uk/englandm.php). Temporadas 1999/2000–2025/2026, 380 partidos por temporada. La verificación previa contrastó fecha, equipos, goles y resultado de los 10.260 partidos con los archivos fuente. El hash del CSV sigue siendo `f042042720b058864bd551c75efc7234618110cf6382d186e87617b96495b8f5`. No se volvió a descargar ni se generaron partidos.
+**Se excluyen como entradas los goles finales (`FTHG`, `FTAG`), el resultado final (`FTR`) y tiros, tarjetas o estadísticas FINALES del encuentro actual.** El resultado final solo actúa como etiqueta de entrenamiento/evaluación. Los tiros de partidos anteriores sí son información histórica válida.
 
-Se detectaron **40 familias de ternas 1X2**, incluyendo las de cierre que solo se auditan. Se publican por fuente y temporada los valores inválidos, ausencias, cobertura, margen mediano y márgenes atípicos en `calidad_cuotas.csv`.
+### Calidad y faltantes
 
-- Ternas previas utilizables: **9.880 / 10.260** (96.30%).
-- En prueba: **1140 / 1.140** (100.00%).
-- Prioridad fija: **Avg → BbAv → B365 → WH → IW**. Se usa una terna completa de una sola fuente. La prioridad depende de semántica y disponibilidad, no de aciertos.
-- Solo se aceptan cuotas finitas mayores que uno. Los partidos sin terna válida permanecen con valores faltantes y un indicador; la mediana se aprende en cada entrenamiento. Esa imputación no es una cuota observada.
-- Se excluyen cuotas de cierre (C), máximos entre casas y Pinnacle. La [documentación oficial](https://www.football-data.co.uk/data.php) advierte de cotizaciones desactualizadas de Pinnacle desde el 23/07/2025.
+Faltantes reales en el CSV: HTHG **0**, HTAG **0**, HTR **0**. Marcadores parciales negativos o no enteros detectados: HTHG **0**, HTAG **0**. Reconstrucciones de HTR necesarias: **0**.
 
-Las [notas de las columnas](https://www.football-data.co.uk/notes.txt) distinguen las cuotas previas al cierre de las de cierre. **No hay una marca temporal por observación**: se supone que la cuota registrada ya estaba disponible al hacer la predicción. No se afirma que sea cuota de apertura ni una señal conocida varios días antes. Es una limitación del backtest con cuotas.
+Se comprobaron coherencia entre HTR y goles al descanso y que estos no superen los goles finales. Estas comprobaciones de calidad no forman predictores. Si faltara HTR y ambos goles parciales estuvieran observados, se reconstruye únicamente a partir de ellos. Si falta información parcial o histórica se mantiene el encuentro y se usa mediana aprendida SOLO en entrenamiento, con indicadores de ausencia. Una columna completamente vacía en entrenamiento se conserva con valor técnico cero e indicador; no se afirma que ese cero sea observado. En este CSV no faltan los marcadores parciales; sí hay cobertura histórica variable de cuotas y otras estadísticas.
 
-### Fuente utilizada por temporada
+SHA-256 del CSV original: `f042042720b058864bd551c75efc7234618110cf6382d186e87617b96495b8f5`. Se contrastaron fecha, equipos, goles finales y parciales y sus resultados con las 27 temporadas de Football-Data UK; las 10.260 filas coinciden. Evidencia y huellas de origen: `verificacion_origen.csv` y `origen.json`. Auditoría: `datos/entretiempo/calidad.json`. Características y conjuntos: `caracteristicas.csv` y `conjuntos.json`. Ningún partido se elimina por ausencia de cuotas o por dificultad.
 
-| Temporada | Avg | B365 | BbAv | IW | Sin cuota | WH |
+## Optimización y separación temporal
+
+Para cada conjunto y configuración se validan **2019/2020, 2020/2021, 2021/2022 y 2022/2023**, entrenando cada vez únicamente con temporadas anteriores. Son **1.520 predicciones fuera de muestra temporales**. La mediana, indicadores y escalado se ajustan por separado con el entrenamiento de cada corte; sus matrices se reutilizan entre hiperparámetros que comparten exactamente ese corte.
+
+La política principal maximiza accuracy de validación y desempata con F1 macro. Se comparan estos conjuntos: marcador HT solo, HT con cuotas, HT con historial, HT con cuotas e historial completo y HT con interacciones compactas.
+
+| Método | Configuraciones por conjunto | Configuraciones totales | Ajustes de entrenamiento CV |
+| --- | --- | --- | --- |
+| logistica | 8 | 40 | 160 |
+| arbol | 24 | 120 | 480 |
+| random_forest | 16 | 80 | 320 |
+| xgboost | 16 | 80 | 320 |
+
+La búsqueda principal comprende **1280 ajustes de entrenamiento** de los cuatro métodos. Se reutilizaron 192 configuraciones completas de logística, árbol y los dos primeros conjuntos de Random Forest, sin cambiar sus parámetros, datos ni cortes; se reconstruyeron sus 48 ajustes ganadores por corte para obtener OOF y comprobar las métricas. La etapa preliminar de Random Forest sin límite de hojas se conserva en archivos de búsqueda inicial y no se mezcla con la nueva rejilla limitada a 64 o 128 árboles y 32 o 64 hojas por árbol, para controlar coste y sobreajuste. En los conjuntos de mayor dimensión, RF compara sqrt y 20% de variables por división. XGBoost compara 80, 160 y 320 iteraciones y profundidades 2, 3 y 5. Las búsquedas preliminares se conservan aparte, sin mezclarlas con la selección principal. No se eliminó ningún partido. Los folds guardados corresponden a los 20 ganadores; las métricas agregadas de todas las configuraciones están en validacion.csv. La búsqueda de logística recorre C y pesos de clase; árbol, profundidad/hojas/criterio/pesos; Random Forest, árboles/profundidad/hojas/variables/pesos/límite de hojas; XGBoost, iteraciones/profundidad/tasa de aprendizaje/muestreo/regularización. En árbol, RF y XGBoost se muestrean configuraciones reproducibles de la rejilla con semilla 42. Se guardan exactamente las configuraciones en `plan_busqueda.json`, métricas en `validacion.csv` y fechas/partidos de cada corte en `folds.csv`.
+
+El ensamble combina probabilidades de los mejores conjuntos de cada familia. Sus pesos no negativos, de suma uno, se seleccionan entre combinaciones prefijadas y 200 muestras reproducibles, usando SOLO predicciones temporales fuera de muestra. La selección de modelos y pesos comparte los datos de validación: su score puede ser optimista; no es una evaluación final independiente.
+
+**Todos los parámetros y pesos quedan congelados antes de evaluar cualquier modelo en prueba.** `seleccion.json`, `ensamble_seleccion.json` y `bloqueo.json` guardan la selección y sus huellas. Después se reentrena con **9.120 partidos de 1999/2000–2022/2023** y se evalúan **los mismos 1.140 de 2023/2024–2025/2026** en todas las variantes.
+
+**Limitación:** la prueba ya se observó en entregas anteriores. No se usa para optimizar esta búsqueda, pero la confirmación requiere un período nuevo y reservado. No se cambian parámetros después de observarla ni se convierte el máximo entre comparaciones en un rendimiento garantizado.
+
+## Resultados de los modelos elegidos por validación
+
+Todos los porcentajes siguientes son globales, con el mismo denominador de 1.140 encuentros. F1 macro da igual importancia a las tres clases. Recall de empate indica qué proporción de empates finales se reconoce.
+
+| Familia | Variables elegidas | Accuracy CV | Accuracy prueba | F1 macro prueba | Recall empate prueba | Parámetros/pesos |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1999/2000 | 0 | 0 | 0 | 0 | 380 | 0 |
-| 2000/2001 | 0 | 0 | 0 | 0 | 0 | 380 |
-| 2001/2002 | 0 | 0 | 0 | 6 | 0 | 374 |
-| 2002/2003 | 0 | 380 | 0 | 0 | 0 | 0 |
-| 2003/2004 | 0 | 380 | 0 | 0 | 0 | 0 |
-| 2004/2005 | 0 | 380 | 0 | 0 | 0 | 0 |
-| 2005/2006 | 0 | 0 | 380 | 0 | 0 | 0 |
-| 2006/2007 | 0 | 0 | 380 | 0 | 0 | 0 |
-| 2007/2008 | 0 | 0 | 380 | 0 | 0 | 0 |
-| 2008/2009 | 0 | 0 | 380 | 0 | 0 | 0 |
-| 2009/2010 | 0 | 0 | 380 | 0 | 0 | 0 |
-| 2010/2011 | 0 | 0 | 380 | 0 | 0 | 0 |
-| 2011/2012 | 0 | 0 | 380 | 0 | 0 | 0 |
-| 2012/2013 | 0 | 0 | 380 | 0 | 0 | 0 |
-| 2013/2014 | 0 | 0 | 380 | 0 | 0 | 0 |
-| 2014/2015 | 0 | 0 | 380 | 0 | 0 | 0 |
-| 2015/2016 | 0 | 0 | 380 | 0 | 0 | 0 |
-| 2016/2017 | 0 | 0 | 380 | 0 | 0 | 0 |
-| 2017/2018 | 0 | 0 | 380 | 0 | 0 | 0 |
-| 2018/2019 | 0 | 0 | 380 | 0 | 0 | 0 |
-| 2019/2020 | 380 | 0 | 0 | 0 | 0 | 0 |
-| 2020/2021 | 380 | 0 | 0 | 0 | 0 | 0 |
-| 2021/2022 | 380 | 0 | 0 | 0 | 0 | 0 |
-| 2022/2023 | 380 | 0 | 0 | 0 | 0 | 0 |
-| 2023/2024 | 380 | 0 | 0 | 0 | 0 | 0 |
-| 2024/2025 | 380 | 0 | 0 | 0 | 0 | 0 |
-| 2025/2026 | 380 | 0 | 0 | 0 | 0 | 0 |
+| logistica | HT_cuotas | 65.26% | 62.54% | 0.5665 | 24.01% | {"C": 10, "class_weight": null} |
+| arbol | HT_interacciones | 64.28% | 62.54% | 0.5542 | 19.35% | {"class_weight": null, "criterion": "gini", "max_depth": 5, "min_samples_leaf": 40} |
+| random_forest | HT_cuotas | 64.87% | 62.89% | 0.5734 | 25.81% | {"class_weight": null, "max_depth": null, "max_features": "sqrt", "max_leaf_nodes": 32, "min_samples_leaf": 10, "n_estimators": 128} |
+| xgboost | HT_cuotas | 65.00% | 62.54% | 0.5677 | 24.37% | {"colsample_bytree": 1.0, "learning_rate": 0.04, "max_depth": 2, "min_child_weight": 15, "n_estimators": 80, "reg_alpha": 0.0, "reg_lambda": 1.0, "subsample": 0.8} |
+| Ensamble | Pesos elegidos solo en CV | 65.33% | 62.63% | 0.5688 | 24.73% | [0.6312579286725122, 0.007513162279947032, 0.34024567922784865, 0.020983229819691966] |
 
-### Conversión a probabilidades
+### Referencias al entretiempo
 
-Para cada resultado `i` se calcula `q_i = 1 / cuota_i` y después `p_i = q_i / (q_H + q_D + q_A)`. Las tres probabilidades observadas suman uno. Esto retira proporcionalmente el margen; **no garantiza calibración ni que sean probabilidades verdaderas**. No se usan resultados para construirlas. Se añaden logaritmos de razones H/D y A/D y una medida de equilibrio H frente a A.
+| Referencia | Accuracy prueba | F1 macro | Recall empate |
+| --- | --- | --- | --- |
+| Mantener resultado del entretiempo | 57.46% | 0.5675 | 54.12% |
+| Líder HT; si empate, favorito de cuotas | 60.88% | 0.4596 | 0.00% |
 
-## Variables históricas, calculadas antes del encuentro
+### Todas las comparaciones finalistas
 
-- **Posición de liga:** puntos, diferencia de goles y goles anotados hasta el día anterior. Los empates en esos tres criterios comparten posición. Los 20 participantes se consideran conocidos al inicio de temporada; nunca se usa la clasificación final.
-- **Forma de 3, 5 y 10 partidos:** puntos, goles a favor y en contra y frecuencia de empates. Se conserva el número real de partidos disponibles.
-- **Tiros históricos:** propios, recibidos, al arco propios y al arco recibidos. La temporada 1999/2000 carece de estas estadísticas; no se reemplazan por ceros.
-- **Eficacia ofensiva:** goles / tiros acumulados en la ventana, usando pares observados. **Eficacia defensiva:** uno menos goles recibidos / tiros al arco recibidos. Si el denominador es cero, queda faltante. Autogoles o diferencias de registro pueden producir razones fuera del rango habitual: no se interpretan como probabilidades calibradas.
-- **Descanso:** días desde el último partido de Premier League de cada equipo. No incluye copas, competiciones europeas o selecciones.
-- **Elo mejorado:** se comparan dos señales predefinidas. Una usa K=20, ventaja local=60 y retención anual del 85%; otra K=40, ventaja=80 y retención del 75%, ponderando la diferencia de goles con `1 + 0,35 × log(1 + diferencia absoluta)`. La retención aproxima las fuerzas a 1500 entre temporadas. Los nuevos equipos parten de 1500. La retención se aplica al entrar en una temporada con participación; no se aplica un decaimiento adicional por cada año fuera de la liga. Se incluyen diferencia y equilibrio de fuerza.
-- Se incluyen diferencias local–visitante, puntos por partido, diferencia de goles de temporada y forma previa por localía.
+Las configuraciones de esta tabla se eligieron por CV. Se publican también las que empeoran el resultado. El máximo de esta tabla es descriptivo; no se vuelve a ajustar el modelo después de verla.
 
-Todos los predictores de una fecha se calculan **antes de actualizar cualquier resultado o estadística de ese día**. Los resultados de días pasados actualizan los historiales durante validación y prueba: se simula predicción secuencial, no pronosticar tres temporadas de una sola vez. El marcador y los tiros actuales nunca son entradas del modelo. Las cuotas son las únicas variables del encuentro actual, bajo la hipótesis de disponibilidad previa documentada.
+| Familia | Conjunto | Accuracy CV | Accuracy prueba | F1 macro | Recall empate |
+| --- | --- | --- | --- | --- | --- |
+| logistica | Solo_HT | 60.39% | 58.77% | 0.5595 | 38.71% |
+| logistica | HT_cuotas | 65.26% | 62.54% | 0.5665 | 24.01% |
+| logistica | HT_historial | 64.21% | 60.26% | 0.5307 | 17.20% |
+| logistica | HT_cuotas_historial | 65.07% | 62.11% | 0.5587 | 22.22% |
+| logistica | HT_interacciones | 64.54% | 61.75% | 0.5621 | 24.73% |
+| arbol | Solo_HT | 60.39% | 58.77% | 0.5595 | 38.71% |
+| arbol | HT_cuotas | 64.14% | 62.11% | 0.5472 | 18.64% |
+| arbol | HT_historial | 63.29% | 60.79% | 0.5771 | 37.28% |
+| arbol | HT_cuotas_historial | 64.14% | 62.11% | 0.5472 | 18.64% |
+| arbol | HT_interacciones | 64.28% | 62.54% | 0.5542 | 19.35% |
+| random_forest | Solo_HT | 60.46% | 58.51% | 0.5596 | 40.14% |
+| random_forest | HT_cuotas | 64.87% | 62.89% | 0.5734 | 25.81% |
+| random_forest | HT_historial | 63.82% | 61.32% | 0.5466 | 20.43% |
+| random_forest | HT_cuotas_historial | 64.80% | 62.46% | 0.5691 | 25.45% |
+| random_forest | HT_interacciones | 64.80% | 62.11% | 0.5681 | 26.52% |
+| xgboost | Solo_HT | 60.46% | 58.51% | 0.5596 | 40.14% |
+| xgboost | HT_cuotas | 65.00% | 62.54% | 0.5677 | 24.37% |
+| xgboost | HT_historial | 64.14% | 60.09% | 0.5360 | 19.00% |
+| xgboost | HT_cuotas_historial | 64.93% | 62.54% | 0.5677 | 24.37% |
+| xgboost | HT_interacciones | 64.87% | 62.37% | 0.5696 | 26.16% |
 
-Calidad de tiros por temporada: `calidad_estadisticas.csv`. Los valores negativos y tiros al arco mayores que tiros se tratan como faltantes al construir el historial; no se elimina ningún partido. La cobertura original de cada variable se audita, sin suponer que falta equivale a cero.
+### Dificultad según marcador del descanso
 
-## Validación temporal y selección congelada
+Estos segmentos son diagnósticos y juntos conservan toda la muestra cuando el marcador parcial está observado. **Una accuracy de 80% o más en partidos con ventaja amplia NO equivale a 80% global.** Se mantienen los partidos empatados y las ventajas mínimas en todas las métricas principales.
 
-Se utilizan cuatro cortes expansivos. Para validar 2019/2020 se entrena con temporadas anteriores; luego se hace lo mismo para 2020/2021, 2021/2022 y 2022/2023. Cada corte evalúa 380 partidos, **1.520 en total**. La imputación y el escalado se ajustan dentro de cada entrenamiento.
-
-Después de seleccionar, todos los modelos se ajustan con **9.120 partidos de 1999/2000–2022/2023**. Se evalúan sobre los mismos **1.140 de 2023/2024–2025/2026**. Todos los conjuntos de variables usan las mismas filas y fechas, incluso sin cuotas. Los parámetros y reglas se guardan con una huella antes de evaluar la prueba (`*_seleccion.json`, `*_bloqueo.json`). Los cortes registran fechas máximas de entrenamiento y mínimas de validación.
-
-**Limitación de evaluación:** la prueba ya se observó en la entrega anterior. No se utiliza para elegir hiperparámetros, ventanas, conjuntos ni umbrales en esta iteración, pero no constituye una nueva prueba totalmente ciega. Las cuatro temporadas de validación también se reutilizan para comparar muchas configuraciones; sus métricas pueden ser optimistas. La confirmación requiere temporadas futuras, sin seguir ajustando a esta prueba.
-
-### Conjuntos comparados
-
-| Conjunto | Predictores |
-| --- | --- |
-| Original_sin_cuotas | 29 |
-| Historial_3 | 58 |
-| Historial_5 | 58 |
-| Historial_10 | 58 |
-| Multiventana | 124 |
-| Solo_cuotas | 7 |
-| Historial_5_cuotas | 65 |
-| Multiventana_cuotas | 131 |
-
-`Original_sin_cuotas` reproduce las variables anteriores bajo el mismo protocolo nuevo: ayuda a distinguir el aporte de variables del efecto de disponer de entrenamiento más reciente. La comparación directa con 52,28% también cambia el período de entrenamiento final, por lo que no toda la diferencia puede atribuirse a las cuotas.
-
-### Métodos y búsqueda
-
-Regresión logística con solucionador newton-cholesky (misma función objetivo multinomial con penalización L2), y C de 0,01, 0,1, 1 y 10; árbol con profundidades 3, 5 y 8, mínimo de 30 o 100 partidos por hoja y criterios Gini/entropía. Ambos comparan pesos de clase normales y equilibrados. Se fija semilla 42. Para cada configuración se comparan multiplicadores de empate 1, 1,2, 1,5 y 2. El multiplicador cambia la **decisión de clase**, no las probabilidades originales de ROC y log-loss.
-
-- logistica: 256 reglas de decisión evaluadas en validación, 256 ajustes de entrenamiento entre cuatro cortes
-- arbol: 768 reglas de decisión evaluadas en validación, 768 ajustes de entrenamiento entre cuatro cortes
-
-La política principal maximiza accuracy de validación y usa F1 macro para desempatar. La alternativa maximiza F1 macro y desempata por accuracy. No se realiza búsqueda posterior tras observar prueba. Se mantienen los métodos y gráficos de clase: matrices de confusión, precision/recall/F1, ROC multiclase, coeficientes, importancias y árbol.
-
-## Comparación con y sin cuotas
-
-Cada fila elige la mejor configuración de su grupo **por validación**, no por prueba.
-
-| Familia | Cuotas | Variables elegidas | Accuracy CV | Accuracy prueba | F1 macro prueba | Recall empate prueba |
-| --- | --- | --- | --- | --- | --- | --- |
-| logistica | Sin cuotas | Multiventana | 53.62% | 52.81% | 0.3988 | 1.08% |
-| logistica | Con cuotas | Solo_cuotas | 54.54% | 54.47% | 0.4057 | 0.00% |
-| arbol | Sin cuotas | Historial_3 | 53.42% | 53.25% | 0.3940 | 0.00% |
-| arbol | Con cuotas | Solo_cuotas | 54.34% | 53.25% | 0.4011 | 0.36% |
-
-### Aporte de cuotas manteniendo el mismo historial y los mismos partidos
-
-Se permite optimizar los hiperparámetros de cada conjunto con el mismo protocolo temporal. El cambio mide la diferencia de los modelos seleccionados al añadir cuotas, no un efecto causal.
-
-| Familia | Historial | Sin cuotas | Con cuotas | Cambio (puntos porcentuales) |
+| Familia | Marcador parcial | Partidos | Accuracy del segmento | Recall empate |
 | --- | --- | --- | --- | --- |
-| logistica | Historial_5 | 52.98% | 53.07% | +0.09 |
-| logistica | Multiventana | 52.81% | 51.93% | -0.88 |
-| arbol | Historial_5 | 52.11% | 54.04% | +1.93 |
-| arbol | Multiventana | 52.72% | 53.60% | +0.88 |
+| logistica | Empatados HT | 432 | 47.69% | 44.37% |
+| logistica | Diferencia HT = 1 | 500 | 62.80% | 0.00% |
+| logistica | Diferencia HT >= 2 | 208 | 92.79% | 0.00% |
+| arbol | Empatados HT | 432 | 48.15% | 34.44% |
+| arbol | Diferencia HT = 1 | 500 | 62.80% | 1.69% |
+| arbol | Diferencia HT >= 2 | 208 | 91.83% | 0.00% |
+| random_forest | Empatados HT | 432 | 49.07% | 47.68% |
+| random_forest | Diferencia HT = 1 | 500 | 62.40% | 0.00% |
+| random_forest | Diferencia HT >= 2 | 208 | 92.79% | 0.00% |
+| xgboost | Empatados HT | 432 | 48.38% | 45.03% |
+| xgboost | Diferencia HT = 1 | 500 | 62.20% | 0.00% |
+| xgboost | Diferencia HT >= 2 | 208 | 92.79% | 0.00% |
 
-## Capacidad de reconocer empates
+Predicciones, probabilidades, reportes por clase y temporada se guardan en `datos/entretiempo`. Cada modelo elegido se conserva en `*_modelo.joblib` con imputador, escalador cuando procede, columnas y clases. No hay promesa de rendimiento futuro ni modelo actualizado automáticamente con resultados posteriores al período de entrenamiento.
 
-Elegido por F1 macro de validación: **arbol / Multiventana_cuotas**, multiplicador de empate **1.0**. En prueba logra accuracy **50.35%**, F1 macro **0.4793**, recall de empate **32.26%** y F1 de empate **0.2975**.
+## Notebooks y gráficos guardados
 
-El modelo principal por accuracy reconoce **0.00%** de los empates. Las matrices y reportes completos permiten ver el coste de declarar más empates. No se presenta una accuracy alta ocultando que se ignora una clase.
+1. [09: preparación y búsqueda temporal](09_preparacion_entretiempo.ipynb).
+2. [10: regresión logística](10_logistica_entretiempo.ipynb).
+3. [11: árbol de decisión](11_arbol_entretiempo.ipynb).
+4. [12: Random Forest](12_random_forest_entretiempo.ipynb).
+5. [13: XGBoost](13_xgboost_entretiempo.ipynb).
+6. [14: comparación y conclusiones](14_comparacion_entretiempo.ipynb).
 
-## Todas las comparaciones finales predefinidas
+Se mantienen los gráficos de clase: matriz de confusión, ROC multiclase, barras de métricas, coeficientes/importancias y visualización del árbol. Se añade la comparación por marcador parcial. Las figuras están incrustadas en los notebooks ejecutados. AUC no es accuracy y los coeficientes/importancias no demuestran causalidad.
 
-Precision, recall y F1 macro dan igual peso a las tres clases. Todas las filas tienen 1.140 partidos; no hay filtrado por confianza, cuotas disponibles ni dificultad.
+## Reproducción
 
-| Familia | Conjunto | Política | Accuracy CV | Accuracy prueba | F1 macro | Recall empate | F1 empate |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| logistica | Original_sin_cuotas | accuracy | 53.42% | 52.72% | 0.3884 | 0.00% | 0.0000 |
-| logistica | Original_sin_cuotas | empates | 50.79% | 49.21% | 0.4394 | 15.41% | 0.1903 |
-| logistica | Historial_3 | accuracy | 52.96% | 53.42% | 0.4019 | 0.72% | 0.0139 |
-| logistica | Historial_3 | empates | 51.05% | 49.39% | 0.4327 | 15.77% | 0.1841 |
-| logistica | Historial_5 | accuracy | 53.49% | 52.98% | 0.3923 | 0.00% | 0.0000 |
-| logistica | Historial_5 | empates | 51.64% | 50.18% | 0.4403 | 16.13% | 0.1915 |
-| logistica | Historial_10 | accuracy | 53.62% | 52.54% | 0.3911 | 0.00% | 0.0000 |
-| logistica | Historial_10 | empates | 51.51% | 49.04% | 0.4246 | 12.90% | 0.1538 |
-| logistica | Multiventana | accuracy | 53.62% | 52.81% | 0.3988 | 1.08% | 0.0208 |
-| logistica | Multiventana | empates | 47.43% | 45.79% | 0.4434 | 31.90% | 0.2751 |
-| logistica | Solo_cuotas | accuracy | 54.54% | 54.47% | 0.4057 | 0.00% | 0.0000 |
-| logistica | Solo_cuotas | empates | 51.32% | 50.18% | 0.4676 | 24.37% | 0.2528 |
-| logistica | Historial_5_cuotas | accuracy | 53.68% | 53.07% | 0.4062 | 1.79% | 0.0339 |
-| logistica | Historial_5_cuotas | empates | 52.24% | 51.23% | 0.4568 | 19.00% | 0.2208 |
-| logistica | Multiventana_cuotas | accuracy | 54.01% | 51.93% | 0.3967 | 1.43% | 0.0264 |
-| logistica | Multiventana_cuotas | empates | 51.78% | 49.04% | 0.4340 | 16.49% | 0.1870 |
-| arbol | Original_sin_cuotas | accuracy | 53.29% | 51.84% | 0.3834 | 0.72% | 0.0139 |
-| arbol | Original_sin_cuotas | empates | 50.13% | 48.68% | 0.4592 | 26.88% | 0.2613 |
-| arbol | Historial_3 | accuracy | 53.42% | 53.25% | 0.3940 | 0.00% | 0.0000 |
-| arbol | Historial_3 | empates | 49.54% | 48.16% | 0.4567 | 27.24% | 0.2589 |
-| arbol | Historial_5 | accuracy | 53.22% | 52.11% | 0.3861 | 0.36% | 0.0068 |
-| arbol | Historial_5 | empates | 50.53% | 48.16% | 0.4567 | 27.24% | 0.2589 |
-| arbol | Historial_10 | accuracy | 53.42% | 53.25% | 0.3933 | 0.00% | 0.0000 |
-| arbol | Historial_10 | empates | 50.39% | 48.51% | 0.4551 | 25.09% | 0.2473 |
-| arbol | Multiventana | accuracy | 53.16% | 52.72% | 0.3855 | 0.00% | 0.0000 |
-| arbol | Multiventana | empates | 50.46% | 48.16% | 0.4567 | 27.24% | 0.2589 |
-| arbol | Solo_cuotas | accuracy | 54.34% | 53.25% | 0.4011 | 0.36% | 0.0071 |
-| arbol | Solo_cuotas | empates | 51.91% | 50.53% | 0.4816 | 34.05% | 0.3069 |
-| arbol | Historial_5_cuotas | accuracy | 53.88% | 54.04% | 0.4091 | 1.79% | 0.0342 |
-| arbol | Historial_5_cuotas | empates | 51.91% | 50.53% | 0.4816 | 34.05% | 0.3069 |
-| arbol | Multiventana_cuotas | accuracy | 53.95% | 53.60% | 0.4357 | 7.17% | 0.1146 |
-| arbol | Multiventana_cuotas | empates | 51.71% | 50.35% | 0.4793 | 32.26% | 0.2975 |
-
-CSV completos: `*_validacion.csv`, `*_folds.csv`, `*_prueba.csv`, `*_predicciones.csv` y `*_clases.csv`. `resultados_por_temporada.csv` muestra la variación entre temporadas. Las probabilidades de predicción están alineadas en orden H, D, A y log-loss utiliza ese orden correctamente.
-
-## Notebooks y reproducción
-
-Los notebooks 01–08 conservan el orden: recolección validada, EDA, preparación ampliada, logística, árbol de clasificación, árbol de regresión, regresión lineal y K-Means. Los tres últimos conservan sus variables y objetivos anteriores; sus métricas se reproducen, no se atribuyen a esta mejora de clasificación.
-
-Desde la raíz del repositorio, en `premier-league`:
+Desde la raíz del repositorio, en `premier-league`, usando la `.venv` existente:
 
 ```bash
-.venv/bin/python PremierLeague/ejecutar_notebooks.py
-.venv/bin/python PremierLeague/pruebas.py
-.venv/bin/python PremierLeague/pruebas_mejora.py
-.venv/bin/python PremierLeague/generar_readme.py
+.venv/bin/python -m pip install -r PremierLeague/requirements.txt
+.venv/bin/python PremierLeague/ejecutar_entretiempo.py
+.venv/bin/python PremierLeague/pruebas_entretiempo.py
+.venv/bin/python PremierLeague/resumen_entretiempo.py
 ```
 
-El CSV validado se reutiliza. El notebook 03 genera `datos/mejora/caracteristicas.csv` y las auditorías. Los notebooks 04 y 05 ejecutan la selección temporal y después las evaluaciones congeladas. Se usa el entorno `.venv` existente, con las versiones de `requirements.txt`. Se reutilizaron las bibliotecas instaladas; joblib, ya disponible, se declara explícitamente para ejecutar configuraciones independientes en paralelo. La validación puede reutilizarse si coinciden los datos, el protocolo y el código. El registro de ejecución está en `datos/ejecucion.json`.
+Para reanudar después de la preparación, puede usarse `ejecutar_entretiempo.py --desde 10`. La selección temporal se reutiliza únicamente si coinciden sus datos, conjuntos, código y huella de selección. Los modelos finales se vuelven a ajustar y los notebooks guardan las nuevas salidas. El registro de ejecución está en `datos/entretiempo/ejecucion.json`. La verificación de origen puede repetirse con `.venv/bin/python PremierLeague/verificar_origen_entretiempo.py` y requiere Internet; no reemplaza el CSV local.
 
-## Pruebas y limitaciones
+Se instaló **xgboost-cpu** en la `.venv` existente, sin crear otro entorno. Es la [distribución oficial para CPU](https://xgboost.readthedocs.io/en/stable/install.html#minimal-installation-cpu-only). Las versiones usadas están en `requirements.txt`.
 
-Se verifican las huellas de todos los archivos respaldados y del dataset, la normalización de cuotas, las fuentes permitidas, ausencia de partidos eliminados, orden temporal de los cortes, selección congelada y recálculo de métricas desde predicciones. En memoria se alteran resultados y tiros de una fecha y del futuro: eso no puede modificar los predictores de esa fecha ni de las anteriores. Se contrastan independientemente 40 posiciones históricas, descansos y ventanas de forma/tiros. Los datos alterados son solo una prueba de causalidad; no se guardan ni se usan para entrenar.
+## Pruebas realizadas y límites
 
-Los empates continúan siendo difíciles. Las cuotas sintetizan información externa, pero no garantizan aciertos; su hora exacta de disponibilidad no está registrada. Hay cambios de régimen y cobertura entre temporadas, datos ausentes y equipos ascendidos sin historial. La clasificación histórica usa los criterios principales de desempate y posiciones compartidas; no reconstruye deducciones administrativas de puntos no registradas en el dataset. El descanso no cubre todas las competiciones. El máximo de prueba entre múltiples comparaciones no debe confundirse con rendimiento futuro garantizado.
+- 10.260 filas intactas y marcadores parciales consistentes
+- sin dependencia de goles ni tiros FINALES del partido actual
+- sensibilidad al marcador HT observada
+- faltantes retenidos e imputación solo con entrenamiento
+- historial previo validado y sin fuga temporal
+- selección de 20 configuraciones y ensamble congelada antes de prueba
+- cuatro cortes temporales de 380 partidos
+- métricas CV comprobadas con predicciones fuera de muestra
+- 20 modelos y referencias evaluados en los mismos 1.140 partidos
+- accuracy, precision, recall, F1 y log-loss recalculados
+- probabilidades alineadas y sin etiquetas truncadas
+- marcadores finales y parciales contrastados con 27 temporadas fuente
+- seis notebooks ejecutados con figuras y sin errores
 
-La entrega anterior permanece intacta en su copia. Los cambios pertenecen únicamente a `PremierLeague` en `premier-league`; `main` y `Codigo/Notebooks` se conservan.
+Las pruebas contrafactuales alteran en memoria estadísticas finales y verifican que no cambien las entradas del entretiempo. Cambiar HTHG sí debe cambiar su diferencia y sus características; también se simulan faltantes para verificar que la fila se conserva y la imputación no mira el futuro. Esas alteraciones son únicamente datos de prueba en memoria y archivos temporales: no se guardan como partidos reales ni se utilizan para entrenar los resultados publicados.
+
+El objetivo del 80% se informa según la medición global. Para mejorar más podría hacer falta información realmente observada al descanso —por ejemplo tiros, ocasiones o expulsiones con hora de evento— que este CSV no distingue de las estadísticas finales. No es válido utilizar sus totales de final del partido como si fueran conocidos al entretiempo. Los encuentros empatados siguen siendo parte obligatoria de la evaluación.

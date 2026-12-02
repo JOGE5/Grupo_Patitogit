@@ -11,3 +11,4 @@ jupyter-client==8.10.0
 ipykernel==7.3.0
 requests==2.34.2
 joblib==1.6.0
+xgboost-cpu==3.4.1

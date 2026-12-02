@@ -1,0 +1,14 @@
+{
+  "partidos": 10260,
+  "momento": "entretiempo, después de conocerse el marcador de la primera mitad",
+  "faltantes_originales": {
+    "HTHG": 0,
+    "HTAG": 0,
+    "HTR": 0
+  },
+  "sha256_csv": "f042042720b058864bd551c75efc7234618110cf6382d186e87617b96495b8f5",
+  "sha256_historial": "6338ce06118369ab7ed56100eee85b94941dbf8c13782182a3bc219783351fa9",
+  "invalidos_HTHG": 0,
+  "invalidos_HTAG": 0,
+  "HTR_reconstruidos": 0
+}

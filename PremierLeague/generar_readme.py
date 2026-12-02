@@ -8,6 +8,9 @@ def tabla(cols,filas):
     return '\n'.join(['| '+' | '.join(cols)+' |','| '+' | '.join(['---']*len(cols))+' |']+['| '+' | '.join(map(str,f))+' |' for f in filas])
 
 def generar():
+    if (R/'datos/entretiempo/resumen.json').exists():
+        from resumen_entretiempo import generar as generar_ht
+        return generar_ht()
     assert json.loads((S/'pruebas.json').read_text())['estado']=='OK'
     ejecucion=json.loads((R/'datos/ejecucion.json').read_text());assert len(ejecucion)==8
     protocolo=json.loads((S/'protocolo.json').read_text())

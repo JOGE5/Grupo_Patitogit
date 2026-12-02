@@ -1,0 +1,10 @@
+{
+  "commit": "76a31308",
+  "tipo": "Las salidas prepartido y notebooks 01–08 se conservan en sus rutas; copia del README y herramientas de documentación.",
+  "sha256_csv": "f042042720b058864bd551c75efc7234618110cf6382d186e87617b96495b8f5",
+  "archivos": {
+    "generar_readme.py": "4b6c573d8101492d0d7759a9caed3a31e5379537467ed13782303027874c16de",
+    "README.md": "8beb2408caba3d2b71d24139e1193738b6d5a382c19b59104575dd0a337e50a6",
+    "requirements.txt": "76d5a24b8b803f85e679a3eb66ee31d5461ee66e6660dc94c12acbfd2ffb1f34"
+  }
+}

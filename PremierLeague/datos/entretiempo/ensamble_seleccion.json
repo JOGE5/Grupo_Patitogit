@@ -1,0 +1,21 @@
+{
+  "modelos": [
+    "logistica__HT_cuotas",
+    "arbol__HT_interacciones",
+    "random_forest__HT_cuotas",
+    "xgboost__HT_cuotas"
+  ],
+  "pesos": [
+    0.6312579286725122,
+    0.007513162279947032,
+    0.34024567922784865,
+    0.020983229819691966
+  ],
+  "accuracy": 0.6532894736842105,
+  "precision_macro": 0.6112374056899474,
+  "recall_macro": 0.6057143962121337,
+  "F1_macro": 0.6049834975707139,
+  "recall_empate": 0.32857142857142857,
+  "F1_empate": 0.37520391517128876,
+  "ajuste": "combinación convexa elegida solo con predicciones fuera de muestra temporales"
+}
