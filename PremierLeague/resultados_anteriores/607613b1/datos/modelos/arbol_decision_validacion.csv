@@ -1,0 +1,181 @@
+conjunto,parametros,Accuracy,Precision,Recall,F1
+Historial y Elo,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 5, 'min_samples_leaf': 10}",0.5552631578947368,0.4698584783330546,0.46314080675497865,0.4138593010436133
+Historial y Elo,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 3, 'min_samples_leaf': 10}",0.5513157894736842,0.3667216474234018,0.4618902315969615,0.4057220490689683
+Historial y Elo,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 3, 'min_samples_leaf': 30}",0.5513157894736842,0.3667216474234018,0.4618902315969615,0.4057220490689683
+Historial y Elo,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 3, 'min_samples_leaf': 60}",0.5513157894736842,0.3667216474234018,0.4618902315969615,0.4057220490689683
+Historial y Elo,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 3, 'min_samples_leaf': 10}",0.5513157894736842,0.3667216474234018,0.4618902315969615,0.4057220490689683
+Historial y Elo,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 3, 'min_samples_leaf': 30}",0.5513157894736842,0.3667216474234018,0.4618902315969615,0.4057220490689683
+Historial y Elo,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 3, 'min_samples_leaf': 60}",0.5513157894736842,0.3667216474234018,0.4618902315969615,0.4057220490689683
+Historial y Elo,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 5, 'min_samples_leaf': 30}",0.55,0.4106830026715718,0.45967403676167873,0.4081912790325343
+Historial y Elo,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 10}",0.5421052631578948,0.42732855639219497,0.4483838261529396,0.4063996856099999
+Historial y Elo,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 30}",0.5421052631578948,0.4386294647619602,0.4488237715835614,0.4063019822295805
+Historial y Elo,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 60}",0.5421052631578948,0.4114814814814815,0.45221482252843503,0.4054786773495927
+Historial,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 30}",0.5394736842105263,0.6906906350383001,0.4401748480371976,0.3885332460816824
+Historial,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 60}",0.5381578947368421,0.47121096413901914,0.45267946948231746,0.42633646938781294
+Historial y Elo,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 5, 'min_samples_leaf': 60}",0.5381578947368421,0.40369082498899944,0.45197265073176246,0.40372956200023874
+Historial,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 7, 'min_samples_leaf': 60}",0.5368421052631579,0.48313676458822896,0.4454953624100937,0.41552197802197804
+Historial,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 7, 'min_samples_leaf': 60}",0.5368421052631579,0.5258215278654355,0.43976622349227873,0.3959244494257157
+Historial,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 5, 'min_samples_leaf': 30}",0.5368421052631579,0.6883493946132937,0.4378136730196402,0.3862470162330196
+Historial y Elo,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 7, 'min_samples_leaf': 60}",0.5355263157894737,0.4122114225459776,0.4488600973530623,0.4088883651242592
+Historial,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 5, 'min_samples_leaf': 60}",0.5355263157894737,0.35758856682769724,0.4345248185729624,0.37886108729176615
+Historial y Elo,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 7, 'min_samples_leaf': 60}",0.5342105263157895,0.44337021353150385,0.4513646380742499,0.421586201940876
+Historial y Elo,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 7, 'min_samples_leaf': 10}",0.5342105263157895,0.43255209867542516,0.4472766166985526,0.4151671747787778
+Historial y Elo,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 60}",0.5328947368421053,0.44632973289138017,0.45178811582269796,0.423078680075756
+Historial,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 10}",0.5328947368421053,0.6867583194465485,0.4336119923473712,0.3822698746244795
+Historial,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 5, 'min_samples_leaf': 10}",0.531578947368421,0.68494672524365,0.43221143212328156,0.38069009579351576
+Historial,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 60}",0.531578947368421,0.3547029671597146,0.43076308333131524,0.37522951522951525
+Historial y Elo,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 7, 'min_samples_leaf': 30}",0.5302631578947369,0.4474627130742026,0.44961970955529185,0.42898122538283756
+Historial,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 7, 'min_samples_leaf': 30}",0.5276315789473685,0.48390320781008384,0.431603419465769,0.3964403692535187
+Historial,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 60}",0.5263157894736842,0.45711677347431245,0.4524670040927034,0.43905885121509325
+Historial,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 7, 'min_samples_leaf': 10}",0.5263157894736842,0.4796878620408032,0.4378202923820825,0.4155317897031073
+Historial,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 7, 'min_samples_leaf': 10}",0.5263157894736842,0.48501106194690263,0.4339794476868557,0.40496414822651267
+Historial y Elo,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': None, 'min_samples_leaf': 60}",0.5236842105263158,0.43613034371595266,0.44871188821349867,0.4243458767235153
+Historial y Elo,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 7, 'min_samples_leaf': 30}",0.5236842105263158,0.42228034124167135,0.4392160091702387,0.4112923152952805
+Historial y Elo,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 10}",0.5223684210526316,0.45866725031694483,0.4478896342398631,0.43612932705503665
+Historial,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 10}",0.5197368421052632,0.45895163127680344,0.44949781641763337,0.44185985855614657
+Historial y Elo,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 7, 'min_samples_leaf': 10}",0.5197368421052632,0.4192409515091548,0.4376540010817007,0.4107599614194631
+Historial,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 7, 'min_samples_leaf': 30}",0.5184210526315789,0.46131987255313844,0.4244391704808725,0.3899759334119432
+Historial,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 3, 'min_samples_leaf': 10}",0.5171052631578947,0.3415626654564708,0.420636266033791,0.36652857123563337
+Historial,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 3, 'min_samples_leaf': 30}",0.5171052631578947,0.3415626654564708,0.420636266033791,0.36652857123563337
+Historial,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 3, 'min_samples_leaf': 60}",0.5171052631578947,0.3415626654564708,0.420636266033791,0.36652857123563337
+Historial,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 3, 'min_samples_leaf': 10}",0.5171052631578947,0.3415626654564708,0.420636266033791,0.36652857123563337
+Historial,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 3, 'min_samples_leaf': 30}",0.5171052631578947,0.3415626654564708,0.420636266033791,0.36652857123563337
+Historial,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 3, 'min_samples_leaf': 60}",0.5171052631578947,0.3415626654564708,0.420636266033791,0.36652857123563337
+Historial y Elo,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 3, 'min_samples_leaf': 10}",0.5144736842105263,0.5058730201171472,0.5039157565043308,0.49951663292040416
+Historial y Elo,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 3, 'min_samples_leaf': 30}",0.5144736842105263,0.5058730201171472,0.5039157565043308,0.49951663292040416
+Historial y Elo,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 3, 'min_samples_leaf': 60}",0.5144736842105263,0.5058730201171472,0.5039157565043308,0.49951663292040416
+Historial y Elo,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 60}",0.5144736842105263,0.4836912394658006,0.47365848933233234,0.4760594706710251
+Historial y Elo,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 30}",0.5131578947368421,0.430436577440452,0.44260383115782337,0.4264031503484403
+Historial y Elo,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 3, 'min_samples_leaf': 10}",0.5118421052631579,0.5064536925881463,0.5029386740286893,0.4984315708063689
+Historial y Elo,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 3, 'min_samples_leaf': 30}",0.5118421052631579,0.5064536925881463,0.5029386740286893,0.4984315708063689
+Historial y Elo,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 3, 'min_samples_leaf': 60}",0.5118421052631579,0.5064536925881463,0.5029386740286893,0.4984315708063689
+Historial,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': None, 'min_samples_leaf': 60}",0.5118421052631579,0.42637975627091534,0.433467173612961,0.41348186844960794
+Historial,"{'class_weight': None, 'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 60}",0.5105263157894737,0.44639445521798465,0.44616456380823216,0.4387343778890589
+Historial y Elo,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 7, 'min_samples_leaf': 60}",0.5078947368421053,0.4657417867372092,0.4711639583787406,0.46728604510006005
+Historial y Elo,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 60}",0.506578947368421,0.4113425586971878,0.4340241687453079,0.41438273580207
+Historial y Elo,"{'class_weight': None, 'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 60}",0.5052631578947369,0.4158669378028366,0.43495184817442833,0.41764572673377814
+Historial y Elo,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 30}",0.5039473684210526,0.4741762842779352,0.46188554960889255,0.46461206974611935
+Historial,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 30}",0.5026315789473684,0.43996099380440734,0.4295209034622494,0.41698019616651694
+Historial,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 30}",0.5026315789473684,0.4369171425670213,0.42914521428167807,0.416663123752748
+Historial y Elo,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 30}",0.5013157894736842,0.4374707289660824,0.43227262086390744,0.42378956874556356
+Historial y Elo,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 10}",0.49473684210526314,0.4169798586210101,0.4251314589236271,0.41052190481501816
+Historial y Elo,"{'class_weight': None, 'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 30}",0.4934210526315789,0.42196769099142056,0.4333552902428983,0.4234340199838497
+Historial y Elo,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 60}",0.48947368421052634,0.4659708072932131,0.46722107863318235,0.4632964917105893
+Historial y Elo,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': None, 'min_samples_leaf': 30}",0.4855263157894737,0.4274899415550674,0.4289212860936882,0.4244554209593425
+Historial,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 10}",0.4855263157894737,0.4306726838560155,0.41855536450891595,0.4103203644687016
+Historial,"{'class_weight': None, 'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 30}",0.48157894736842105,0.42376633461157925,0.4221441890877388,0.4170345574286461
+Historial y Elo,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'entropy', 'max_depth': 3, 'min_samples_leaf': 10}",0.4789473684210526,0.49585596383515523,0.47397508859451554,0.468993026783129
+Historial y Elo,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'entropy', 'max_depth': 3, 'min_samples_leaf': 30}",0.4789473684210526,0.49585596383515523,0.47397508859451554,0.468993026783129
+Historial y Elo,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'entropy', 'max_depth': 3, 'min_samples_leaf': 60}",0.4789473684210526,0.49585596383515523,0.47397508859451554,0.468993026783129
+Historial y Elo,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 7, 'min_samples_leaf': 30}",0.4763157894736842,0.4524632763209468,0.4518313838503702,0.4507368295194505
+Historial y Elo,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 7, 'min_samples_leaf': 10}",0.475,0.4931754721048331,0.4764912535619435,0.46903027264094055
+Historial y Elo,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 5, 'min_samples_leaf': 60}",0.475,0.4915499802778836,0.4700749925330363,0.46711100269587114
+Historial y Elo,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 7, 'min_samples_leaf': 30}",0.47368421052631576,0.4852830834851103,0.47093841571210615,0.46552095573834706
+Historial y Elo,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 10}",0.47368421052631576,0.45568875352669663,0.4526881876669977,0.4519067270761555
+Historial y Elo,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 10}",0.4723684210526316,0.4933832709113608,0.4672837204045883,0.4635194067604491
+Historial y Elo,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 60}",0.4710526315789474,0.4795022426815565,0.46775175776362415,0.461426793991496
+Historial y Elo,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': None, 'min_samples_leaf': 60}",0.4710526315789474,0.45232083875807355,0.4464763196344821,0.44556942868568566
+Historial y Elo,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 5, 'min_samples_leaf': 10}",0.4697368421052632,0.5007640491042182,0.47184300809661045,0.4651819287672673
+Historial y Elo,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 60}",0.4697368421052632,0.4909690888581617,0.4680565713317027,0.46373224663745233
+Historial y Elo,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 10}",0.46710526315789475,0.49476129031100635,0.46816199678718745,0.4613156781349001
+Historial y Elo,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 30}",0.46710526315789475,0.4523698784753781,0.44951638292204493,0.4480791806243314
+Historial y Elo,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 10}",0.46578947368421053,0.4398069701163698,0.4378587169738212,0.43787358117255026
+Historial y Elo,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 30}",0.4644736842105263,0.4952135702672897,0.46775337224226865,0.45919567613648704
+Historial,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': None, 'min_samples_leaf': 30}",0.4644736842105263,0.3922452820224773,0.39757505307598545,0.38719221720260694
+Historial y Elo,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 5, 'min_samples_leaf': 30}",0.4631578947368421,0.4902512031731899,0.46225494232275044,0.4577054986437501
+Historial y Elo,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 7, 'min_samples_leaf': 60}",0.4618421052631579,0.4873826285811029,0.45965320998716486,0.45656883180290314
+Historial,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 30}",0.4618421052631579,0.44538166909945875,0.4452241299978204,0.4388794875222671
+Historial y Elo,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': None, 'min_samples_leaf': 30}",0.4605263157894737,0.45630999019762636,0.45169802791433583,0.4467962336777996
+Historial y Elo,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 30}",0.45789473684210524,0.4807430463115218,0.4555256338846778,0.44944331732937487
+Historial y Elo,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 60}",0.45789473684210524,0.47971342581624504,0.4532616504815183,0.44776153024272475
+Historial y Elo,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': None, 'min_samples_leaf': 10}",0.45789473684210524,0.42487062760890953,0.4227919179199057,0.4234483451895723
+Historial y Elo,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 60}",0.45657894736842103,0.4781352481981802,0.44966136310431953,0.4438948029731249
+Historial,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': None, 'min_samples_leaf': 60}",0.45657894736842103,0.44434587164391415,0.4389990232404201,0.4367506263765994
+Historial,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 60}",0.45394736842105265,0.4505086023468019,0.44569378183550085,0.4383024081252349
+Historial y Elo,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 60}",0.4513157894736842,0.5006749851455733,0.4527492149597591,0.44081079971149784
+Historial,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 60}",0.45,0.44743340147791005,0.4376611047877364,0.4351700587045108
+Historial,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 5, 'min_samples_leaf': 30}",0.45,0.43894947612829643,0.4358272184954674,0.4308709795139431
+Historial y Elo,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'entropy', 'max_depth': None, 'min_samples_leaf': 60}",0.4486842105263158,0.45827675621273967,0.43552886284196674,0.4313797389668887
+Historial,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 3, 'min_samples_leaf': 10}",0.4486842105263158,0.41864945413839266,0.41700191315719365,0.4172487142290588
+Historial,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 3, 'min_samples_leaf': 30}",0.4486842105263158,0.41864945413839266,0.41700191315719365,0.4172487142290588
+Historial,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 3, 'min_samples_leaf': 60}",0.4486842105263158,0.41864945413839266,0.41700191315719365,0.4172487142290588
+Historial,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 3, 'min_samples_leaf': 10}",0.4486842105263158,0.41864945413839266,0.41700191315719365,0.4172487142290588
+Historial,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 3, 'min_samples_leaf': 30}",0.4486842105263158,0.41864945413839266,0.41700191315719365,0.4172487142290588
+Historial,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 3, 'min_samples_leaf': 60}",0.4486842105263158,0.41864945413839266,0.41700191315719365,0.4172487142290588
+Historial,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': None, 'min_samples_leaf': 10}",0.4486842105263158,0.4076919311064399,0.40247386562694243,0.40297577158942394
+Historial y Elo,"{'class_weight': None, 'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 10}",0.4473684210526316,0.41444535249625486,0.411073386126785,0.4124140135698384
+Historial,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 5, 'min_samples_leaf': 60}",0.44605263157894737,0.44845168257303797,0.43823456760225704,0.4328028184512178
+Historial,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 5, 'min_samples_leaf': 10}",0.44605263157894737,0.4360703603404334,0.4326981974345934,0.42893827079219343
+Historial y Elo,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 30}",0.4421052631578947,0.47511097932904106,0.4509088707529121,0.44050915431560594
+Historial,"{'class_weight': None, 'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 10}",0.4421052631578947,0.4099518701841211,0.409514606995536,0.4081719347072053
+Historial y Elo,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'gini', 'max_depth': 3, 'min_samples_leaf': 10}",0.4407894736842105,0.5051778500344861,0.44092186730600025,0.4211273441342454
+Historial y Elo,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'gini', 'max_depth': 3, 'min_samples_leaf': 30}",0.4407894736842105,0.5051778500344861,0.44092186730600025,0.4211273441342454
+Historial y Elo,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'gini', 'max_depth': 3, 'min_samples_leaf': 60}",0.4407894736842105,0.5051778500344861,0.44092186730600025,0.4211273441342454
+Historial,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 10}",0.4381578947368421,0.45646849418124424,0.44505622421879415,0.43089728139317734
+Historial y Elo,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 30}",0.4381578947368421,0.4356367278094033,0.42970269375761827,0.42475110526138166
+Historial y Elo,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 7, 'min_samples_leaf': 10}",0.4368421052631579,0.4644464411498805,0.44246434020293995,0.4328488304135882
+Historial y Elo,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': None, 'min_samples_leaf': 10}",0.4368421052631579,0.4376010275362244,0.4291820243947724,0.42450173654342116
+Historial y Elo,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 30}",0.4355263157894737,0.4811467795699123,0.43970923239612847,0.42846699793875503
+Historial y Elo,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'entropy', 'max_depth': 5, 'min_samples_leaf': 10}",0.4355263157894737,0.5020045153963357,0.44525545088352336,0.42614708139822294
+Historial y Elo,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'entropy', 'max_depth': 5, 'min_samples_leaf': 60}",0.4342105263157895,0.5059046252792601,0.44467052527062706,0.4274818601418633
+Historial,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 7, 'min_samples_leaf': 10}",0.4342105263157895,0.4352286593395965,0.42507091597445895,0.4221324860700643
+Historial y Elo,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'entropy', 'max_depth': 5, 'min_samples_leaf': 30}",0.4328947368421053,0.505395924913326,0.4446540575884533,0.4265340552416823
+Historial y Elo,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 60}",0.4328947368421053,0.47491591913536624,0.43822794823981465,0.4262191963991449
+Historial,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 7, 'min_samples_leaf': 30}",0.43026315789473685,0.4320395118508326,0.4201178569410473,0.4178255675029869
+Historial,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': None, 'min_samples_leaf': 30}",0.43026315789473685,0.4284895756625649,0.4209878994825596,0.41689340003420233
+Historial,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 30}",0.43026315789473685,0.4463737813051847,0.4113287966483423,0.40395672953812484
+Historial,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'entropy', 'max_depth': 3, 'min_samples_leaf': 10}",0.42894736842105263,0.48738935544508005,0.420506623398639,0.4060564390287637
+Historial,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'entropy', 'max_depth': 3, 'min_samples_leaf': 30}",0.42894736842105263,0.48738935544508005,0.420506623398639,0.4060564390287637
+Historial,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'entropy', 'max_depth': 3, 'min_samples_leaf': 60}",0.42894736842105263,0.48738935544508005,0.420506623398639,0.4060564390287637
+Historial,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 7, 'min_samples_leaf': 60}",0.425,0.44668359703601995,0.4264039909912092,0.4202366310316444
+Historial,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 10}",0.425,0.4395882226603148,0.42860371814431825,0.41931466313374716
+Historial y Elo,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'entropy', 'max_depth': 7, 'min_samples_leaf': 60}",0.425,0.47839084357768974,0.4329140532293609,0.4143613647894469
+Historial,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 7, 'min_samples_leaf': 60}",0.425,0.4256822257424524,0.41431299897480606,0.4120387013262606
+Historial,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 10}",0.42236842105263156,0.47322625714721794,0.4082146287909976,0.3964017541180788
+Historial,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 30}",0.42105263157894735,0.4266023475922099,0.41106531373356253,0.4092401084140896
+Historial,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'gini', 'max_depth': 7, 'min_samples_leaf': 30}",0.42105263157894735,0.47477865694548343,0.41643846011026886,0.4047183989875019
+Historial y Elo,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 30}",0.41973684210526313,0.4495408809911798,0.41836469458100245,0.4096610129397014
+Historial y Elo,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'entropy', 'max_depth': 7, 'min_samples_leaf': 10}",0.41842105263157897,0.4863356249225815,0.4313833660265258,0.41097812545354834
+Historial,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 60}",0.41842105263157897,0.45449815274315525,0.40885234785556873,0.39871823314114535
+Historial,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 10}",0.41842105263157897,0.43262730279948824,0.4044430452296192,0.3978510256433776
+Historial,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 30}",0.41842105263157897,0.466778543145662,0.4053327844105942,0.39270462234769554
+Historial,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'gini', 'max_depth': 3, 'min_samples_leaf': 10}",0.41842105263157897,0.4964045859772425,0.41169463750918234,0.39111799473358805
+Historial,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'gini', 'max_depth': 3, 'min_samples_leaf': 30}",0.41842105263157897,0.4964045859772425,0.41169463750918234,0.39111799473358805
+Historial,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'gini', 'max_depth': 3, 'min_samples_leaf': 60}",0.41842105263157897,0.4964045859772425,0.41169463750918234,0.39111799473358805
+Historial y Elo,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'entropy', 'max_depth': 7, 'min_samples_leaf': 30}",0.41710526315789476,0.47811359656136965,0.42923142744129356,0.4048260692641333
+Historial y Elo,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'gini', 'max_depth': 7, 'min_samples_leaf': 30}",0.41578947368421054,0.5234560797851937,0.45155320917992564,0.41392913391666264
+Historial y Elo,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 10}",0.41578947368421054,0.47311134980307906,0.4276282501473212,0.413870101986044
+Historial y Elo,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 10}",0.41578947368421054,0.46562633853653285,0.42618974967508616,0.4057904094501403
+Historial,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 30}",0.41578947368421054,0.4345178571428572,0.40019357598947364,0.39528785983056786
+Historial,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 60}",0.41578947368421054,0.4351328391434451,0.3992592771979109,0.3846991187560329
+Historial,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 60}",0.4144736842105263,0.4154526877482539,0.3999003866676354,0.40067760207683517
+Historial,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': None, 'min_samples_leaf': 10}",0.4144736842105263,0.4141377186499138,0.4027328280015176,0.4006461518170017
+Historial y Elo,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'entropy', 'max_depth': None, 'min_samples_leaf': 10}",0.4131578947368421,0.4218637603156678,0.3998295110551425,0.4009173465417786
+Historial,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 60}",0.4131578947368421,0.4119590625970913,0.39749142308220115,0.3982703431876901
+Historial,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'entropy', 'max_depth': None, 'min_samples_leaf': 60}",0.4131578947368421,0.4527796645522184,0.40689818290428564,0.39572500634380886
+Historial y Elo,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'entropy', 'max_depth': None, 'min_samples_leaf': 30}",0.4118421052631579,0.4284283806320801,0.4003270933733724,0.39743005639752643
+Historial,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'entropy', 'max_depth': None, 'min_samples_leaf': 30}",0.4118421052631579,0.4285291681457816,0.39768742078964153,0.39351321010476087
+Historial,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 60}",0.4118421052631579,0.44178799274764174,0.4020423154852719,0.3854555403792712
+Historial,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'entropy', 'max_depth': 5, 'min_samples_leaf': 10}",0.4105263157894737,0.48433734939759027,0.41996464291768576,0.3924756129933052
+Historial,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'entropy', 'max_depth': 5, 'min_samples_leaf': 30}",0.40921052631578947,0.4980448221188962,0.4232848182500666,0.39272339131785183
+Historial,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'gini', 'max_depth': 7, 'min_samples_leaf': 10}",0.40921052631578947,0.4555171938421961,0.4016880988706722,0.39224722391591765
+Historial,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 7, 'min_samples_leaf': 30}",0.40657894736842104,0.4297272619853265,0.40698891660410563,0.4005426593079476
+Historial,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 10}",0.4052631578947368,0.4334614596766748,0.39722939319820144,0.3899095022624435
+Historial y Elo,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 10}",0.4039473684210526,0.40427277872099604,0.3963034896955901,0.39239477764356856
+Historial,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 10}",0.4026315789473684,0.3945983408718659,0.3868455509004755,0.38629595187889687
+Historial,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 7, 'min_samples_leaf': 10}",0.40131578947368424,0.4329256334156293,0.4025779994995116,0.39794116011064085
+Historial,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 30}",0.40131578947368424,0.4026773985918453,0.3948864617893267,0.3915369022204283
+Historial,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'entropy', 'max_depth': 5, 'min_samples_leaf': 60}",0.40131578947368424,0.4739650803901873,0.4094637509182348,0.3846160970639993
+Historial y Elo,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'gini', 'max_depth': 7, 'min_samples_leaf': 60}",0.4,0.4666083141162674,0.4184291122789174,0.4007836436351755
+Historial y Elo,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 10}",0.4,0.4077476864489579,0.3896103455791538,0.38218888816898455
+Historial,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 60}",0.3986842105263158,0.47925244615951396,0.4079182105118704,0.38582150518675257
+Historial,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'entropy', 'max_depth': None, 'min_samples_leaf': 10}",0.3973684210526316,0.41096011412925176,0.39145585611766315,0.387623770010896
+Historial,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'gini', 'max_depth': 7, 'min_samples_leaf': 60}",0.3973684210526316,0.46155475458012035,0.4019254272314113,0.37862310430811386
+Historial y Elo,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'gini', 'max_depth': 7, 'min_samples_leaf': 10}",0.3960526315789474,0.5081905581930419,0.4368325543473874,0.39280855998776043
+Historial,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 30}",0.39473684210526316,0.39329002368226934,0.38800232484924807,0.38354639394907847
+Historial,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'entropy', 'max_depth': 7, 'min_samples_leaf': 60}",0.39210526315789473,0.46678653082155397,0.39971423727992633,0.381116700639528
+Historial,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 10}",0.39210526315789473,0.38583644692912095,0.37778638833054834,0.37706652245323075
+Historial,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 10}",0.3815789473684211,0.45605104519038947,0.39839117203077196,0.36829809938618857
+Historial,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'entropy', 'max_depth': 7, 'min_samples_leaf': 10}",0.37894736842105264,0.4641860465116279,0.3921891523179877,0.3671590100475522
+Historial,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'entropy', 'max_depth': 7, 'min_samples_leaf': 30}",0.3763157894736842,0.4583937927095332,0.38869106143898485,0.36886093486828414
+Historial,"{'class_weight': {'Victoria local': 1, 'Empate': 2, 'Victoria visitante': 1}, 'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 30}",0.36973684210526314,0.4509476793016855,0.39093696268132616,0.3643703879193099

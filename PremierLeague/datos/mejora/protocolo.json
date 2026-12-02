@@ -1,0 +1,51 @@
+{
+  "objetivo_accuracy": 0.65,
+  "semilla": 42,
+  "validaciones": [
+    "2019/2020",
+    "2020/2021",
+    "2021/2022",
+    "2022/2023"
+  ],
+  "prueba_desde": "2023/2024",
+  "seleccion": [
+    "accuracy",
+    "F1_macro"
+  ],
+  "alternativa_empates": [
+    "F1_macro",
+    "accuracy"
+  ],
+  "pesos_decision_empate": [
+    1.0,
+    1.2,
+    1.5,
+    2.0
+  ],
+  "entrenamiento_final": "todas las temporadas anteriores a 2023/2024; mismos partidos en todas las ablaciones",
+  "cuotas_prioridad": [
+    "Avg",
+    "BbAv",
+    "B365",
+    "WH",
+    "IW"
+  ],
+  "cuotas_cierre": false,
+  "pinnacle": false,
+  "elo_configuraciones": [
+    {
+      "K": 20,
+      "localia": 60,
+      "retencion_temporada": 0.85,
+      "margen": false
+    },
+    {
+      "K": 40,
+      "localia": 80,
+      "retencion_temporada": 0.75,
+      "margen": true
+    }
+  ],
+  "prueba_previamente_observada": true,
+  "sha256_datos": "f042042720b058864bd551c75efc7234618110cf6382d186e87617b96495b8f5"
+}

@@ -4,7 +4,7 @@
     "Dataset y origen: OK",
     "Cambiar los resultados de una fecha y del futuro no modifica sus predictores previos; 60 historiales contrastados.",
     "Separación temporal e imputación: OK",
-    "Métricas recalculadas desde predicciones: OK",
-    "Ocho notebooks ejecutados y gráficos guardados: OK"
+    "Métricas anteriores de clasificación y regresión recalculadas: OK",
+    "Ocho notebooks ejecutados, sin errores y con gráficos guardados: OK"
   ]
 }

@@ -1,0 +1,11 @@
+{
+  "estado": "OK",
+  "comprobaciones": [
+    "respaldo y dataset intactos",
+    "normalización y cobertura de cuotas",
+    "perturbación de resultados y tiros futuros sin modificar predictores previos",
+    "40 posiciones, descansos y ventanas contrastados independientemente",
+    "selección de hiperparámetros por cuatro cortes temporales",
+    "métricas y decisiones recalculadas para 32 modelos finales sin descartar partidos"
+  ]
+}

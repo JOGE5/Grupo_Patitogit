@@ -1,0 +1,10 @@
+{
+  "partidos": 1140,
+  "con_cuotas": 1140,
+  "accuracy": 0.5421052631578948,
+  "precision_macro": 0.357896913930657,
+  "recall_macro": 0.4679313459801264,
+  "F1_macro": 0.4041193453904636,
+  "recall_empate": 0.0,
+  "F1_empate": 0.0
+}
