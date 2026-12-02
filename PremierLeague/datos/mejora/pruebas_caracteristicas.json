@@ -1,8 +1,0 @@
-{
-  "estado": "OK",
-  "huellas": {
-    "datos/premier_league.csv": "f042042720b058864bd551c75efc7234618110cf6382d186e87617b96495b8f5",
-    "datos/mejora/caracteristicas.csv": "6338ce06118369ab7ed56100eee85b94941dbf8c13782182a3bc219783351fa9",
-    "funciones_caracteristicas": "1bd38e0c8c23158f767e2cb620010a5d984508ae906bd0a59f16a2cce5a0b13a"
-  }
-}

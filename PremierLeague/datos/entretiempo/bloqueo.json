@@ -1,8 +1,0 @@
-{
-  "firma": "cc76ff58bb0910a86ee4d04cb68d60eeea87b807c02d1ab4c5398bbcde970264",
-  "seleccion_sha256": "b43813b33b63a4a403321b6161fd42a3e8e04226629a5cef3cb2440d43c1b461",
-  "ensamble_sha256": "3f33aab4721738e93764f40246e67c9340a035e1c0caf5fd996345c524c19046",
-  "seleccion_completa_antes_prueba": true,
-  "firma_original": "e0954f6680cb1e9ae64b21af9e9eac7ef3f13ead6d15c66e770bca32e469a4fe",
-  "compatibilidad": "AST de entrenamiento idéntico; solo cambia la copia de un array para construir referencias y se separa la firma de entrenamiento de informes/figuras."
-}

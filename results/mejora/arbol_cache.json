@@ -1,0 +1,12 @@
+{
+  "firma": "94eaf37052732306b5cc0fd99b931845d3cd152d69eff0dafe49f7b511339428",
+  "seleccion_solo_desarrollo": true,
+  "firma_compatible": "3d92cfb3d8823b0d0ba228719d62ef1777650e2ac74649b70cca3da270fe17c7",
+  "motivo_compatibilidad": "Cambios exclusivos del solucionador y concurrencia de log\u00edstica; \u00e1rbol, par\u00e1metros, folds, m\u00e9tricas y datos sin cambios.",
+  "compatibilidad_baseline": {
+    "firma_previa_compatible": "27ca84720b2619e290c13dbce13795cf69a9aa6a7b97ac7b68a004ccb75c9fb1",
+    "firma_nueva_compatible": "be5621d3c7c1cc6615284fd17d41e6de40a01cf7f749d14ae30e630158fd22f9",
+    "motivo": "Correcci\u00f3n de la referencia de mercado y aserci\u00f3n contra etiquetas inv\u00e1lidas. Modelos, grid, fechas, datos y decisiones de CV sin cambios. Las decisiones CV siempre se construyen con CLASES."
+  },
+  "migracion": "docs/migracion/cache.json"
+}

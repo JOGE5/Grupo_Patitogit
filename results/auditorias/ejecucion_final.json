@@ -1,0 +1,86 @@
+[
+  {
+    "notebook": "01_recoleccion_CORREGIDO.ipynb",
+    "segundos": 7.96,
+    "errores": 0,
+    "python": "/home/fabian/Escritorio/Grupo_Patitogit/.venv/bin/python"
+  },
+  {
+    "notebook": "02_analisis_exploratorio.ipynb",
+    "segundos": 32.94,
+    "errores": 0,
+    "python": "/home/fabian/Escritorio/Grupo_Patitogit/.venv/bin/python"
+  },
+  {
+    "notebook": "03_preparacion_datos.ipynb",
+    "segundos": 218.48,
+    "errores": 0,
+    "python": "/home/fabian/Escritorio/Grupo_Patitogit/.venv/bin/python"
+  },
+  {
+    "notebook": "04_regresion_logistica.ipynb",
+    "segundos": 68.67,
+    "errores": 0,
+    "python": "/home/fabian/Escritorio/Grupo_Patitogit/.venv/bin/python"
+  },
+  {
+    "notebook": "05_arbol_decision.ipynb",
+    "segundos": 42.58,
+    "errores": 0,
+    "python": "/home/fabian/Escritorio/Grupo_Patitogit/.venv/bin/python"
+  },
+  {
+    "notebook": "06_arbol_regresion.ipynb",
+    "segundos": 27.11,
+    "errores": 0,
+    "python": "/home/fabian/Escritorio/Grupo_Patitogit/.venv/bin/python"
+  },
+  {
+    "notebook": "07_regresion_lineal.ipynb",
+    "segundos": 19.12,
+    "errores": 0,
+    "python": "/home/fabian/Escritorio/Grupo_Patitogit/.venv/bin/python"
+  },
+  {
+    "notebook": "08_kmeans.ipynb",
+    "segundos": 31.14,
+    "errores": 0,
+    "python": "/home/fabian/Escritorio/Grupo_Patitogit/.venv/bin/python"
+  },
+  {
+    "notebook": "09_preparacion_entretiempo.ipynb",
+    "segundos": 31.78,
+    "errores": 0,
+    "python": "/home/fabian/Escritorio/Grupo_Patitogit/.venv/bin/python"
+  },
+  {
+    "notebook": "10_logistica_entretiempo.ipynb",
+    "segundos": 35.14,
+    "errores": 0,
+    "python": "/home/fabian/Escritorio/Grupo_Patitogit/.venv/bin/python"
+  },
+  {
+    "notebook": "11_arbol_entretiempo.ipynb",
+    "segundos": 29.41,
+    "errores": 0,
+    "python": "/home/fabian/Escritorio/Grupo_Patitogit/.venv/bin/python"
+  },
+  {
+    "notebook": "12_random_forest_entretiempo.ipynb",
+    "segundos": 57.18,
+    "errores": 0,
+    "python": "/home/fabian/Escritorio/Grupo_Patitogit/.venv/bin/python"
+  },
+  {
+    "notebook": "13_xgboost_entretiempo.ipynb",
+    "segundos": 41.1,
+    "errores": 0,
+    "python": "/home/fabian/Escritorio/Grupo_Patitogit/.venv/bin/python"
+  },
+  {
+    "notebook": "14_comparacion_entretiempo.ipynb",
+    "segundos": 21.08,
+    "errores": 0,
+    "python": "/home/fabian/Escritorio/Grupo_Patitogit/.venv/bin/python"
+  }
+]
