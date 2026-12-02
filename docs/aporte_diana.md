@@ -4,7 +4,7 @@
 
 El equipo busca anticipar el resultado final de partidos de la Premier League en tres clases: victoria local, empate y victoria visitante. La pregunta de partida es cuánto se puede anticipar antes del inicio con información disponible en ese momento. El pronóstico al descanso responde a una pregunta adicional: cuánto cambia la predicción cuando ya se conoce el marcador parcial.
 
-El objetivo general es identificar patrones históricos y usarlos para orientar una clasificación evaluada en partidos posteriores. Mi aporte se centra en comprobar qué registros y variables pueden utilizarse, explicar los gráficos y conectar los hallazgos con la evaluación. La meta de 60 % de exactitud se verifica sobre todos los partidos de prueba del escenario correspondiente y se acompaña de F1 macro y recall de empate.
+El objetivo general es identificar patrones históricos y usarlos para orientar una clasificación evaluada en partidos posteriores. Mi aporte se centra en comprobar qué registros y variables pueden utilizarse, explicar los gráficos y conectar los hallazgos con la evaluación. La meta original de 65 % de exactitud se verifica sobre todos los partidos de prueba del escenario correspondiente y se acompaña de F1 macro y recall de empate.
 
 ## Qué muestran los gráficos
 
@@ -25,7 +25,7 @@ El [notebook de análisis exploratorio](../notebooks/02_analisis_exploratorio.ip
 
 El desbalance explica por qué, además de la exactitud, importa cuántos empates logra detectar el modelo. El F1 macro asigna el mismo peso a las tres clases. La prueba cronológica aproxima el uso del modelo en fechas posteriores. Los goles finales y los remates finales del encuentro en curso se usan para describirlo o comprobar su resultado después de terminado.
 
-El [README del proyecto](../README.md) reporta 54,47 % de exactitud antes del partido para la opción seleccionada por validación temporal y 62,54 % para la regresión logística al descanso. El 60 % se supera en el escenario al descanso. La disponibilidad del marcador parcial explica por qué esa cifra responde a otro momento de decisión.
+El [README del proyecto](../README.md) reporta 54,47 % de exactitud antes del partido para la opción seleccionada por validación temporal y 62,54 % para la regresión logística al descanso. La meta original de 65 % no se alcanza en prueba, tampoco en el escenario al descanso. La disponibilidad del marcador parcial explica por qué esa cifra responde a otro momento de decisión.
 
 ## Diapositiva y defensa
 
